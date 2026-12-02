@@ -1,7 +1,7 @@
 # Science Practice — a design document, not a working skill yet
 
 **Status: idea and data-sourcing investigation stage.** Same pattern
-as [ovos-skill-math-practice](https://github.com/andlo/ovos-skill-math-practice):
+as [ovos-skill-math-practice](https://github.com/emkay-voice/ovos-skill-math-practice):
 facts/recitation mode plus an interactive quiz mode. Much less
 technical uncertainty than [ovos-skill-language-practice](https://github.com/andlo/ovos-skill-language-practice)
 (no cross-language listening problem here) - the open question is
@@ -59,7 +59,7 @@ rather than needing fuzzy grading.
 
 Once proven, this skill should adopt the "teach, then quiz on what was
 taught" pattern being designed on `ovos-skill-math-practice`
-(see [issue #1](https://github.com/andlo/ovos-skill-math-practice/issues/1))
+(see [issue #1](https://github.com/emkay-voice/ovos-skill-math-practice/issues/1))
 rather than only quizzing on arbitrary generated facts the user was
 never actually taught. Not re-designed here to avoid the same
 architecture being derived slightly differently in every `*-practice`
