@@ -1,0 +1,17 @@
+{
+  "skillMetadata": {
+    "sections": [
+      {
+        "name": "Screen",
+        "fields": [
+          {
+            "name": "show_pictures",
+            "type": "checkbox",
+            "label": "Show pictures on the screen",
+            "value": "true"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{"utterance": "interroge-moi sur le tableau périodique", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "interroge-moi sur les planètes", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "interroge-moi sur les constantes physiques", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "apprends-moi les gaz nobles", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "apprends-moi les planètes", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
+{"utterance": "quel est le symbole de l'or", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info"}
+{"utterance": "quelle est la vitesse de la lumière", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "interroge-moi sur ce que tu m'as appris", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "à quelle vitesse va la lumière", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "cite les planètes", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "nomme les planètes", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "interroge-moi sur les constantes", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "interroge-moi sur les éléments", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "interroge-moi sur le système solaire", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "interroge-moi sur les sciences", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "quiz de sciences", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "interroge-moi sur ce que je viens d'apprendre", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "apprends-moi les constantes physiques", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "parle-moi des constantes physiques", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "apprends-moi les éléments", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "apprends-moi le tableau périodique", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "parle-moi des planètes", "lang": "fr-FR", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}

@@ -1,71 +1,118 @@
-# <img src='icon.png' card_color='#27AE60' width='50' height='50' style='vertical-align:bottom'/> Science Practice — a design document, not a working skill yet
+# <img src='icon.png' card_color='#27AE60' width='50' height='50' style='vertical-align:bottom'/> Science Practice
 
-**Status: idea and data-sourcing investigation stage.** Same pattern
-as [ovos-skill-math-practice](https://github.com/emkay-voice/ovos-skill-math-practice):
-facts/recitation mode plus an interactive quiz mode. Much less
-technical uncertainty than [ovos-skill-language-practice](https://github.com/andlo/ovos-skill-language-practice)
-(no cross-language listening problem here) - the open question is
-purely "where does the data come from, offline."
+Practice science by voice: the periodic table, the eight planets and the
+best known physical constants. Ask a fact, let Emkay teach you a group one at
+a time, then get a quiz on exactly what you were just taught. Fully offline,
+in all of Emkay's languages.
 
-## The idea
+Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-- **Facts/recitation** - "what is the speed of light", "recite the
-  planets in order" - a direct answer or an ordered list, no
-  interaction.
-- **Quiz** - "quiz me on the periodic table", "quiz me on the solar
-  system" - same `get_response()`-based interactive scoring loop
-  already built and tested in `ovos-skill-math-practice`.
+[![Build](https://github.com/emkay-voice/ovos-skill-science-practice/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-science-practice/actions/workflows/publish.yml)
+[![PyPI version](https://img.shields.io/pypi/v/ovos-skill-science-practice.svg)](https://pypi.org/project/ovos-skill-science-practice/)
 
-Candidate topics: the periodic table (element names, symbols, atomic
-numbers), the solar system (planet order, relative sizes, distances),
-physical constants (speed of light, gravitational constant, Planck's
-constant, etc), and other well-defined, stable science trivia -
-scoped to things with ONE unambiguous correct answer, same principle
-as `ovos-skill-math-practice`'s division always dividing evenly
-rather than needing fuzzy grading.
+<p align="center"><img src="docs/screens.svg" width="900" alt="Six screens: the periodic table with iron's card and its atomic number hidden; gold's symbol as A, B, C with B right; Earth and Saturn next to the Sun; Saturn being taught with its size and distance; the speed of light as A, B, C; the gravitational constant with its value."></p>
 
-## Where the data comes from - investigated, not guessed at
+## Examples
 
-| Topic | Source | Offline? | License / notes |
-|---|---|---|---|
-| **Periodic table** | [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) | Yes, bundle a static JSON | Widely used/forked, "feel free to use it" stated informally in the README - **the actual LICENSE file needs a direct check before bundling**, not assumed permissive from that phrasing alone. |
-| **Solar system (planet order, sizes, distances)** | Hand-curated | Yes | Small, stable, uncontroversial dataset (8 planets, a handful of facts each) - no external dependency needed, same reasoning as NATO alphabet's fixed internal table. Worth curating directly rather than pulling in an astronomy package for ~8 rows of data. |
-| **Physical constants** | Hand-curated, NOT `scipy.constants` | Yes | `scipy.constants` genuinely bundles CODATA physical constants, but pulling in all of scipy (many MB, needs numpy) just for a few dozen constant values is a heavy dependency for what this needs - hand-curating the ~20-30 most commonly-taught constants keeps this in line with the project's minimal-dependency pattern (metronome/morse-code/etc all generate or hand-curate their own small datasets rather than pulling in heavy libraries). |
+```
+"what is the symbol for gold"
+"which element has atomic number 26"
+"list the planets"
+"what is the speed of light"
+"teach me the noble gases"
+"teach me the planets"
+"teach me the physical constants"
+"quiz me on the periodic table"
+"quiz me on the planets"
+"quiz me on physical constants"
+"quiz me on science"                    (a bit of everything)
+"quiz me on what you taught me"
+"lær mig ædelgasserne"                  (Danish)
+"quiz mig i planeterne"                 (Danish)
+"hvad er lysets hastighed"              (Danish)
+```
 
-## A realistic v1 scope
+## What it knows
 
-1. Periodic table + solar system + a curated physical-constants list -
-   three well-scoped, stable topics rather than an open-ended
-   "general science facts" scope that would need constant upkeep.
-2. Facts mode: direct lookups and ordered recitations, same
-   `self.resources.load_dialog_file()`-per-row pattern
-   `ovos-skill-math-practice` already uses for table recitation.
-3. Quiz mode: reuse the exact same `generate_problem()` /
-   `_run_quiz()` architecture from `ovos-skill-math-practice` - the
-   scoring/question-loop logic doesn't need reinventing, just new
-   question-generation functions per topic.
-4. **Before bundling the periodic table data specifically**: check
-   Bowserinator/Periodic-Table-JSON's actual LICENSE file directly (not
-   assumed from README wording) - same diligence
-   `ovos-skill-sound-like`'s `CREDITS.md` applied to its bundled audio.
+- **The periodic table** - all 118 elements with symbol and atomic number.
+  Teaching goes through a group: the first ten, the alkali metals, the
+  alkaline earth metals, the halogens, the noble gases, or ten everyday
+  metals. Quizzes stick to the elements people meet in school and daily life.
+- **The solar system** - the eight planets in order, their size, their
+  distance from the Sun and how long a year lasts there.
+- **Numbers of nature** - eleven well known constants, from the speed of
+  light and absolute zero to the Planck and Avogadro constants. They are
+  taught the way they are usually said ("about 300 000 kilometres per
+  second"), and quizzed as A, B or C, since nobody says 6.674 × 10⁻¹¹ out
+  loud to be graded.
+
+## Quizzes
+
+Five questions, a mix of kinds:
+
+- *Which element has the symbol F E?* - say the element.
+- *What is the atomic number of iron?* - say the number.
+- *What is the symbol for gold? A: A G, B: A U or C: A L?* - say the letter.
+- *Which planet is number 4 from the sun? / What number is Mars? / Which is
+  bigger, Earth or Saturn?* - say the planet or the number.
+- *Which of these is the speed of light? A, B or C?* - say the letter.
+
+`"quiz me on what you taught me"` asks one question about each thing just
+taught - and only those. The teach-then-practice pattern is shared with
+[math-practice](https://github.com/emkay-voice/ovos-skill-math-practice)
+([issue #1](https://github.com/emkay-voice/ovos-skill-math-practice/issues/1))
+and [geography-practice](https://github.com/emkay-voice/ovos-skill-geography-practice).
+Say "stop" to end a quiz; a question nobody answers ends it too.
+
+## On a screen
+
+On a device with a screen - Emkay, a Mark II, any OVOS with a GUI - you see
+what is asked: the periodic table with the element's card (the asked part is
+a question mark), the planets next to the Sun, the constant's symbol and the
+A/B/C choices. A dot per question turns green or red, and the score comes at
+the end. Without a screen it is the same quiz by voice.
+
+## Settings
+
+| Setting | Default | |
+|---|---|---|
+| `show_pictures` | on | Show the pictures on the screen |
+
+## Languages
+
+English, Danish, German, Spanish, French, Italian, Dutch, Portuguese (Brazil
+and Portugal), Catalan, Galician and Basque. The element and planet names
+come from Wikidata in every language; the rest is translated by hand or
+machine-assisted - corrections are welcome.
+
+## Where the data comes from
+
+Nothing is fetched while the skill runs - it all ships with the skill.
+
+- **Elements and planet names**: [Wikidata](https://www.wikidata.org) (CC0),
+  saved in `data/elements.json` and `data/planets.json` by
+  `tools/build_data.py`. Run it again to refresh.
+- **Planet sizes, distances and years**: NASA/JPL (public domain), in
+  `tools/build_data.py`.
+- **Constants**: written for this skill, from CODATA and NASA values, in
+  `data/constants.json`.
+
+See [DEVELOPMENT.md](DEVELOPMENT.md) for how it is built.
+
+## Install
+
+```
+pip install ovos-skill-science-practice
+```
 
 ## Category
 **Education**
 
 ## Tags
-#science #education #trivia #quiz #idea #design-doc
-
-## Shared pattern: teach-then-practice
-
-Once proven, this skill should adopt the "teach, then quiz on what was
-taught" pattern being designed on `ovos-skill-math-practice`
-(see [issue #1](https://github.com/emkay-voice/ovos-skill-math-practice/issues/1))
-rather than only quizzing on arbitrary generated facts the user was
-never actually taught. Not re-designed here to avoid the same
-architecture being derived slightly differently in every `*-practice`
-README - the shared design lives in one place and every sibling skill
-points back to it.
+#science #education #chemistry #astronomy #physics #quiz #kids
 
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+
+Element and planet names from Wikidata (CC0). Planet figures from NASA/JPL (public domain).

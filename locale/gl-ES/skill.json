@@ -1,0 +1,31 @@
+{
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+  "package_name": "ovos-skill-science-practice",
+  "pip_spec": "ovos-skill-science-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Práctica de ciencias",
+  "description": "Práctica de ciencias - a táboa periódica, os planetas e as constantes físicas: datos, leccións e cuestionarios, con imaxes na pantalla. Totalmente sen conexión.",
+  "examples": [
+    "pregúntame sobre a táboa periódica",
+    "pregúntame sobre os planetas",
+    "pregúntame sobre constantes físicas",
+    "ensíname os gases nobres",
+    "ensíname os planetas",
+    "cal é o símbolo do ouro",
+    "cal é a velocidade da luz",
+    "pregúntame sobre o que me ensinaches"
+  ],
+  "tags": [
+    "ciencias",
+    "educación",
+    "química",
+    "astronomía",
+    "física",
+    "cuestionario",
+    "nenos",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png"
+}

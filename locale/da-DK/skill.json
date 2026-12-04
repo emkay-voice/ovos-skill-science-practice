@@ -1,0 +1,31 @@
+{
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+  "package_name": "ovos-skill-science-practice",
+  "pip_spec": "ovos-skill-science-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Naturvidenskabstræning",
+  "description": "Naturvidenskabstræning - det periodiske system, planeterne og fysiske konstanter: fakta, undervisning og quizzer, med billeder på skærmen. Fuldstændig offline.",
+  "examples": [
+    "quiz mig i det periodiske system",
+    "quiz mig i planeterne",
+    "quiz mig i fysiske konstanter",
+    "lær mig ædelgasserne",
+    "lær mig planeterne",
+    "hvad er symbolet for guld",
+    "hvad er lysets hastighed",
+    "quiz mig i det du lærte mig"
+  ],
+  "tags": [
+    "naturvidenskab",
+    "undervisning",
+    "kemi",
+    "astronomi",
+    "fysik",
+    "quiz",
+    "børn",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png"
+}

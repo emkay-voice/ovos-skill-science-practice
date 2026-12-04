@@ -1,0 +1,22 @@
+{"utterance": "quiz mich zum periodensystem", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "quiz mich zu den planeten", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "quiz mich zu physikalischen konstanten", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "bring mir die edelgase bei", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "bring mir die planeten bei", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
+{"utterance": "was ist das symbol für gold", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info"}
+{"utterance": "was ist die lichtgeschwindigkeit", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "quiz mich zu dem was du mir beigebracht hast", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "wie schnell ist licht", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "zähl die planeten auf", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "nenn die planeten", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "quiz mich zu konstanten", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "quiz mich zu den elementen", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "quiz mich zum sonnensystem", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "quiz mich zu naturwissenschaften", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "naturwissenschafts quiz", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "quiz mich zu dem was ich gerade gelernt habe", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "bring mir die physikalischen konstanten bei", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "erklär mir physikalische konstanten", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "bring mir die elemente bei", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "bring mir das periodensystem bei", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "erklär mir die planeten", "lang": "de-DE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}

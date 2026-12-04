@@ -1,0 +1,31 @@
+{
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+  "package_name": "ovos-skill-science-practice",
+  "pip_spec": "ovos-skill-science-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Naturwissenschaften üben",
+  "description": "Naturwissenschaften üben - das Periodensystem, die Planeten und physikalische Konstanten: Fakten, Lernen und Quiz, mit Bildern auf dem Bildschirm. Komplett offline.",
+  "examples": [
+    "quiz mich zum periodensystem",
+    "quiz mich zu den planeten",
+    "quiz mich zu physikalischen konstanten",
+    "bring mir die edelgase bei",
+    "bring mir die planeten bei",
+    "was ist das symbol für gold",
+    "was ist die lichtgeschwindigkeit",
+    "quiz mich zu dem was du mir beigebracht hast"
+  ],
+  "tags": [
+    "naturwissenschaft",
+    "bildung",
+    "chemie",
+    "astronomie",
+    "physik",
+    "quiz",
+    "kinder",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png"
+}

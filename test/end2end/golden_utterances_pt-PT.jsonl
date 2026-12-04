@@ -1,0 +1,22 @@
+{"utterance": "pergunta-me sobre a tabela periódica", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "pergunta-me sobre os planetas", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "pergunta-me sobre constantes físicas", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "ensina-me os gases nobres", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "ensina-me os planetas", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
+{"utterance": "qual é o símbolo do ouro", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info"}
+{"utterance": "qual é a velocidade da luz", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "pergunta-me sobre o que me ensinaste", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "quão rápida é a luz", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "diz os planetas", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "enumera os planetas", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "pergunta-me sobre as constantes", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "pergunta-me sobre os elementos", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "pergunta-me sobre o sistema solar", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "pergunta-me sobre ciências", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "quiz de ciências", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "faz-me um quiz sobre o que acabei de aprender", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "ensina-me as constantes físicas", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "fala-me das constantes físicas", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "ensina-me os elementos", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "ensina-me a tabela periódica", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "fala-me dos planetas", "lang": "pt-PT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}

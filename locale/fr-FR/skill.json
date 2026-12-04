@@ -1,0 +1,31 @@
+{
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+  "package_name": "ovos-skill-science-practice",
+  "pip_spec": "ovos-skill-science-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Entraînement en sciences",
+  "description": "Entraînement en sciences - le tableau périodique, les planètes et les constantes physiques : faits, leçons et quiz, avec des images à l'écran. Entièrement hors ligne.",
+  "examples": [
+    "interroge-moi sur le tableau périodique",
+    "interroge-moi sur les planètes",
+    "interroge-moi sur les constantes physiques",
+    "apprends-moi les gaz nobles",
+    "apprends-moi les planètes",
+    "quel est le symbole de l'or",
+    "quelle est la vitesse de la lumière",
+    "interroge-moi sur ce que tu m'as appris"
+  ],
+  "tags": [
+    "sciences",
+    "éducation",
+    "chimie",
+    "astronomie",
+    "physique",
+    "quiz",
+    "enfants",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png"
+}

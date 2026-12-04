@@ -1,0 +1,31 @@
+{
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+  "package_name": "ovos-skill-science-practice",
+  "pip_spec": "ovos-skill-science-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Wetenschap oefenen",
+  "description": "Wetenschap oefenen - het periodiek systeem, de planeten en natuurconstanten: feiten, lessen en quizzen, met plaatjes op het scherm. Volledig offline.",
+  "examples": [
+    "quiz me over het periodiek systeem",
+    "quiz me over de planeten",
+    "overhoor me over natuurkundige constanten",
+    "leer me de edelgassen",
+    "leer me de planeten",
+    "wat is het symbool van goud",
+    "wat is de lichtsnelheid",
+    "overhoor me over wat je me geleerd hebt"
+  ],
+  "tags": [
+    "wetenschap",
+    "onderwijs",
+    "scheikunde",
+    "sterrenkunde",
+    "natuurkunde",
+    "quiz",
+    "kinderen",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png"
+}

@@ -1,0 +1,31 @@
+{
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+  "package_name": "ovos-skill-science-practice",
+  "pip_spec": "ovos-skill-science-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Treino de ciências",
+  "description": "Treino de ciências - a tabela periódica, os planetas e as constantes físicas: factos, lições e quizzes, com imagens no ecrã. Totalmente offline.",
+  "examples": [
+    "pergunta-me sobre a tabela periódica",
+    "pergunta-me sobre os planetas",
+    "pergunta-me sobre constantes físicas",
+    "ensina-me os gases nobres",
+    "ensina-me os planetas",
+    "qual é o símbolo do ouro",
+    "qual é a velocidade da luz",
+    "pergunta-me sobre o que me ensinaste"
+  ],
+  "tags": [
+    "ciências",
+    "educação",
+    "química",
+    "astronomia",
+    "física",
+    "quiz",
+    "crianças",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png"
+}

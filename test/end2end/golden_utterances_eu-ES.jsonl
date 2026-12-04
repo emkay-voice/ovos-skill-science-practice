@@ -1,0 +1,22 @@
+{"utterance": "galdetu taula periodikoari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "galdetu planetei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "galdetu konstante fisikoei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "irakatsi gas nobleak", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "irakatsi planetak", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
+{"utterance": "zein da urrea elementuaren ikurra", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info"}
+{"utterance": "zein da argiaren abiadura", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "galdetu irakatsi didazunari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "zein azkarra da argia", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "esan planetak", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "zerrendatu planetak", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "galdetu konstanteei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "galdetu elementuei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "galdetu eguzki-sistemari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "galdetu zientziari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "zientzia galdetegia", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "egin galdetegi bat ikasi berri dudanari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "irakatsi konstante fisikoak", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "hitz egin konstante fisikoei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "irakatsi elementuak", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "irakatsi taula periodikoa", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "hitz egin planetei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}

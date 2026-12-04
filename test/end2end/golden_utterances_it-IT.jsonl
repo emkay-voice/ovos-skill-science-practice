@@ -1,0 +1,22 @@
+{"utterance": "fammi un quiz sulla tavola periodica", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "fammi un quiz sui pianeti", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "fammi un quiz sulle costanti fisiche", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "insegnami i gas nobili", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "insegnami i pianeti", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
+{"utterance": "qual è il simbolo dell'oro", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info"}
+{"utterance": "qual è la velocità della luce", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "interrogami su quello che mi hai insegnato", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "quanto è veloce la luce", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "elenca i pianeti", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "dimmi i pianeti", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "fammi un quiz sulle costanti", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "fammi un quiz sugli elementi", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "fammi un quiz sul sistema solare", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "fammi un quiz di scienze", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "quiz di scienze", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "fammi un quiz su quello che ho appena imparato", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "insegnami le costanti fisiche", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "parlami delle costanti fisiche", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "insegnami gli elementi", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "insegnami la tavola periodica", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "parlami dei pianeti", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}

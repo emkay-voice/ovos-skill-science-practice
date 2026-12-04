@@ -1,0 +1,1421 @@
+{
+ "about": "names: the first is how the constant is said in a sentence, the second (when there is one) its name on the screen, the rest other ways of asking for it. Hand-written for this skill (Apache-2.0). Values from CODATA 2018 and NASA, rounded the way they are taught. 'teach' is what is said when teaching; 'wrong' are the two wrong choices in the quiz, in the same form. A value is {\"n\": number} or {\"m\": mantissa, \"e\": exponent} (m x 10^e).",
+ "constants": [
+  {
+   "id": "light",
+   "symbol": "c",
+   "teach": {
+    "n": 300000,
+    "unit": "km_s",
+    "about": true
+   },
+   "wrong": [
+    {
+     "n": 30000,
+     "unit": "km_s"
+    },
+    {
+     "n": 3000000,
+     "unit": "km_s"
+    }
+   ],
+   "names": {
+    "en-US": [
+     "the speed of light",
+     "speed of light",
+     "light speed",
+     "how fast is light",
+     "how fast does light travel"
+    ],
+    "da-DK": [
+     "lysets hastighed",
+     "lysets hastighed",
+     "lyshastigheden",
+     "hvor hurtigt er lys",
+     "hvor hurtigt går lyset"
+    ],
+    "de-DE": [
+     "die Lichtgeschwindigkeit",
+     "Lichtgeschwindigkeit",
+     "Geschwindigkeit des Lichts",
+     "wie schnell ist Licht"
+    ],
+    "es-ES": [
+     "la velocidad de la luz",
+     "velocidad de la luz",
+     "qué tan rápida es la luz"
+    ],
+    "fr-FR": [
+     "la vitesse de la lumière",
+     "vitesse de la lumière"
+    ],
+    "it-IT": [
+     "la velocità della luce",
+     "velocità della luce"
+    ],
+    "nl-NL": [
+     "de lichtsnelheid",
+     "lichtsnelheid",
+     "snelheid van het licht",
+     "hoe snel is licht"
+    ],
+    "pt-BR": [
+     "a velocidade da luz",
+     "velocidade da luz"
+    ],
+    "pt-PT": [
+     "a velocidade da luz",
+     "velocidade da luz"
+    ],
+    "ca-ES": [
+     "la velocitat de la llum",
+     "velocitat de la llum"
+    ],
+    "gl-ES": [
+     "a velocidade da luz",
+     "velocidade da luz"
+    ],
+    "eu-ES": [
+     "argiaren abiadura"
+    ]
+   }
+  },
+  {
+   "id": "sound",
+   "symbol": "v",
+   "teach": {
+    "n": 340,
+    "unit": "m_s",
+    "about": true
+   },
+   "wrong": [
+    {
+     "n": 34,
+     "unit": "m_s"
+    },
+    {
+     "n": 3400,
+     "unit": "m_s"
+    }
+   ],
+   "names": {
+    "en-US": [
+     "the speed of sound in air",
+     "speed of sound",
+     "how fast is sound",
+     "how fast does sound travel"
+    ],
+    "da-DK": [
+     "lydens hastighed i luft",
+     "lydens hastighed",
+     "lydhastigheden",
+     "hvor hurtigt er lyd"
+    ],
+    "de-DE": [
+     "die Schallgeschwindigkeit in Luft",
+     "Schallgeschwindigkeit",
+     "wie schnell ist Schall"
+    ],
+    "es-ES": [
+     "la velocidad del sonido en el aire",
+     "velocidad del sonido"
+    ],
+    "fr-FR": [
+     "la vitesse du son dans l'air",
+     "vitesse du son"
+    ],
+    "it-IT": [
+     "la velocità del suono nell'aria",
+     "velocità del suono"
+    ],
+    "nl-NL": [
+     "de geluidssnelheid in lucht",
+     "geluidssnelheid",
+     "snelheid van het geluid",
+     "hoe snel is geluid"
+    ],
+    "pt-BR": [
+     "a velocidade do som no ar",
+     "velocidade do som"
+    ],
+    "pt-PT": [
+     "a velocidade do som no ar",
+     "velocidade do som"
+    ],
+    "ca-ES": [
+     "la velocitat del so a l'aire",
+     "velocitat del so"
+    ],
+    "gl-ES": [
+     "a velocidade do son no aire",
+     "velocidade do son"
+    ],
+    "eu-ES": [
+     "soinuaren abiadura airean",
+     "soinuaren abiadura"
+    ]
+   }
+  },
+  {
+   "id": "absolute_zero",
+   "symbol": "0 K",
+   "teach": {
+    "n": -273.15,
+    "unit": "celsius"
+   },
+   "wrong": [
+    {
+     "n": -100,
+     "unit": "celsius"
+    },
+    {
+     "n": -1000,
+     "unit": "celsius"
+    }
+   ],
+   "names": {
+    "en-US": [
+     "absolute zero"
+    ],
+    "da-DK": [
+     "det absolutte nulpunkt",
+     "absolut nulpunkt"
+    ],
+    "de-DE": [
+     "der absolute Nullpunkt",
+     "absoluter Nullpunkt"
+    ],
+    "es-ES": [
+     "el cero absoluto",
+     "cero absoluto"
+    ],
+    "fr-FR": [
+     "le zéro absolu",
+     "zéro absolu"
+    ],
+    "it-IT": [
+     "lo zero assoluto",
+     "zero assoluto"
+    ],
+    "nl-NL": [
+     "het absolute nulpunt",
+     "absoluut nulpunt",
+     "absolute nulpunt"
+    ],
+    "pt-BR": [
+     "o zero absoluto",
+     "zero absoluto"
+    ],
+    "pt-PT": [
+     "o zero absoluto",
+     "zero absoluto"
+    ],
+    "ca-ES": [
+     "el zero absolut",
+     "zero absolut"
+    ],
+    "gl-ES": [
+     "o cero absoluto",
+     "cero absoluto"
+    ],
+    "eu-ES": [
+     "zero absolutua",
+     "zero absolutua",
+     "zero absolutu"
+    ]
+   }
+  },
+  {
+   "id": "boiling_water",
+   "symbol": "H₂O",
+   "teach": {
+    "n": 100,
+    "unit": "celsius"
+   },
+   "wrong": [
+    {
+     "n": 50,
+     "unit": "celsius"
+    },
+    {
+     "n": 150,
+     "unit": "celsius"
+    }
+   ],
+   "names": {
+    "en-US": [
+     "the boiling point of water",
+     "boiling point of water",
+     "when does water boil"
+    ],
+    "da-DK": [
+     "vands kogepunkt",
+     "vandets kogepunkt",
+     "hvornår koger vand"
+    ],
+    "de-DE": [
+     "der Siedepunkt von Wasser",
+     "Siedepunkt von Wasser",
+     "wann kocht Wasser"
+    ],
+    "es-ES": [
+     "el punto de ebullición del agua",
+     "punto de ebullición del agua"
+    ],
+    "fr-FR": [
+     "le point d'ébullition de l'eau",
+     "point d'ébullition de l'eau"
+    ],
+    "it-IT": [
+     "il punto di ebollizione dell'acqua",
+     "punto di ebollizione dell'acqua"
+    ],
+    "nl-NL": [
+     "het kookpunt van water",
+     "kookpunt van water"
+    ],
+    "pt-BR": [
+     "o ponto de ebulição da água",
+     "ponto de ebulição da água"
+    ],
+    "pt-PT": [
+     "o ponto de ebulição da água",
+     "ponto de ebulição da água"
+    ],
+    "ca-ES": [
+     "el punt d'ebullició de l'aigua",
+     "punt d'ebullició de l'aigua"
+    ],
+    "gl-ES": [
+     "o punto de ebulición da auga",
+     "punto de ebulición da auga"
+    ],
+    "eu-ES": [
+     "uraren irakite-puntua",
+     "uraren irakite puntua"
+    ]
+   }
+  },
+  {
+   "id": "gravity",
+   "symbol": "g",
+   "teach": {
+    "n": 9.8,
+    "unit": "m_s2",
+    "about": true
+   },
+   "wrong": [
+    {
+     "n": 1.6,
+     "unit": "m_s2"
+    },
+    {
+     "n": 98,
+     "unit": "m_s2"
+    }
+   ],
+   "names": {
+    "en-US": [
+     "gravity at the Earth's surface",
+     "gravity on Earth",
+     "acceleration of gravity",
+     "standard gravity",
+     "gravity on earth"
+    ],
+    "da-DK": [
+     "tyngdeaccelerationen på Jorden",
+     "tyngdeaccelerationen",
+     "tyngdeacceleration"
+    ],
+    "de-DE": [
+     "die Erdbeschleunigung",
+     "Erdbeschleunigung",
+     "Fallbeschleunigung"
+    ],
+    "es-ES": [
+     "la aceleración de la gravedad en la Tierra",
+     "aceleración de la gravedad"
+    ],
+    "fr-FR": [
+     "l'accélération de la pesanteur sur Terre",
+     "accélération de la pesanteur"
+    ],
+    "it-IT": [
+     "l'accelerazione di gravità sulla Terra",
+     "accelerazione di gravità"
+    ],
+    "nl-NL": [
+     "de valversnelling op aarde",
+     "valversnelling"
+    ],
+    "pt-BR": [
+     "a aceleração da gravidade na Terra",
+     "aceleração da gravidade"
+    ],
+    "pt-PT": [
+     "a aceleração da gravidade na Terra",
+     "aceleração da gravidade"
+    ],
+    "ca-ES": [
+     "l'acceleració de la gravetat a la Terra",
+     "acceleració de la gravetat"
+    ],
+    "gl-ES": [
+     "a aceleración da gravidade na Terra",
+     "aceleración da gravidade"
+    ],
+    "eu-ES": [
+     "Lurreko grabitatearen azelerazioa",
+     "grabitatearen azelerazioa"
+    ]
+   }
+  },
+  {
+   "id": "G",
+   "symbol": "G",
+   "teach": {
+    "m": 6.674,
+    "e": -11,
+    "unit": "G"
+   },
+   "wrong": [
+    {
+     "m": 6.674,
+     "e": -5,
+     "unit": "G"
+    },
+    {
+     "m": 6.674,
+     "e": 11,
+     "unit": "G"
+    }
+   ],
+   "names": {
+    "en-US": [
+     "the gravitational constant",
+     "gravitational constant",
+     "newton's constant"
+    ],
+    "da-DK": [
+     "gravitationskonstanten",
+     "gravitationskonstant"
+    ],
+    "de-DE": [
+     "die Gravitationskonstante",
+     "Gravitationskonstante"
+    ],
+    "es-ES": [
+     "la constante de gravitación universal",
+     "constante de gravitación",
+     "constante gravitacional"
+    ],
+    "fr-FR": [
+     "la constante gravitationnelle",
+     "constante gravitationnelle",
+     "constante de gravitation"
+    ],
+    "it-IT": [
+     "la costante di gravitazione universale",
+     "costante di gravitazione",
+     "costante gravitazionale"
+    ],
+    "nl-NL": [
+     "de gravitatieconstante",
+     "gravitatieconstante"
+    ],
+    "pt-BR": [
+     "a constante gravitacional",
+     "constante gravitacional",
+     "constante da gravitação"
+    ],
+    "pt-PT": [
+     "a constante gravitacional",
+     "constante gravitacional",
+     "constante da gravitação"
+    ],
+    "ca-ES": [
+     "la constant de gravitació universal",
+     "constant de gravitació",
+     "constant gravitacional"
+    ],
+    "gl-ES": [
+     "a constante da gravitación universal",
+     "constante da gravitación",
+     "constante gravitacional"
+    ],
+    "eu-ES": [
+     "grabitazio-konstantea",
+     "grabitazio konstantea"
+    ]
+   }
+  },
+  {
+   "id": "planck",
+   "symbol": "h",
+   "teach": {
+    "m": 6.626,
+    "e": -34,
+    "unit": "J_s"
+   },
+   "wrong": [
+    {
+     "m": 6.626,
+     "e": -14,
+     "unit": "J_s"
+    },
+    {
+     "m": 6.626,
+     "e": 34,
+     "unit": "J_s"
+    }
+   ],
+   "names": {
+    "en-US": [
+     "the Planck constant",
+     "Planck constant",
+     "Planck's constant"
+    ],
+    "da-DK": [
+     "Plancks konstant",
+     "Plancks konstant",
+     "Planck konstanten"
+    ],
+    "de-DE": [
+     "die Planck-Konstante",
+     "Planck-Konstante",
+     "Plancksches Wirkungsquantum",
+     "Planck Konstante"
+    ],
+    "es-ES": [
+     "la constante de Planck",
+     "constante de Planck"
+    ],
+    "fr-FR": [
+     "la constante de Planck",
+     "constante de Planck"
+    ],
+    "it-IT": [
+     "la costante di Planck",
+     "costante di Planck"
+    ],
+    "nl-NL": [
+     "de constante van Planck",
+     "constante van Planck"
+    ],
+    "pt-BR": [
+     "a constante de Planck",
+     "constante de Planck"
+    ],
+    "pt-PT": [
+     "a constante de Planck",
+     "constante de Planck"
+    ],
+    "ca-ES": [
+     "la constant de Planck",
+     "constant de Planck"
+    ],
+    "gl-ES": [
+     "a constante de Planck",
+     "constante de Planck"
+    ],
+    "eu-ES": [
+     "Plancken konstantea",
+     "Planck konstantea"
+    ]
+   }
+  },
+  {
+   "id": "charge",
+   "symbol": "e",
+   "teach": {
+    "m": 1.602,
+    "e": -19,
+    "unit": "C"
+   },
+   "wrong": [
+    {
+     "m": 1.602,
+     "e": -9,
+     "unit": "C"
+    },
+    {
+     "m": 1.602,
+     "e": 19,
+     "unit": "C"
+    }
+   ],
+   "names": {
+    "en-US": [
+     "the elementary charge",
+     "elementary charge",
+     "charge of an electron"
+    ],
+    "da-DK": [
+     "elementarladningen",
+     "elementarladning",
+     "elektronens ladning"
+    ],
+    "de-DE": [
+     "die Elementarladung",
+     "Elementarladung"
+    ],
+    "es-ES": [
+     "la carga elemental",
+     "carga elemental",
+     "carga del electrón"
+    ],
+    "fr-FR": [
+     "la charge élémentaire",
+     "charge élémentaire"
+    ],
+    "it-IT": [
+     "la carica elementare",
+     "carica elementare"
+    ],
+    "nl-NL": [
+     "de elementaire lading",
+     "elementaire lading",
+     "elementair ladingskwantum"
+    ],
+    "pt-BR": [
+     "a carga elementar",
+     "carga elementar"
+    ],
+    "pt-PT": [
+     "a carga elementar",
+     "carga elementar"
+    ],
+    "ca-ES": [
+     "la càrrega elemental",
+     "càrrega elemental"
+    ],
+    "gl-ES": [
+     "a carga elemental",
+     "carga elemental"
+    ],
+    "eu-ES": [
+     "oinarrizko karga elektrikoa",
+     "oinarrizko karga"
+    ]
+   }
+  },
+  {
+   "id": "avogadro",
+   "symbol": "Nᴀ",
+   "teach": {
+    "m": 6.022,
+    "e": 23,
+    "unit": "per_mol"
+   },
+   "wrong": [
+    {
+     "m": 6.022,
+     "e": 13,
+     "unit": "per_mol"
+    },
+    {
+     "m": 6.022,
+     "e": -23,
+     "unit": "per_mol"
+    }
+   ],
+   "names": {
+    "en-US": [
+     "the Avogadro constant",
+     "Avogadro constant",
+     "Avogadro's number",
+     "Avogadro number"
+    ],
+    "da-DK": [
+     "Avogadros konstant",
+     "Avogadros konstant",
+     "Avogadros tal",
+     "Avogadro konstanten"
+    ],
+    "de-DE": [
+     "die Avogadro-Konstante",
+     "Avogadro-Konstante",
+     "Avogadro Konstante",
+     "Avogadro-Zahl"
+    ],
+    "es-ES": [
+     "la constante de Avogadro",
+     "constante de Avogadro",
+     "número de Avogadro"
+    ],
+    "fr-FR": [
+     "la constante d'Avogadro",
+     "constante d'Avogadro",
+     "nombre d'Avogadro"
+    ],
+    "it-IT": [
+     "la costante di Avogadro",
+     "costante di Avogadro",
+     "numero di Avogadro"
+    ],
+    "nl-NL": [
+     "de constante van Avogadro",
+     "constante van Avogadro",
+     "getal van Avogadro"
+    ],
+    "pt-BR": [
+     "a constante de Avogadro",
+     "constante de Avogadro",
+     "número de Avogadro"
+    ],
+    "pt-PT": [
+     "a constante de Avogadro",
+     "constante de Avogadro",
+     "número de Avogadro"
+    ],
+    "ca-ES": [
+     "la constant d'Avogadro",
+     "constant d'Avogadro",
+     "nombre d'Avogadro"
+    ],
+    "gl-ES": [
+     "a constante de Avogadro",
+     "constante de Avogadro",
+     "número de Avogadro"
+    ],
+    "eu-ES": [
+     "Avogadroren konstantea",
+     "Avogadroren konstantea",
+     "Avogadroren zenbakia"
+    ]
+   }
+  },
+  {
+   "id": "light_year",
+   "symbol": "ly",
+   "teach": {
+    "m": 9.46,
+    "e": 12,
+    "unit": "km",
+    "about": true
+   },
+   "wrong": [
+    {
+     "m": 9.46,
+     "e": 6,
+     "unit": "km"
+    },
+    {
+     "m": 9.46,
+     "e": 20,
+     "unit": "km"
+    }
+   ],
+   "names": {
+    "en-US": [
+     "a light-year",
+     "light-year",
+     "light year",
+     "how long is a light year"
+    ],
+    "da-DK": [
+     "et lysår",
+     "lysår",
+     "hvor langt er et lysår"
+    ],
+    "de-DE": [
+     "ein Lichtjahr",
+     "Lichtjahr",
+     "wie weit ist ein Lichtjahr"
+    ],
+    "es-ES": [
+     "un año luz",
+     "año luz"
+    ],
+    "fr-FR": [
+     "une année-lumière",
+     "année-lumière",
+     "année lumière"
+    ],
+    "it-IT": [
+     "un anno luce",
+     "anno luce"
+    ],
+    "nl-NL": [
+     "een lichtjaar",
+     "lichtjaar"
+    ],
+    "pt-BR": [
+     "um ano-luz",
+     "ano-luz",
+     "ano luz"
+    ],
+    "pt-PT": [
+     "um ano-luz",
+     "ano-luz",
+     "ano luz"
+    ],
+    "ca-ES": [
+     "un any llum",
+     "any llum"
+    ],
+    "gl-ES": [
+     "un ano luz",
+     "ano luz"
+    ],
+    "eu-ES": [
+     "argi-urte bat",
+     "argi-urte",
+     "argi urte"
+    ]
+   }
+  },
+  {
+   "id": "sun_distance",
+   "symbol": "AU",
+   "teach": {
+    "n": 150,
+    "unit": "million_km",
+    "about": true
+   },
+   "wrong": [
+    {
+     "n": 15,
+     "unit": "million_km"
+    },
+    {
+     "n": 1500,
+     "unit": "million_km"
+    }
+   ],
+   "names": {
+    "en-US": [
+     "the distance from the Earth to the Sun",
+     "distance to the sun",
+     "how far is the sun",
+     "astronomical unit"
+    ],
+    "da-DK": [
+     "afstanden fra Jorden til Solen",
+     "afstanden til solen",
+     "hvor langt væk er solen",
+     "astronomisk enhed"
+    ],
+    "de-DE": [
+     "die Entfernung von der Erde zur Sonne",
+     "Entfernung zur Sonne",
+     "wie weit ist die Sonne",
+     "astronomische Einheit"
+    ],
+    "es-ES": [
+     "la distancia de la Tierra al Sol",
+     "distancia al sol",
+     "unidad astronómica"
+    ],
+    "fr-FR": [
+     "la distance de la Terre au Soleil",
+     "distance au soleil",
+     "unité astronomique"
+    ],
+    "it-IT": [
+     "la distanza dalla Terra al Sole",
+     "distanza dal sole",
+     "unità astronomica"
+    ],
+    "nl-NL": [
+     "de afstand van de aarde tot de zon",
+     "afstand tot de zon",
+     "astronomische eenheid"
+    ],
+    "pt-BR": [
+     "a distância da Terra ao Sol",
+     "distância até o sol",
+     "unidade astronômica"
+    ],
+    "pt-PT": [
+     "a distância da Terra ao Sol",
+     "distância ao sol",
+     "unidade astronómica"
+    ],
+    "ca-ES": [
+     "la distància de la Terra al Sol",
+     "distància al sol",
+     "unitat astronòmica"
+    ],
+    "gl-ES": [
+     "a distancia da Terra ao Sol",
+     "distancia ao sol",
+     "unidade astronómica"
+    ],
+    "eu-ES": [
+     "Lurretik Eguzkirainoko distantzia",
+     "eguzkirainoko distantzia",
+     "unitate astronomikoa"
+    ]
+   }
+  }
+ ],
+ "units": {
+  "en-US": {
+   "km_s": [
+    "km/s",
+    "kilometres per second"
+   ],
+   "m_s": [
+    "m/s",
+    "metres per second"
+   ],
+   "celsius": [
+    "°C",
+    "degrees Celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "metres per second squared"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton square metres per kilogram squared"
+   ],
+   "J_s": [
+    "J·s",
+    "joule seconds"
+   ],
+   "C": [
+    "C",
+    "coulombs"
+   ],
+   "per_mol": [
+    "/mol",
+    "per mole"
+   ],
+   "km": [
+    "km",
+    "kilometres"
+   ],
+   "million_km": [
+    "million km",
+    "million kilometres"
+   ]
+  },
+  "da-DK": {
+   "km_s": [
+    "km/s",
+    "kilometer i sekundet"
+   ],
+   "m_s": [
+    "m/s",
+    "meter i sekundet"
+   ],
+   "celsius": [
+    "°C",
+    "grader celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "meter per sekund i anden"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton kvadratmeter per kilogram i anden"
+   ],
+   "J_s": [
+    "J·s",
+    "joulesekunder"
+   ],
+   "C": [
+    "C",
+    "coulomb"
+   ],
+   "per_mol": [
+    "/mol",
+    "per mol"
+   ],
+   "km": [
+    "km",
+    "kilometer"
+   ],
+   "million_km": [
+    "mio. km",
+    "millioner kilometer"
+   ]
+  },
+  "de-DE": {
+   "km_s": [
+    "km/s",
+    "Kilometer pro Sekunde"
+   ],
+   "m_s": [
+    "m/s",
+    "Meter pro Sekunde"
+   ],
+   "celsius": [
+    "°C",
+    "Grad Celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "Meter pro Sekunde zum Quadrat"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "Newton Quadratmeter pro Kilogramm zum Quadrat"
+   ],
+   "J_s": [
+    "J·s",
+    "Joulesekunden"
+   ],
+   "C": [
+    "C",
+    "Coulomb"
+   ],
+   "per_mol": [
+    "/mol",
+    "pro Mol"
+   ],
+   "km": [
+    "km",
+    "Kilometer"
+   ],
+   "million_km": [
+    "Mio. km",
+    "Millionen Kilometer"
+   ]
+  },
+  "es-ES": {
+   "km_s": [
+    "km/s",
+    "kilómetros por segundo"
+   ],
+   "m_s": [
+    "m/s",
+    "metros por segundo"
+   ],
+   "celsius": [
+    "°C",
+    "grados Celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "metros por segundo al cuadrado"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton metro cuadrado por kilogramo al cuadrado"
+   ],
+   "J_s": [
+    "J·s",
+    "julios segundo"
+   ],
+   "C": [
+    "C",
+    "culombios"
+   ],
+   "per_mol": [
+    "/mol",
+    "por mol"
+   ],
+   "km": [
+    "km",
+    "kilómetros"
+   ],
+   "million_km": [
+    "millones de km",
+    "millones de kilómetros"
+   ]
+  },
+  "fr-FR": {
+   "km_s": [
+    "km/s",
+    "kilomètres par seconde"
+   ],
+   "m_s": [
+    "m/s",
+    "mètres par seconde"
+   ],
+   "celsius": [
+    "°C",
+    "degrés Celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "mètres par seconde carrée"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton mètre carré par kilogramme carré"
+   ],
+   "J_s": [
+    "J·s",
+    "joules seconde"
+   ],
+   "C": [
+    "C",
+    "coulombs"
+   ],
+   "per_mol": [
+    "/mol",
+    "par mole"
+   ],
+   "km": [
+    "km",
+    "kilomètres"
+   ],
+   "million_km": [
+    "millions de km",
+    "millions de kilomètres"
+   ]
+  },
+  "it-IT": {
+   "km_s": [
+    "km/s",
+    "chilometri al secondo"
+   ],
+   "m_s": [
+    "m/s",
+    "metri al secondo"
+   ],
+   "celsius": [
+    "°C",
+    "gradi Celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "metri al secondo quadrato"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton metro quadrato su chilogrammo quadrato"
+   ],
+   "J_s": [
+    "J·s",
+    "joule secondo"
+   ],
+   "C": [
+    "C",
+    "coulomb"
+   ],
+   "per_mol": [
+    "/mol",
+    "per mole"
+   ],
+   "km": [
+    "km",
+    "chilometri"
+   ],
+   "million_km": [
+    "milioni di km",
+    "milioni di chilometri"
+   ]
+  },
+  "nl-NL": {
+   "km_s": [
+    "km/s",
+    "kilometer per seconde"
+   ],
+   "m_s": [
+    "m/s",
+    "meter per seconde"
+   ],
+   "celsius": [
+    "°C",
+    "graden Celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "meter per seconde kwadraat"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton vierkante meter per kilogram kwadraat"
+   ],
+   "J_s": [
+    "J·s",
+    "joule seconde"
+   ],
+   "C": [
+    "C",
+    "coulomb"
+   ],
+   "per_mol": [
+    "/mol",
+    "per mol"
+   ],
+   "km": [
+    "km",
+    "kilometer"
+   ],
+   "million_km": [
+    "miljoen km",
+    "miljoen kilometer"
+   ]
+  },
+  "pt-BR": {
+   "km_s": [
+    "km/s",
+    "quilômetros por segundo"
+   ],
+   "m_s": [
+    "m/s",
+    "metros por segundo"
+   ],
+   "celsius": [
+    "°C",
+    "graus Celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "metros por segundo ao quadrado"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton metro quadrado por quilograma ao quadrado"
+   ],
+   "J_s": [
+    "J·s",
+    "joules segundo"
+   ],
+   "C": [
+    "C",
+    "coulombs"
+   ],
+   "per_mol": [
+    "/mol",
+    "por mol"
+   ],
+   "km": [
+    "km",
+    "quilômetros"
+   ],
+   "million_km": [
+    "milhões de km",
+    "milhões de quilômetros"
+   ]
+  },
+  "pt-PT": {
+   "km_s": [
+    "km/s",
+    "quilómetros por segundo"
+   ],
+   "m_s": [
+    "m/s",
+    "metros por segundo"
+   ],
+   "celsius": [
+    "°C",
+    "graus Celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "metros por segundo ao quadrado"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton metro quadrado por quilograma ao quadrado"
+   ],
+   "J_s": [
+    "J·s",
+    "joules segundo"
+   ],
+   "C": [
+    "C",
+    "coulombs"
+   ],
+   "per_mol": [
+    "/mol",
+    "por mole"
+   ],
+   "km": [
+    "km",
+    "quilómetros"
+   ],
+   "million_km": [
+    "milhões de km",
+    "milhões de quilómetros"
+   ]
+  },
+  "ca-ES": {
+   "km_s": [
+    "km/s",
+    "quilòmetres per segon"
+   ],
+   "m_s": [
+    "m/s",
+    "metres per segon"
+   ],
+   "celsius": [
+    "°C",
+    "graus Celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "metres per segon al quadrat"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton metre quadrat per quilogram al quadrat"
+   ],
+   "J_s": [
+    "J·s",
+    "joules segon"
+   ],
+   "C": [
+    "C",
+    "coulombs"
+   ],
+   "per_mol": [
+    "/mol",
+    "per mol"
+   ],
+   "km": [
+    "km",
+    "quilòmetres"
+   ],
+   "million_km": [
+    "milions de km",
+    "milions de quilòmetres"
+   ]
+  },
+  "gl-ES": {
+   "km_s": [
+    "km/s",
+    "quilómetros por segundo"
+   ],
+   "m_s": [
+    "m/s",
+    "metros por segundo"
+   ],
+   "celsius": [
+    "°C",
+    "graos Celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "metros por segundo ao cadrado"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton metro cadrado por quilogramo ao cadrado"
+   ],
+   "J_s": [
+    "J·s",
+    "joules segundo"
+   ],
+   "C": [
+    "C",
+    "coulombs"
+   ],
+   "per_mol": [
+    "/mol",
+    "por mol"
+   ],
+   "km": [
+    "km",
+    "quilómetros"
+   ],
+   "million_km": [
+    "millóns de km",
+    "millóns de quilómetros"
+   ]
+  },
+  "eu-ES": {
+   "km_s": [
+    "km/s",
+    "kilometro segundoko"
+   ],
+   "m_s": [
+    "m/s",
+    "metro segundoko"
+   ],
+   "celsius": [
+    "°C",
+    "gradu Celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "metro segundo karratuko"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton metro karratu kilogramo karratuko"
+   ],
+   "J_s": [
+    "J·s",
+    "joule segundo"
+   ],
+   "C": [
+    "C",
+    "coulomb"
+   ],
+   "per_mol": [
+    "/mol",
+    "mol bakoitzeko"
+   ],
+   "km": [
+    "km",
+    "kilometro"
+   ],
+   "million_km": [
+    "milioi km",
+    "milioi kilometro"
+   ]
+  }
+ },
+ "numbers": {
+  "en-US": {
+   "decimal": ".",
+   "minus": "minus",
+   "power": "{m} times ten to the power of {e}"
+  },
+  "da-DK": {
+   "decimal": ",",
+   "minus": "minus",
+   "power": "{m} gange ti i {e}"
+  },
+  "de-DE": {
+   "decimal": ",",
+   "minus": "minus",
+   "power": "{m} mal zehn hoch {e}"
+  },
+  "es-ES": {
+   "decimal": ",",
+   "minus": "menos",
+   "power": "{m} por diez elevado a {e}"
+  },
+  "fr-FR": {
+   "decimal": ",",
+   "minus": "moins",
+   "power": "{m} fois dix puissance {e}"
+  },
+  "it-IT": {
+   "decimal": ",",
+   "minus": "meno",
+   "power": "{m} per dieci alla {e}"
+  },
+  "nl-NL": {
+   "decimal": ",",
+   "minus": "min",
+   "power": "{m} keer tien tot de macht {e}"
+  },
+  "pt-BR": {
+   "decimal": ",",
+   "minus": "menos",
+   "power": "{m} vezes dez elevado a {e}"
+  },
+  "pt-PT": {
+   "decimal": ",",
+   "minus": "menos",
+   "power": "{m} vezes dez elevado a {e}"
+  },
+  "ca-ES": {
+   "decimal": ",",
+   "minus": "menys",
+   "power": "{m} per deu elevat a {e}"
+  },
+  "gl-ES": {
+   "decimal": ",",
+   "minus": "menos",
+   "power": "{m} por dez elevado a {e}"
+  },
+  "eu-ES": {
+   "decimal": ",",
+   "minus": "ken",
+   "power": "{m} bider hamar ber {e}"
+  }
+ }
+}

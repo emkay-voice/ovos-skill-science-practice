@@ -1,0 +1,31 @@
+{
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+  "package_name": "ovos-skill-science-practice",
+  "pip_spec": "ovos-skill-science-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Esercizi di scienze",
+  "description": "Esercizi di scienze - la tavola periodica, i pianeti e le costanti fisiche: fatti, lezioni e quiz, con immagini sullo schermo. Completamente offline.",
+  "examples": [
+    "fammi un quiz sulla tavola periodica",
+    "fammi un quiz sui pianeti",
+    "fammi un quiz sulle costanti fisiche",
+    "insegnami i gas nobili",
+    "insegnami i pianeti",
+    "qual è il simbolo dell'oro",
+    "qual è la velocità della luce",
+    "interrogami su quello che mi hai insegnato"
+  ],
+  "tags": [
+    "scienze",
+    "istruzione",
+    "chimica",
+    "astronomia",
+    "fisica",
+    "quiz",
+    "bambini",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png"
+}

@@ -1,0 +1,22 @@
+{"utterance": "quiz mig i det periodiske system", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "quiz mig i planeterne", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "quiz mig i fysiske konstanter", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "lær mig ædelgasserne", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "lær mig planeterne", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
+{"utterance": "hvad er symbolet for guld", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info"}
+{"utterance": "hvad er lysets hastighed", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "quiz mig i det du lærte mig", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "hvor hurtigt er lys", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "nævn planeterne", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "remsér planeterne", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "quiz mig i konstanter", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "quiz mig i grundstofferne", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "quiz mig i solsystemet", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "quiz mig i naturvidenskab", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "naturvidenskabsquiz", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "quiz mig i det jeg lige lærte", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "lær mig de fysiske konstanter", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "lær mig om fysiske konstanter", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "lær mig grundstofferne", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "lær mig det periodiske system", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "lær mig om planeterne", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}

@@ -1,0 +1,31 @@
+{
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+  "package_name": "ovos-skill-science-practice",
+  "pip_spec": "ovos-skill-science-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Pràctica de ciències",
+  "description": "Pràctica de ciències - la taula periòdica, els planetes i les constants físiques: dades, lliçons i qüestionaris, amb imatges a la pantalla. Completament fora de línia.",
+  "examples": [
+    "pregunta'm sobre la taula periòdica",
+    "pregunta'm sobre els planetes",
+    "pregunta'm sobre constants físiques",
+    "ensenya'm els gasos nobles",
+    "ensenya'm els planetes",
+    "quin és el símbol de l'or",
+    "quina és la velocitat de la llum",
+    "pregunta'm sobre el que m'has ensenyat"
+  ],
+  "tags": [
+    "ciències",
+    "educació",
+    "química",
+    "astronomia",
+    "física",
+    "qüestionari",
+    "nens",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png"
+}

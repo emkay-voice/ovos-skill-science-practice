@@ -1,0 +1,7135 @@
+{
+ "source": "Wikidata (CC0), https://www.wikidata.org",
+ "elements": [
+  {
+   "number": 1,
+   "symbol": "H",
+   "qid": "Q556",
+   "names": {
+    "ca-ES": {
+     "name": "hidrogen",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "brint",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Wasserstoff",
+     "aliases": [
+      "Hydrogen"
+     ]
+    },
+    "en-US": {
+     "name": "hydrogen",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "hidrógeno",
+     "aliases": [
+      "protio",
+      "elemento uno",
+      "hidrogeno",
+      "primer elemento"
+     ]
+    },
+    "eu-ES": {
+     "name": "hidrogeno",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "hydrogène",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "hidróxeno",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "idrogeno",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "waterstof",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "hidrogênio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "hidrogénio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 2,
+   "symbol": "He",
+   "qid": "Q560",
+   "names": {
+    "ca-ES": {
+     "name": "heli",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "helium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Helium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "helium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "helio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "helio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "hélium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "helio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "elio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "helium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "hélio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "hélio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 3,
+   "symbol": "Li",
+   "qid": "Q568",
+   "names": {
+    "ca-ES": {
+     "name": "liti",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "lithium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Lithium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "lithium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "litio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "litio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "lithium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "litio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "litio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "lithium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "lítio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "lítio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 4,
+   "symbol": "Be",
+   "qid": "Q569",
+   "names": {
+    "ca-ES": {
+     "name": "beril·li",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "beryllium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Beryllium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "beryllium",
+     "aliases": [
+      "glucineum"
+     ]
+    },
+    "es-ES": {
+     "name": "berilio",
+     "aliases": [
+      "glucinio"
+     ]
+    },
+    "eu-ES": {
+     "name": "berilio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "béryllium",
+     "aliases": [
+      "glucinium"
+     ]
+    },
+    "gl-ES": {
+     "name": "berilio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "berillio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "beryllium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "berílio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "berílio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 5,
+   "symbol": "B",
+   "qid": "Q618",
+   "names": {
+    "ca-ES": {
+     "name": "bor",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "bor",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Bor",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "boron",
+     "aliases": [
+      "boracium"
+     ]
+    },
+    "es-ES": {
+     "name": "boro",
+     "aliases": [
+      "quinto elemento",
+      "boracium",
+      "elemento quinto"
+     ]
+    },
+    "eu-ES": {
+     "name": "boro",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "bore",
+     "aliases": [
+      "boracium"
+     ]
+    },
+    "gl-ES": {
+     "name": "boro",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "boro",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "boor",
+     "aliases": [
+      "borium"
+     ]
+    },
+    "pt-BR": {
+     "name": "boro",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "boro",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 6,
+   "symbol": "C",
+   "qid": "Q623",
+   "names": {
+    "ca-ES": {
+     "name": "carboni",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "carbon",
+     "aliases": [
+      "karbon",
+      "kulstof"
+     ]
+    },
+    "de-DE": {
+     "name": "Kohlenstoff",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "carbon",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "carbono",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "karbono",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "carbone",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "carbono",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "carbonio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "koolstof",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "carbono",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "carbono",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 7,
+   "symbol": "N",
+   "qid": "Q627",
+   "names": {
+    "ca-ES": {
+     "name": "nitrogen",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "kvælstof",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Stickstoff",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "nitrogen",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "nitrógeno",
+     "aliases": [
+      "azoe",
+      "ázoe",
+      "nitrogeno"
+     ]
+    },
+    "eu-ES": {
+     "name": "Nitrogeno",
+     "aliases": [
+      "Azota",
+      "Gatzugai"
+     ]
+    },
+    "fr-FR": {
+     "name": "azote",
+     "aliases": [
+      "nitrogène"
+     ]
+    },
+    "gl-ES": {
+     "name": "nitróxeno",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "azoto",
+     "aliases": [
+      "nitrogen"
+     ]
+    },
+    "nl-NL": {
+     "name": "stikstof",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "nitrogênio",
+     "aliases": [
+      "azoto"
+     ]
+    },
+    "pt-PT": {
+     "name": "azoto",
+     "aliases": [
+      "nitrogénio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 8,
+   "symbol": "O",
+   "qid": "Q629",
+   "names": {
+    "ca-ES": {
+     "name": "oxigen",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "ilt",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Sauerstoff",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "oxygen",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "oxígeno",
+     "aliases": [
+      "oxigeno",
+      "átomo de oxígeno",
+      "elemento ocho",
+      "Octavo elemento"
+     ]
+    },
+    "eu-ES": {
+     "name": "oxigeno",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "oxygène",
+     "aliases": [
+      "atome d'oxygène"
+     ]
+    },
+    "gl-ES": {
+     "name": "osíxeno",
+     "aliases": [
+      "oxíxeno"
+     ]
+    },
+    "it-IT": {
+     "name": "ossigeno",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "zuurstof",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "oxigênio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "oxigénio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 9,
+   "symbol": "F",
+   "qid": "Q650",
+   "names": {
+    "ca-ES": {
+     "name": "fluor",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "fluor",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Fluor",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "fluorine",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "flúor",
+     "aliases": [
+      "fluor"
+     ]
+    },
+    "eu-ES": {
+     "name": "fluor",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "fluor",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "flúor",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "fluoro",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "fluor",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "flúor",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "flúor",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 10,
+   "symbol": "Ne",
+   "qid": "Q654",
+   "names": {
+    "ca-ES": {
+     "name": "neó",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "neon",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Neon",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "neon",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "neón",
+     "aliases": [
+      "neon"
+     ]
+    },
+    "eu-ES": {
+     "name": "neon",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "néon",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "neon",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "neon",
+     "aliases": [
+      "neo"
+     ]
+    },
+    "nl-NL": {
+     "name": "neon",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "neônio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "néon",
+     "aliases": [
+      "neão",
+      "neon",
+      "neônio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 11,
+   "symbol": "Na",
+   "qid": "Q658",
+   "names": {
+    "ca-ES": {
+     "name": "sodi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "natrium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Natrium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "sodium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "sodio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "sodio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "sodium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "sodio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "sodio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "natrium",
+     "aliases": [
+      "sodium"
+     ]
+    },
+    "pt-BR": {
+     "name": "sódio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "sódio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 12,
+   "symbol": "Mg",
+   "qid": "Q660",
+   "names": {
+    "ca-ES": {
+     "name": "magnesi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "magnesium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Magnesium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "magnesium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "magnesio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "magnesio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "magnésium",
+     "aliases": [
+      "magnesium"
+     ]
+    },
+    "gl-ES": {
+     "name": "magnesio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "magnesio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "magnesium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "magnésio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "magnésio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 13,
+   "symbol": "Al",
+   "qid": "Q663",
+   "names": {
+    "ca-ES": {
+     "name": "alumini",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "aluminium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Aluminium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "aluminium",
+     "aliases": [
+      "aluminum"
+     ]
+    },
+    "es-ES": {
+     "name": "aluminio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "aluminio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "aluminium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "aluminio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "alluminio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "aluminium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "alumínio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "alumínio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 14,
+   "symbol": "Si",
+   "qid": "Q670",
+   "names": {
+    "ca-ES": {
+     "name": "silici",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "silicium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Silicium",
+     "aliases": [
+      "Silizium"
+     ]
+    },
+    "en-US": {
+     "name": "silicon",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "silicio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "silizio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "silicium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "silicio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "silicio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "silicium",
+     "aliases": [
+      "kiezel"
+     ]
+    },
+    "pt-BR": {
+     "name": "silício",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "silício",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 15,
+   "symbol": "P",
+   "qid": "Q674",
+   "names": {
+    "ca-ES": {
+     "name": "fòsfor",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "fosfor",
+     "aliases": [
+      "phosphor"
+     ]
+    },
+    "de-DE": {
+     "name": "Phosphor",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "phosphorus",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "fósforo",
+     "aliases": [
+      "fosforo"
+     ]
+    },
+    "eu-ES": {
+     "name": "fosforo",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "phosphore",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "fósforo",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "fosforo",
+     "aliases": [
+      "fòsforo"
+     ]
+    },
+    "nl-NL": {
+     "name": "fosfor",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "fósforo",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "fósforo",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 16,
+   "symbol": "S",
+   "qid": "Q682",
+   "names": {
+    "ca-ES": {
+     "name": "sofre",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "svovl",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Schwefel",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "sulfur",
+     "aliases": [
+      "sulphur",
+      "brimstone"
+     ]
+    },
+    "es-ES": {
+     "name": "azufre",
+     "aliases": [
+      "sulfuro"
+     ]
+    },
+    "eu-ES": {
+     "name": "sufre",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "soufre",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "xofre",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "zolfo",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "zwavel",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "enxofre",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "enxofre",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 17,
+   "symbol": "Cl",
+   "qid": "Q688",
+   "names": {
+    "ca-ES": {
+     "name": "clor",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "klor",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Chlor",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "chlorine",
+     "aliases": [
+      "bertholite",
+      "₁₇Cl"
+     ]
+    },
+    "es-ES": {
+     "name": "cloro",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "kloro",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "chlore",
+     "aliases": [
+      "₁₇Cl",
+      "bertholite"
+     ]
+    },
+    "gl-ES": {
+     "name": "cloro",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "cloro",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "chloor",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "cloro",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "cloro",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 18,
+   "symbol": "Ar",
+   "qid": "Q696",
+   "names": {
+    "ca-ES": {
+     "name": "argó",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "argon",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Argon",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "argon",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "argón",
+     "aliases": [
+      "Argon"
+     ]
+    },
+    "eu-ES": {
+     "name": "argon",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "argon",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "argon",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "argon",
+     "aliases": [
+      "argo"
+     ]
+    },
+    "nl-NL": {
+     "name": "argon",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "argônio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "árgon",
+     "aliases": [
+      "argão",
+      "árgão",
+      "argónio",
+      "argônio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 19,
+   "symbol": "K",
+   "qid": "Q703",
+   "names": {
+    "ca-ES": {
+     "name": "potassi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "kalium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Kalium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "potassium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "potasio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "potasio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "potassium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "potasio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "potassio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "kalium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "potássio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "potássio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 20,
+   "symbol": "Ca",
+   "qid": "Q706",
+   "names": {
+    "ca-ES": {
+     "name": "calci",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "calcium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Calcium",
+     "aliases": [
+      "Kalzium"
+     ]
+    },
+    "en-US": {
+     "name": "calcium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "calcio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "kaltzio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "calcium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "calcio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "calcio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "calcium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "cálcio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "cálcio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 21,
+   "symbol": "Sc",
+   "qid": "Q713",
+   "names": {
+    "ca-ES": {
+     "name": "escandi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "scandium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Scandium",
+     "aliases": [
+      "Skandium",
+      "Eka-Bor"
+     ]
+    },
+    "en-US": {
+     "name": "scandium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "escandio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "eskandio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "scandium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "escandio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "scandio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "scandium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "escândio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "escândio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 22,
+   "symbol": "Ti",
+   "qid": "Q716",
+   "names": {
+    "ca-ES": {
+     "name": "titani",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "titan",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Titan",
+     "aliases": [
+      "Titanium"
+     ]
+    },
+    "en-US": {
+     "name": "titanium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "titanio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "titanio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "titane",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "titanio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "titanio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "titaan",
+     "aliases": [
+      "titanium"
+     ]
+    },
+    "pt-BR": {
+     "name": "titânio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "titânio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 23,
+   "symbol": "V",
+   "qid": "Q722",
+   "names": {
+    "ca-ES": {
+     "name": "vanadi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "vanadium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Vanadium",
+     "aliases": [
+      "Vanadin"
+     ]
+    },
+    "en-US": {
+     "name": "vanadium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "vanadio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "banadio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "vanadium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "vanadio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "vanadio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "vanadium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "vanádio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "vanádio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 24,
+   "symbol": "Cr",
+   "qid": "Q725",
+   "names": {
+    "ca-ES": {
+     "name": "crom",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "krom",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Chrom",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "chromium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "cromo",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "kromo",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "chrome",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "cromo",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "cromo",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "chroom",
+     "aliases": [
+      "chromium"
+     ]
+    },
+    "pt-BR": {
+     "name": "cromo",
+     "aliases": [
+      "crômio"
+     ]
+    },
+    "pt-PT": {
+     "name": "cromo",
+     "aliases": [
+      "crómio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 25,
+   "symbol": "Mn",
+   "qid": "Q731",
+   "names": {
+    "ca-ES": {
+     "name": "manganès",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "mangan",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Mangan",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "manganese",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "manganeso",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "manganeso",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "manganèse",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "manganeso",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "manganese",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "mangaan",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "manganês",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "manganês",
+     "aliases": [
+      "manganésio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 26,
+   "symbol": "Fe",
+   "qid": "Q677",
+   "names": {
+    "ca-ES": {
+     "name": "ferro",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "jern",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Eisen",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "iron",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "hierro",
+     "aliases": [
+      "ferrosa",
+      "ferroso",
+      "fierro",
+      "ferro"
+     ]
+    },
+    "eu-ES": {
+     "name": "burdina",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "fer",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "ferro",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "ferro",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "ijzer",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "ferro",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "ferro",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 27,
+   "symbol": "Co",
+   "qid": "Q740",
+   "names": {
+    "ca-ES": {
+     "name": "cobalt",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "kobolt",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Cobalt",
+     "aliases": [
+      "Kobalt"
+     ]
+    },
+    "en-US": {
+     "name": "cobalt",
+     "aliases": [
+      "₂₇Co"
+     ]
+    },
+    "es-ES": {
+     "name": "cobalto",
+     "aliases": [
+      "cobaltus"
+     ]
+    },
+    "eu-ES": {
+     "name": "kobalto",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "cobalt",
+     "aliases": [
+      "₂₇Co"
+     ]
+    },
+    "gl-ES": {
+     "name": "cobalto",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "cobalto",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "kobalt",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "cobalto",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "cobalto",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 28,
+   "symbol": "Ni",
+   "qid": "Q744",
+   "names": {
+    "ca-ES": {
+     "name": "níquel",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "nikkel",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Nickel",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "nickel",
+     "aliases": [
+      "nickel metal"
+     ]
+    },
+    "es-ES": {
+     "name": "níquel",
+     "aliases": [
+      "niquel"
+     ]
+    },
+    "eu-ES": {
+     "name": "nikel",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "nickel",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "níquel",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "nichel",
+     "aliases": [
+      "nichelio",
+      "nickel"
+     ]
+    },
+    "nl-NL": {
+     "name": "nikkel",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "níquel",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "níquel",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 29,
+   "symbol": "Cu",
+   "qid": "Q753",
+   "names": {
+    "ca-ES": {
+     "name": "coure",
+     "aliases": [
+      "aram"
+     ]
+    },
+    "da-DK": {
+     "name": "kobber",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Kupfer",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "copper",
+     "aliases": [
+      "Tatum-T"
+     ]
+    },
+    "es-ES": {
+     "name": "cobre",
+     "aliases": [
+      "cuprífera",
+      "cuprífero",
+      "cuprifera",
+      "cuprifero"
+     ]
+    },
+    "eu-ES": {
+     "name": "kobre",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "cuivre",
+     "aliases": [
+      "Tatum-T"
+     ]
+    },
+    "gl-ES": {
+     "name": "cobre",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "rame",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "koper",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "cobre",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "cobre",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 30,
+   "symbol": "Zn",
+   "qid": "Q758",
+   "names": {
+    "ca-ES": {
+     "name": "zinc",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "zink",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Zink",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "zinc",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "zinc",
+     "aliases": [
+      "cinc"
+     ]
+    },
+    "eu-ES": {
+     "name": "zink",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "zinc",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "cinc",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "zinco",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "zink",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "zinco",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "zinco",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 31,
+   "symbol": "Ga",
+   "qid": "Q861",
+   "names": {
+    "ca-ES": {
+     "name": "gal·li",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "gallium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Gallium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "gallium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "galio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "galio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "gallium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "galio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "gallio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "gallium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "gálio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "gálio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 32,
+   "symbol": "Ge",
+   "qid": "Q867",
+   "names": {
+    "ca-ES": {
+     "name": "germani",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "germanium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Germanium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "germanium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "germanio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "germanio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "germanium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "xermanio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "germanio",
+     "aliases": [
+      "ekasilicio"
+     ]
+    },
+    "nl-NL": {
+     "name": "germanium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "germânio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "germânio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 33,
+   "symbol": "As",
+   "qid": "Q871",
+   "names": {
+    "ca-ES": {
+     "name": "arsènic",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "arsen",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Arsen",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "arsenic",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "arsénico",
+     "aliases": [
+      "arsenico"
+     ]
+    },
+    "eu-ES": {
+     "name": "artseniko",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "arsenic",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "arsénico",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "arsenico",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "arseen",
+     "aliases": [
+      "arsenicum"
+     ]
+    },
+    "pt-BR": {
+     "name": "arsênio",
+     "aliases": [
+      "arsênico"
+     ]
+    },
+    "pt-PT": {
+     "name": "arsénio",
+     "aliases": [
+      "arsénico"
+     ]
+    }
+   }
+  },
+  {
+   "number": 34,
+   "symbol": "Se",
+   "qid": "Q876",
+   "names": {
+    "ca-ES": {
+     "name": "seleni",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "selen",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Selen",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "selenium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "selenio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "selenio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "sélénium",
+     "aliases": [
+      "selenium"
+     ]
+    },
+    "gl-ES": {
+     "name": "selenio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "selenio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "seleen",
+     "aliases": [
+      "selenium"
+     ]
+    },
+    "pt-BR": {
+     "name": "selênio",
+     "aliases": [
+      "selénio"
+     ]
+    },
+    "pt-PT": {
+     "name": "selénio",
+     "aliases": [
+      "selênio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 35,
+   "symbol": "Br",
+   "qid": "Q879",
+   "names": {
+    "ca-ES": {
+     "name": "brom",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "brom",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Brom",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "bromine",
+     "aliases": [
+      "₃₅Br"
+     ]
+    },
+    "es-ES": {
+     "name": "bromo",
+     "aliases": [
+      "bromino",
+      "fuego liquido",
+      "fuego líquido"
+     ]
+    },
+    "eu-ES": {
+     "name": "bromo",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "brome",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "bromo",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "bromo",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "broom",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "bromo",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "bromo",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 36,
+   "symbol": "Kr",
+   "qid": "Q888",
+   "names": {
+    "ca-ES": {
+     "name": "criptó",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "krypton",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Krypton",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "krypton",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "kriptón",
+     "aliases": [
+      "criptón",
+      "cripton",
+      "kripton"
+     ]
+    },
+    "eu-ES": {
+     "name": "kripton",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "krypton",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "cripton",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "kripton",
+     "aliases": [
+      "cripto",
+      "cripton",
+      "crypton",
+      "kripto"
+     ]
+    },
+    "nl-NL": {
+     "name": "krypton",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "criptônio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "crípton",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 37,
+   "symbol": "Rb",
+   "qid": "Q895",
+   "names": {
+    "ca-ES": {
+     "name": "rubidi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "rubidium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Rubidium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "rubidium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "rubidio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "rubidio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "rubidium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "rubidio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "rubidio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "rubidium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "rubídio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "rubídio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 38,
+   "symbol": "Sr",
+   "qid": "Q938",
+   "names": {
+    "ca-ES": {
+     "name": "estronci",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "strontium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Strontium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "strontium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "estroncio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "estrontzio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "strontium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "estroncio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "stronzio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "strontium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "estrôncio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "estrôncio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 39,
+   "symbol": "Y",
+   "qid": "Q941",
+   "names": {
+    "ca-ES": {
+     "name": "itri",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "yttrium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Yttrium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "yttrium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "itrio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "itrio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "yttrium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "itrio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "ittrio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "yttrium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "ítrio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "ítrio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 40,
+   "symbol": "Zr",
+   "qid": "Q1038",
+   "names": {
+    "ca-ES": {
+     "name": "zirconi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "zirkonium",
+     "aliases": [
+      "zirconium"
+     ]
+    },
+    "de-DE": {
+     "name": "Zirconium",
+     "aliases": [
+      "Zirkonium"
+     ]
+    },
+    "en-US": {
+     "name": "zirconium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "circonio",
+     "aliases": [
+      "zirconio"
+     ]
+    },
+    "eu-ES": {
+     "name": "zirkonio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "zirconium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "circonio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "zirconio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "zirkonium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "zircônio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "zircónio",
+     "aliases": [
+      "zircônio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 41,
+   "symbol": "Nb",
+   "qid": "Q1046",
+   "names": {
+    "ca-ES": {
+     "name": "niobi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "niobium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Niob",
+     "aliases": [
+      "Columbium",
+      "Niobium"
+     ]
+    },
+    "en-US": {
+     "name": "niobium",
+     "aliases": [
+      "columbite",
+      "columbium"
+     ]
+    },
+    "es-ES": {
+     "name": "niobio",
+     "aliases": [
+      "columbio"
+     ]
+    },
+    "eu-ES": {
+     "name": "niobio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "niobium",
+     "aliases": [
+      "columbium"
+     ]
+    },
+    "gl-ES": {
+     "name": "niobio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "niobio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "niobium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "nióbio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "nióbio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 42,
+   "symbol": "Mo",
+   "qid": "Q1053",
+   "names": {
+    "ca-ES": {
+     "name": "molibdè",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "molybdæn",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Molybdän",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "molybdenum",
+     "aliases": [
+      "molybdenum atom",
+      "elemental molybdenum",
+      "metallic molybdenum"
+     ]
+    },
+    "es-ES": {
+     "name": "molibdeno",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "molibdeno",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "molybdène",
+     "aliases": [
+      "atome de molybdène",
+      "molybdène élémental",
+      "molybdène métallique"
+     ]
+    },
+    "gl-ES": {
+     "name": "molibdeno",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "molibdeno",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "molybdeen",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "molibdênio",
+     "aliases": [
+      "molibdénio"
+     ]
+    },
+    "pt-PT": {
+     "name": "molibdénio",
+     "aliases": [
+      "molibdênio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 43,
+   "symbol": "Tc",
+   "qid": "Q1054",
+   "names": {
+    "ca-ES": {
+     "name": "tecneci",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "technetium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Technetium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "technetium",
+     "aliases": [
+      "eka-manganese",
+      "masurium",
+      "panormium"
+     ]
+    },
+    "es-ES": {
+     "name": "tecnecio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "teknezio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "technétium",
+     "aliases": [
+      "ékamanganèse",
+      "masurium",
+      "panormium",
+      "technetium"
+     ]
+    },
+    "gl-ES": {
+     "name": "tecnecio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "tecnezio",
+     "aliases": [
+      "tecneto"
+     ]
+    },
+    "nl-NL": {
+     "name": "technetium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "tecnécio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "tecnécio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 44,
+   "symbol": "Ru",
+   "qid": "Q1086",
+   "names": {
+    "ca-ES": {
+     "name": "ruteni",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "ruthenium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Ruthenium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "ruthenium",
+     "aliases": [
+      "vestium"
+     ]
+    },
+    "es-ES": {
+     "name": "rutenio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "rutenio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "ruthénium",
+     "aliases": [
+      "ruthenium",
+      "vestium"
+     ]
+    },
+    "gl-ES": {
+     "name": "rutenio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "rutenio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "ruthenium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "rutênio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "ruténio",
+     "aliases": [
+      "vestium"
+     ]
+    }
+   }
+  },
+  {
+   "number": 45,
+   "symbol": "Rh",
+   "qid": "Q1087",
+   "names": {
+    "ca-ES": {
+     "name": "rodi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "rhodium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Rhodium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "rhodium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "rodio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "rodio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "rhodium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "rodio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "rodio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "rodium",
+     "aliases": [
+      "rhodium"
+     ]
+    },
+    "pt-BR": {
+     "name": "ródio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "ródio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 46,
+   "symbol": "Pd",
+   "qid": "Q1089",
+   "names": {
+    "ca-ES": {
+     "name": "pal·ladi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "palladium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Palladium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "palladium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "paladio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "paladio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "palladium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "paladio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "palladio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "palladium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "paládio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "paládio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 47,
+   "symbol": "Ag",
+   "qid": "Q1090",
+   "names": {
+    "ca-ES": {
+     "name": "argent",
+     "aliases": [
+      "plata"
+     ]
+    },
+    "da-DK": {
+     "name": "sølv",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Silber",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "silver",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "plata",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "zilar",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "argent",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "prata",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "argento",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "zilver",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "prata",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "prata",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 48,
+   "symbol": "Cd",
+   "qid": "Q1091",
+   "names": {
+    "ca-ES": {
+     "name": "cadmi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "cadmium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Cadmium",
+     "aliases": [
+      "Kadmium"
+     ]
+    },
+    "en-US": {
+     "name": "cadmium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "cadmio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "kadmio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "cadmium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "cadmio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "cadmio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "cadmium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "cádmio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "cádmio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 49,
+   "symbol": "In",
+   "qid": "Q1094",
+   "names": {
+    "ca-ES": {
+     "name": "indi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "indium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Indium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "indium",
+     "aliases": [
+      "indium metal"
+     ]
+    },
+    "es-ES": {
+     "name": "indio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "indio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "indium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "indio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "indio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "indium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "índio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "índio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 50,
+   "symbol": "Sn",
+   "qid": "Q1096",
+   "names": {
+    "ca-ES": {
+     "name": "estany",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "tin",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Zinn",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "tin",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "estaño",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "eztainu",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "étain",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "estaño",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "stagno",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "tin",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "estanho",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "estanho",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 51,
+   "symbol": "Sb",
+   "qid": "Q1099",
+   "names": {
+    "ca-ES": {
+     "name": "antimoni",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "antimon",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Antimon",
+     "aliases": [
+      "Stibium"
+     ]
+    },
+    "en-US": {
+     "name": "antimony",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "antimonio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "antimonio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "antimoine",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "Antimonio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "antimonio",
+     "aliases": [
+      "stibium"
+     ]
+    },
+    "nl-NL": {
+     "name": "antimoon",
+     "aliases": [
+      "antimonium",
+      "stibium"
+     ]
+    },
+    "pt-BR": {
+     "name": "antimônio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "antimónio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 52,
+   "symbol": "Te",
+   "qid": "Q1100",
+   "names": {
+    "ca-ES": {
+     "name": "tel·luri",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "tellur",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Tellur",
+     "aliases": [
+      "Tellurium"
+     ]
+    },
+    "en-US": {
+     "name": "tellurium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "telurio",
+     "aliases": [
+      "teluro"
+     ]
+    },
+    "eu-ES": {
+     "name": "telurio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "tellure",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "telurio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "tellurio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "telluur",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "telúrio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "telúrio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 53,
+   "symbol": "I",
+   "qid": "Q1103",
+   "names": {
+    "ca-ES": {
+     "name": "iode",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "jod",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Iod",
+     "aliases": [
+      "Jod"
+     ]
+    },
+    "en-US": {
+     "name": "iodine",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "yodo",
+     "aliases": [
+      "iodo"
+     ]
+    },
+    "eu-ES": {
+     "name": "iodo",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "iode",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "iodo",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "iodio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "jood",
+     "aliases": [
+      "jodium"
+     ]
+    },
+    "pt-BR": {
+     "name": "iodo",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "iodo",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 54,
+   "symbol": "Xe",
+   "qid": "Q1106",
+   "names": {
+    "ca-ES": {
+     "name": "xenó",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "xenon",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Xenon",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "xenon",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "xenón",
+     "aliases": [
+      "xenon"
+     ]
+    },
+    "eu-ES": {
+     "name": "xenon",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "xénon",
+     "aliases": [
+      "xenon"
+     ]
+    },
+    "gl-ES": {
+     "name": "xenon",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "xeno",
+     "aliases": [
+      "xenon"
+     ]
+    },
+    "nl-NL": {
+     "name": "xenon",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "xenônio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "xenón",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 55,
+   "symbol": "Cs",
+   "qid": "Q1108",
+   "names": {
+    "ca-ES": {
+     "name": "cesi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "cæsium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Caesium",
+     "aliases": [
+      "Cäsium",
+      "Zäsium",
+      "Cæsium",
+      "Cesium"
+     ]
+    },
+    "en-US": {
+     "name": "caesium",
+     "aliases": [
+      "cesium",
+      "cæsium"
+     ]
+    },
+    "es-ES": {
+     "name": "cesio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "zesio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "césium",
+     "aliases": [
+      "cæsium",
+      "cesium"
+     ]
+    },
+    "gl-ES": {
+     "name": "cesio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "cesio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "cesium",
+     "aliases": [
+      "caesium"
+     ]
+    },
+    "pt-BR": {
+     "name": "césio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "césio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 56,
+   "symbol": "Ba",
+   "qid": "Q1112",
+   "names": {
+    "ca-ES": {
+     "name": "bari",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "barium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Barium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "barium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "bario",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "bario",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "baryum",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "Bario",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "bario",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "barium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "bário",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "bário",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 57,
+   "symbol": "La",
+   "qid": "Q1801",
+   "names": {
+    "ca-ES": {
+     "name": "lantani",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "lanthan",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Lanthan",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "lanthanum",
+     "aliases": [
+      "metallic lanthanum"
+     ]
+    },
+    "es-ES": {
+     "name": "lantano",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "lantano",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "lanthane",
+     "aliases": [
+      "lanthanum métallique"
+     ]
+    },
+    "gl-ES": {
+     "name": "lantano",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "lantanio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "lanthaan",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "lantânio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "lantânio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 58,
+   "symbol": "Ce",
+   "qid": "Q1385",
+   "names": {
+    "ca-ES": {
+     "name": "ceri",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "cerium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Cer",
+     "aliases": [
+      "Zer",
+      "Cerium"
+     ]
+    },
+    "en-US": {
+     "name": "cerium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "cerio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "zerio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "cérium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "cerio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "cerio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "cerium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "cério",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "cério",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 59,
+   "symbol": "Pr",
+   "qid": "Q1386",
+   "names": {
+    "ca-ES": {
+     "name": "praseodimi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "praseodym",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Praseodym",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "praseodymium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "praseodimio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "praseodimio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "praséodyme",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "praseodimio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "praseodimio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "praseodymium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "praseodímio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "praseodímio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 60,
+   "symbol": "Nd",
+   "qid": "Q1388",
+   "names": {
+    "ca-ES": {
+     "name": "neodimi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "neodym",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Neodym",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "neodymium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "neodimio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "neodimio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "néodyme",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "neodimio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "neodimio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "neodymium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "neodímio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "neodímio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 61,
+   "symbol": "Pm",
+   "qid": "Q1809",
+   "names": {
+    "ca-ES": {
+     "name": "prometi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "promethium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Promethium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "promethium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "prometio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "prometio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "prométhium",
+     "aliases": [
+      "prométhéum"
+     ]
+    },
+    "gl-ES": {
+     "name": "promecio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "promezio",
+     "aliases": [
+      "prometeo"
+     ]
+    },
+    "nl-NL": {
+     "name": "promethium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "promécio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "promécio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 62,
+   "symbol": "Sm",
+   "qid": "Q1819",
+   "names": {
+    "ca-ES": {
+     "name": "samari",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "samarium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Samarium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "samarium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "samario",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "samario",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "samarium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "samario",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "samario",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "samarium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "samário",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "samário",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 63,
+   "symbol": "Eu",
+   "qid": "Q1396",
+   "names": {
+    "ca-ES": {
+     "name": "europi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "europium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Europium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "europium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "europio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "europio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "europium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "europio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "europio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "europium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "európio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "európio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 64,
+   "symbol": "Gd",
+   "qid": "Q1832",
+   "names": {
+    "ca-ES": {
+     "name": "gadolini",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "gadolinium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Gadolinium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "gadolinium",
+     "aliases": [
+      "gad",
+      "gadolininum",
+      "gadolinum"
+     ]
+    },
+    "es-ES": {
+     "name": "gadolinio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "gadolinio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "gadolinium",
+     "aliases": [
+      "gadolininum",
+      "gadolinum"
+     ]
+    },
+    "gl-ES": {
+     "name": "gadolinio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "gadolinio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "gadolinium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "gadolínio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "gadolínio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 65,
+   "symbol": "Tb",
+   "qid": "Q1838",
+   "names": {
+    "ca-ES": {
+     "name": "terbi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "terbium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Terbium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "terbium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "terbio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "terbio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "terbium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "terbio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "terbio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "terbium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "térbio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "térbio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 66,
+   "symbol": "Dy",
+   "qid": "Q1843",
+   "names": {
+    "ca-ES": {
+     "name": "disprosi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "dysprosium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Dysprosium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "dysprosium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "disprosio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "disprosio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "dysprosium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "disprosio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "disprosio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "dysprosium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "disprósio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "disprósio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 67,
+   "symbol": "Ho",
+   "qid": "Q1846",
+   "names": {
+    "ca-ES": {
+     "name": "holmi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "holmium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Holmium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "holmium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "holmio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "holmio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "holmium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "holmio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "olmio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "holmium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "hôlmio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "hólmio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 68,
+   "symbol": "Er",
+   "qid": "Q1849",
+   "names": {
+    "ca-ES": {
+     "name": "erbi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "erbium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Erbium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "erbium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "erbio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "erbio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "erbium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "erbio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "erbio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "erbium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "érbio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "érbio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 69,
+   "symbol": "Tm",
+   "qid": "Q1853",
+   "names": {
+    "ca-ES": {
+     "name": "tuli",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "thulium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Thulium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "thulium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "tulio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "tulio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "thulium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "tulio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "tulio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "thulium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "túlio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "túlio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 70,
+   "symbol": "Yb",
+   "qid": "Q1855",
+   "names": {
+    "ca-ES": {
+     "name": "iterbi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "ytterbium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Ytterbium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "ytterbium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "iterbio",
+     "aliases": [
+      "yterbio"
+     ]
+    },
+    "eu-ES": {
+     "name": "iterbio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "ytterbium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "iterbio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "itterbio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "ytterbium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "itérbio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "itérbio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 71,
+   "symbol": "Lu",
+   "qid": "Q1857",
+   "names": {
+    "ca-ES": {
+     "name": "luteci",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "lutetium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Lutetium",
+     "aliases": [
+      "Cassiopeium",
+      "Kassiopeium"
+     ]
+    },
+    "en-US": {
+     "name": "lutetium",
+     "aliases": [
+      "cassiopeium",
+      "cassiopium",
+      "lutecium"
+     ]
+    },
+    "es-ES": {
+     "name": "lutecio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "lutezio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "lutécium",
+     "aliases": [
+      "cassiopium",
+      "lutetium"
+     ]
+    },
+    "gl-ES": {
+     "name": "lutecio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "lutezio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "lutetium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "lutécio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "lutécio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 72,
+   "symbol": "Hf",
+   "qid": "Q1119",
+   "names": {
+    "ca-ES": {
+     "name": "hafni",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "hafnium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Hafnium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "hafnium",
+     "aliases": [
+      "celtium"
+     ]
+    },
+    "es-ES": {
+     "name": "hafnio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "hafnio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "hafnium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "hafnio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "afnio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "hafnium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "háfnio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "háfnio",
+     "aliases": [
+      "céltio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 73,
+   "symbol": "Ta",
+   "qid": "Q1123",
+   "names": {
+    "ca-ES": {
+     "name": "tàntal",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "tantal",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Tantal",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "tantalum",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "tántalo",
+     "aliases": [
+      "tantalio",
+      "tantalo"
+     ]
+    },
+    "eu-ES": {
+     "name": "tantalo",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "tantale",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "tántalo",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "tantalio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "tantaal",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "tântalo",
+     "aliases": [
+      "tantálio"
+     ]
+    },
+    "pt-PT": {
+     "name": "tântalo",
+     "aliases": [
+      "tantálio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 74,
+   "symbol": "W",
+   "qid": "Q743",
+   "names": {
+    "ca-ES": {
+     "name": "tungstè",
+     "aliases": [
+      "wolframi"
+     ]
+    },
+    "da-DK": {
+     "name": "wolfram",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Wolfram",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "tungsten",
+     "aliases": [
+      "wolfram"
+     ]
+    },
+    "es-ES": {
+     "name": "wolframio",
+     "aliases": [
+      "wólfram",
+      "tungsteno",
+      "volframio"
+     ]
+    },
+    "eu-ES": {
+     "name": "wolfram",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "tungstène",
+     "aliases": [
+      "wolfram"
+     ]
+    },
+    "gl-ES": {
+     "name": "volframio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "tungsteno",
+     "aliases": [
+      "wolframio"
+     ]
+    },
+    "nl-NL": {
+     "name": "wolfraam",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "tungstênio",
+     "aliases": [
+      "volfrâmio"
+     ]
+    },
+    "pt-PT": {
+     "name": "tungsténio",
+     "aliases": [
+      "volfrâmio",
+      "wolfrâmio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 75,
+   "symbol": "Re",
+   "qid": "Q737",
+   "names": {
+    "ca-ES": {
+     "name": "reni",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "rhenium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Rhenium",
+     "aliases": [
+      "Masurium"
+     ]
+    },
+    "en-US": {
+     "name": "rhenium",
+     "aliases": [
+      "nipponium"
+     ]
+    },
+    "es-ES": {
+     "name": "renio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "renio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "rhénium",
+     "aliases": [
+      "nipponium"
+     ]
+    },
+    "gl-ES": {
+     "name": "renio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "renio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "renium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "rênio",
+     "aliases": [
+      "renio"
+     ]
+    },
+    "pt-PT": {
+     "name": "rénio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 76,
+   "symbol": "Os",
+   "qid": "Q751",
+   "names": {
+    "ca-ES": {
+     "name": "osmi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "osmium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Osmium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "osmium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "osmio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "osmio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "osmium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "osmio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "osmio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "osmium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "ósmio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "ósmio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 77,
+   "symbol": "Ir",
+   "qid": "Q877",
+   "names": {
+    "ca-ES": {
+     "name": "iridi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "iridium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Iridium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "iridium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "iridio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "iridio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "iridium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "iridio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "iridio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "iridium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "irídio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "irídio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 78,
+   "symbol": "Pt",
+   "qid": "Q880",
+   "names": {
+    "ca-ES": {
+     "name": "platí",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "platin",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Platin",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "platinum",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "platino",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "platino",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "platine",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "platino",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "platino",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "platina",
+     "aliases": [
+      "platinum"
+     ]
+    },
+    "pt-BR": {
+     "name": "platina",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "platina",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 79,
+   "symbol": "Au",
+   "qid": "Q897",
+   "names": {
+    "ca-ES": {
+     "name": "or",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "guld",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Gold",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "gold",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "oro",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "urre",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "or",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "ouro",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "oro",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "goud",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "ouro",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "ouro",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 80,
+   "symbol": "Hg",
+   "qid": "Q925",
+   "names": {
+    "ca-ES": {
+     "name": "mercuri",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "kviksølv",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Quecksilber",
+     "aliases": [
+      "Hydrargyrum",
+      "Mercurium"
+     ]
+    },
+    "en-US": {
+     "name": "mercury",
+     "aliases": [
+      "quicksilver",
+      "hydrargyrum"
+     ]
+    },
+    "es-ES": {
+     "name": "mercurio",
+     "aliases": [
+      "Azogue",
+      "Hidrargirio"
+     ]
+    },
+    "eu-ES": {
+     "name": "merkurio",
+     "aliases": [
+      "zilarbizi"
+     ]
+    },
+    "fr-FR": {
+     "name": "mercure",
+     "aliases": [
+      "hydrargyrum",
+      "vif-argent"
+     ]
+    },
+    "gl-ES": {
+     "name": "mercurio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "mercurio",
+     "aliases": [
+      "argento vivo"
+     ]
+    },
+    "nl-NL": {
+     "name": "kwik",
+     "aliases": [
+      "kwikzilver"
+     ]
+    },
+    "pt-BR": {
+     "name": "mercúrio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "mercúrio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 81,
+   "symbol": "Tl",
+   "qid": "Q932",
+   "names": {
+    "ca-ES": {
+     "name": "tal·li",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "thallium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Thallium",
+     "aliases": [
+      "Thalium"
+     ]
+    },
+    "en-US": {
+     "name": "thallium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "talio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "talio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "thallium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "talio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "tallio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "thallium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "tálio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "tálio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 82,
+   "symbol": "Pb",
+   "qid": "Q708",
+   "names": {
+    "ca-ES": {
+     "name": "plom",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "bly",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Blei",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "lead",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "plomo",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "berun",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "plomb",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "chumbo",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "piombo",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "lood",
+     "aliases": [
+      "plumbum"
+     ]
+    },
+    "pt-BR": {
+     "name": "chumbo",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "chumbo",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 83,
+   "symbol": "Bi",
+   "qid": "Q942",
+   "names": {
+    "ca-ES": {
+     "name": "bismut",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "bismuth",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Bismut",
+     "aliases": [
+      "Wismut",
+      "Wismuth"
+     ]
+    },
+    "en-US": {
+     "name": "bismuth",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "bismuto",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "bismuto",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "bismuth",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "Bismuto",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "bismuto",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "bismut",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "bismuto",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "bismuto",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 84,
+   "symbol": "Po",
+   "qid": "Q979",
+   "names": {
+    "ca-ES": {
+     "name": "poloni",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "polonium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Polonium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "polonium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "polonio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "polonio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "polonium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "polonio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "polonio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "polonium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "polônio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "polónio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 85,
+   "symbol": "At",
+   "qid": "Q999",
+   "names": {
+    "ca-ES": {
+     "name": "àstat",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "astat",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Astat",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "astatine",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "ástato",
+     "aliases": [
+      "astato"
+     ]
+    },
+    "eu-ES": {
+     "name": "astato",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "astate",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "ástato",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "astato",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "astaat",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "astato",
+     "aliases": [
+      "astatínio",
+      "ástato"
+     ]
+    },
+    "pt-PT": {
+     "name": "astato",
+     "aliases": [
+      "astatínio",
+      "ástato"
+     ]
+    }
+   }
+  },
+  {
+   "number": 86,
+   "symbol": "Rn",
+   "qid": "Q1133",
+   "names": {
+    "ca-ES": {
+     "name": "radó",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "radon",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Radon",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "radon",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "radón",
+     "aliases": [
+      "radon"
+     ]
+    },
+    "eu-ES": {
+     "name": "radon",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "radon",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "radon",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "radon",
+     "aliases": [
+      "rado"
+     ]
+    },
+    "nl-NL": {
+     "name": "radon",
+     "aliases": [
+      "emanatie"
+     ]
+    },
+    "pt-BR": {
+     "name": "radônio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "radão",
+     "aliases": [
+      "rádon",
+      "radónio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 87,
+   "symbol": "Fr",
+   "qid": "Q671",
+   "names": {
+    "ca-ES": {
+     "name": "franci",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "francium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Francium",
+     "aliases": [
+      "Virginium"
+     ]
+    },
+    "en-US": {
+     "name": "francium",
+     "aliases": [
+      "catium",
+      "eka-caesium",
+      "eka-cesium"
+     ]
+    },
+    "es-ES": {
+     "name": "francio",
+     "aliases": [
+      "eka-cesio",
+      "catio",
+      "actinio K"
+     ]
+    },
+    "eu-ES": {
+     "name": "frantzio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "francium",
+     "aliases": [
+      "catium",
+      "eka-césium"
+     ]
+    },
+    "gl-ES": {
+     "name": "francio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "francio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "francium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "frâncio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "frâncio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 88,
+   "symbol": "Ra",
+   "qid": "Q1128",
+   "names": {
+    "ca-ES": {
+     "name": "radi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "radium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Radium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "radium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "radio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "radio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "radium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "radio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "radio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "radium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "rádio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "rádio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 89,
+   "symbol": "Ac",
+   "qid": "Q1121",
+   "names": {
+    "ca-ES": {
+     "name": "actini",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "actinium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Actinium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "actinium",
+     "aliases": [
+      "emanium"
+     ]
+    },
+    "es-ES": {
+     "name": "actinio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "aktinio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "actinium",
+     "aliases": [
+      "emanium"
+     ]
+    },
+    "gl-ES": {
+     "name": "actinio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "attinio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "actinium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "actínio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "actínio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 90,
+   "symbol": "Th",
+   "qid": "Q1115",
+   "names": {
+    "ca-ES": {
+     "name": "tori",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "thorium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Thorium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "thorium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "torio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "torio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "thorium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "torio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "torio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "thorium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "tório",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "tório",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 91,
+   "symbol": "Pa",
+   "qid": "Q1109",
+   "names": {
+    "ca-ES": {
+     "name": "protoactini",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "protactinium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Protactinium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "protactinium",
+     "aliases": [
+      "brevium",
+      "protoactinium"
+     ]
+    },
+    "es-ES": {
+     "name": "protactinio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "protaktinio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "protactinium",
+     "aliases": [
+      "brevium",
+      "protoactinium"
+     ]
+    },
+    "gl-ES": {
+     "name": "protactinio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "protoattinio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "protactinium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "protactínio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "protactínio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 92,
+   "symbol": "U",
+   "qid": "Q1098",
+   "names": {
+    "ca-ES": {
+     "name": "urani",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "uran",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Uran",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "uranium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "uranio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "uranio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "uranium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "uranio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "uranio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "uraan",
+     "aliases": [
+      "uranium"
+     ]
+    },
+    "pt-BR": {
+     "name": "urânio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "urânio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 93,
+   "symbol": "Np",
+   "qid": "Q1105",
+   "names": {
+    "ca-ES": {
+     "name": "neptuni",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "neptunium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Neptunium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "neptunium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "neptunio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "neptunio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "neptunium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "neptunio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "nettunio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "neptunium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "netúnio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "neptúnio",
+     "aliases": [
+      "netúnio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 94,
+   "symbol": "Pu",
+   "qid": "Q1102",
+   "names": {
+    "ca-ES": {
+     "name": "plutoni",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "plutonium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Plutonium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "plutonium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "plutonio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "plutonio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "plutonium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "plutonio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "plutonio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "plutonium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "plutônio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "plutónio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 95,
+   "symbol": "Am",
+   "qid": "Q1872",
+   "names": {
+    "ca-ES": {
+     "name": "americi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "americium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Americium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "americium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "americio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "amerizio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "américium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "americio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "americio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "americium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "amerício",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "amerício",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 96,
+   "symbol": "Cm",
+   "qid": "Q1876",
+   "names": {
+    "ca-ES": {
+     "name": "curi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "curium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Curium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "curium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "curio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "kurio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "curium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "curio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "curio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "curium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "cúrio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "cúrio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 97,
+   "symbol": "Bk",
+   "qid": "Q1882",
+   "names": {
+    "ca-ES": {
+     "name": "berkeli",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "berkelium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Berkelium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "berkelium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "berkelio",
+     "aliases": [
+      "berquelio"
+     ]
+    },
+    "eu-ES": {
+     "name": "berkelio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "berkélium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "Berquelio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "berkelio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "berkelium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "berquélio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "berquélio",
+     "aliases": [
+      "berkélio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 98,
+   "symbol": "Cf",
+   "qid": "Q1888",
+   "names": {
+    "ca-ES": {
+     "name": "californi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "californium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Californium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "californium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "californio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "kalifornio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "californium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "californio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "californio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "californium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "califórnio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "califórnio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 99,
+   "symbol": "Es",
+   "qid": "Q1892",
+   "names": {
+    "ca-ES": {
+     "name": "einsteini",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "einsteinium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Einsteinium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "einsteinium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "einstenio",
+     "aliases": [
+      "atenio"
+     ]
+    },
+    "eu-ES": {
+     "name": "einsteinio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "einsteinium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "Einsteinio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "einsteinio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "einsteinium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "einstênio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "einsténio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 100,
+   "symbol": "Fm",
+   "qid": "Q1896",
+   "names": {
+    "ca-ES": {
+     "name": "fermi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "fermium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Fermium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "fermium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "fermio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "fermio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "fermium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "fermio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "fermio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "fermium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "férmio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "férmio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 101,
+   "symbol": "Md",
+   "qid": "Q1898",
+   "names": {
+    "ca-ES": {
+     "name": "mendelevi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "mendelevium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Mendelevium",
+     "aliases": [
+      "Mendelejewium"
+     ]
+    },
+    "en-US": {
+     "name": "mendelevium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "mendelevio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "mendelevio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "mendélévium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "mendelevio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "mendelevio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "mendelevium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "mendelévio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "mendelévio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 102,
+   "symbol": "No",
+   "qid": "Q1901",
+   "names": {
+    "ca-ES": {
+     "name": "nobeli",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "nobelium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Nobelium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "nobelium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "nobelio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "nobelio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "nobélium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "nobelio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "nobelio",
+     "aliases": [
+      "unnilbio"
+     ]
+    },
+    "nl-NL": {
+     "name": "nobelium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "nobélio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "nobélio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 103,
+   "symbol": "Lr",
+   "qid": "Q1905",
+   "names": {
+    "ca-ES": {
+     "name": "lawrenci",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "lawrencium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Lawrencium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "lawrencium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "lawrencio",
+     "aliases": [
+      "laurencio"
+     ]
+    },
+    "eu-ES": {
+     "name": "lawrentzio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "lawrencium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "laurencio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "laurenzio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "lawrencium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "laurêncio",
+     "aliases": [
+      "lawrêncio"
+     ]
+    },
+    "pt-PT": {
+     "name": "laurêncio",
+     "aliases": [
+      "lawrêncio",
+      "unniltrío"
+     ]
+    }
+   }
+  },
+  {
+   "number": 104,
+   "symbol": "Rf",
+   "qid": "Q1226",
+   "names": {
+    "ca-ES": {
+     "name": "rutherfordi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "rutherfordium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Rutherfordium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "rutherfordium",
+     "aliases": [
+      "kurchatovium"
+     ]
+    },
+    "es-ES": {
+     "name": "rutherfordio",
+     "aliases": [
+      "kurchatovio"
+     ]
+    },
+    "eu-ES": {
+     "name": "rutherfordio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "rutherfordium",
+     "aliases": [
+      "kourchatovium",
+      "kourtchatovium"
+     ]
+    },
+    "gl-ES": {
+     "name": "rutherfordio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "rutherfordio",
+     "aliases": [
+      "curciatovio",
+      "kurciatovio",
+      "unnilquadio"
+     ]
+    },
+    "nl-NL": {
+     "name": "rutherfordium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "rutherfórdio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "rutherfórdio",
+     "aliases": [
+      "eka-háfnio",
+      "kurchatovium"
+     ]
+    }
+   }
+  },
+  {
+   "number": 105,
+   "symbol": "Db",
+   "qid": "Q1232",
+   "names": {
+    "ca-ES": {
+     "name": "dubni",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "dubnium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Dubnium",
+     "aliases": [
+      "Hahnium"
+     ]
+    },
+    "en-US": {
+     "name": "dubnium",
+     "aliases": [
+      "hahnium"
+     ]
+    },
+    "es-ES": {
+     "name": "dubnio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "dubnio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "dubnium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "dubnio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "dubnio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "dubnium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "dúbnio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "dúbnio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 106,
+   "symbol": "Sg",
+   "qid": "Q1234",
+   "names": {
+    "ca-ES": {
+     "name": "seaborgi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "seaborgium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Seaborgium",
+     "aliases": [
+      "Unnilhexium"
+     ]
+    },
+    "en-US": {
+     "name": "seaborgium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "seaborgio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "seaborgio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "seaborgium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "seaborgio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "seaborgio",
+     "aliases": [
+      "seaborghio",
+      "unnilexio"
+     ]
+    },
+    "nl-NL": {
+     "name": "seaborgium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "seabórgio",
+     "aliases": [
+      "eka-tungstênio"
+     ]
+    },
+    "pt-PT": {
+     "name": "seabórgio",
+     "aliases": [
+      "eka-tungsténio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 107,
+   "symbol": "Bh",
+   "qid": "Q1249",
+   "names": {
+    "ca-ES": {
+     "name": "bohri",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "bohrium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Bohrium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "bohrium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "bohrio",
+     "aliases": [
+      "gerphanio",
+      "nielsbohrio",
+      "unnilseptio"
+     ]
+    },
+    "eu-ES": {
+     "name": "bohrio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "bohrium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "bohrio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "bohrio",
+     "aliases": [
+      "borio",
+      "unnilseptio"
+     ]
+    },
+    "nl-NL": {
+     "name": "bohrium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "bóhrio",
+     "aliases": [
+      "eka-rênio"
+     ]
+    },
+    "pt-PT": {
+     "name": "bóhrio",
+     "aliases": [
+      "eka-rénio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 108,
+   "symbol": "Hs",
+   "qid": "Q1252",
+   "names": {
+    "ca-ES": {
+     "name": "hassi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "hassium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Hassium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "hassium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "hasio",
+     "aliases": [
+      "hassio",
+      "unniloctio"
+     ]
+    },
+    "eu-ES": {
+     "name": "hassio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "hassium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "hassio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "hassio",
+     "aliases": [
+      "assio",
+      "unniloctio"
+     ]
+    },
+    "nl-NL": {
+     "name": "hassium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "hássio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "hássio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 109,
+   "symbol": "Mt",
+   "qid": "Q1258",
+   "names": {
+    "ca-ES": {
+     "name": "meitneri",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "meitnerium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Meitnerium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "meitnerium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "meitnerio",
+     "aliases": [
+      "unnilenio",
+      "wolschakio"
+     ]
+    },
+    "eu-ES": {
+     "name": "meitnerio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "meitnérium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "meitnerio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "meitnerio",
+     "aliases": [
+      "unnilenio"
+     ]
+    },
+    "nl-NL": {
+     "name": "meitnerium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "meitnério",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "meitnério",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 110,
+   "symbol": "Ds",
+   "qid": "Q1266",
+   "names": {
+    "ca-ES": {
+     "name": "darmstadti",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "darmstadtium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Darmstadtium",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "darmstadtium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "darmstatio",
+     "aliases": [
+      "darmstadio",
+      "madveded",
+      "madvedevio",
+      "medvedio"
+     ]
+    },
+    "eu-ES": {
+     "name": "darmstadtio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "darmstadtium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "darmstadtio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "darmstadtio",
+     "aliases": [
+      "ununnilio"
+     ]
+    },
+    "nl-NL": {
+     "name": "darmstadtium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "darmstácio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "darmstácio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 111,
+   "symbol": "Rg",
+   "qid": "Q1272",
+   "names": {
+    "ca-ES": {
+     "name": "roentgeni",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "røntgenium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Roentgenium",
+     "aliases": [
+      "Unununium",
+      "Eka-Gold",
+      "Röntgenium"
+     ]
+    },
+    "en-US": {
+     "name": "roentgenium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "roentgenio",
+     "aliases": [
+      "plutirio",
+      "ununio",
+      "unununio"
+     ]
+    },
+    "eu-ES": {
+     "name": "roentgenio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "roentgenium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "roentgenio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "roentgenio",
+     "aliases": [
+      "unununio"
+     ]
+    },
+    "nl-NL": {
+     "name": "röntgenium",
+     "aliases": [
+      "roentgenium"
+     ]
+    },
+    "pt-BR": {
+     "name": "roentgênio",
+     "aliases": [
+      "ununúnio"
+     ]
+    },
+    "pt-PT": {
+     "name": "roentgénio",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "number": 112,
+   "symbol": "Cn",
+   "qid": "Q1278",
+   "names": {
+    "ca-ES": {
+     "name": "copernici",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "copernicium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Copernicium",
+     "aliases": [
+      "Eka-Quecksilber",
+      "Kopernizium",
+      "Ununbium"
+     ]
+    },
+    "en-US": {
+     "name": "copernicium",
+     "aliases": [
+      "ununnunium"
+     ]
+    },
+    "es-ES": {
+     "name": "copernicio",
+     "aliases": [
+      "ununbio"
+     ]
+    },
+    "eu-ES": {
+     "name": "kopernizio",
+     "aliases": [
+      "ununbio"
+     ]
+    },
+    "fr-FR": {
+     "name": "copernicium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "copernicio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "copernicio",
+     "aliases": [
+      "ununbio"
+     ]
+    },
+    "nl-NL": {
+     "name": "copernicium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "copernício",
+     "aliases": [
+      "copérnio"
+     ]
+    },
+    "pt-PT": {
+     "name": "copernício",
+     "aliases": [
+      "copérnio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 113,
+   "symbol": "Nh",
+   "qid": "Q1301",
+   "names": {
+    "ca-ES": {
+     "name": "nihoni",
+     "aliases": [
+      "ununtri"
+     ]
+    },
+    "da-DK": {
+     "name": "nihonium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Nihonium",
+     "aliases": [
+      "Ununtrium"
+     ]
+    },
+    "en-US": {
+     "name": "nihonium",
+     "aliases": [
+      "dvi-indium",
+      "eka-thallium",
+      "ununnubium"
+     ]
+    },
+    "es-ES": {
+     "name": "nihonio",
+     "aliases": [
+      "nihomio",
+      "ununtrio",
+      "tusfrano"
+     ]
+    },
+    "eu-ES": {
+     "name": "nihonio",
+     "aliases": [
+      "ununtrio"
+     ]
+    },
+    "fr-FR": {
+     "name": "nihonium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "nihonio",
+     "aliases": [
+      "ununtrio"
+     ]
+    },
+    "it-IT": {
+     "name": "nihonio",
+     "aliases": [
+      "ununtrio"
+     ]
+    },
+    "nl-NL": {
+     "name": "nihonium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "niônio",
+     "aliases": [
+      "nihônio",
+      "nihonium",
+      "unúntrio"
+     ]
+    },
+    "pt-PT": {
+     "name": "niónio",
+     "aliases": [
+      "eka-tálio",
+      "nihónio",
+      "nihonium",
+      "nipónio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 114,
+   "symbol": "Fl",
+   "qid": "Q1302",
+   "names": {
+    "ca-ES": {
+     "name": "flerovi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "flerovium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Flerovium",
+     "aliases": [
+      "Fljorowium",
+      "Ununquadium"
+     ]
+    },
+    "en-US": {
+     "name": "flerovium",
+     "aliases": []
+    },
+    "es-ES": {
+     "name": "flerovio",
+     "aliases": [
+      "ununcuadio"
+     ]
+    },
+    "eu-ES": {
+     "name": "flerovio",
+     "aliases": [
+      "ununkuadio"
+     ]
+    },
+    "fr-FR": {
+     "name": "flérovium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "flerovio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "flerovio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "flerovium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "fleróvio",
+     "aliases": [
+      "ununquádio"
+     ]
+    },
+    "pt-PT": {
+     "name": "fleróvio",
+     "aliases": [
+      "ununquádio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 115,
+   "symbol": "Mc",
+   "qid": "Q1303",
+   "names": {
+    "ca-ES": {
+     "name": "moscovi",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "moscovium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Moscovium",
+     "aliases": [
+      "Eka-Bismut"
+     ]
+    },
+    "en-US": {
+     "name": "moscovium",
+     "aliases": [
+      "eka-bismuth"
+     ]
+    },
+    "es-ES": {
+     "name": "moscovio",
+     "aliases": [
+      "ununpentio"
+     ]
+    },
+    "eu-ES": {
+     "name": "moskovio",
+     "aliases": [
+      "ununpentio"
+     ]
+    },
+    "fr-FR": {
+     "name": "moscovium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "moscovio",
+     "aliases": [
+      "ununpentio"
+     ]
+    },
+    "it-IT": {
+     "name": "moscovio",
+     "aliases": [
+      "ununpentio"
+     ]
+    },
+    "nl-NL": {
+     "name": "moscovium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "moscóvio",
+     "aliases": [
+      "ununpêntio"
+     ]
+    },
+    "pt-PT": {
+     "name": "moscóvio",
+     "aliases": [
+      "eka-bismuto",
+      "ununpêntio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 116,
+   "symbol": "Lv",
+   "qid": "Q1304",
+   "names": {
+    "ca-ES": {
+     "name": "livermori",
+     "aliases": [
+      "ununhexi"
+     ]
+    },
+    "da-DK": {
+     "name": "livermorium",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Livermorium",
+     "aliases": [
+      "Eka-Polonium",
+      "Ununhexium"
+     ]
+    },
+    "en-US": {
+     "name": "livermorium",
+     "aliases": [
+      "eka-polonium"
+     ]
+    },
+    "es-ES": {
+     "name": "livermorio",
+     "aliases": [
+      "ununhexio"
+     ]
+    },
+    "eu-ES": {
+     "name": "livermorio",
+     "aliases": [
+      "ununhexio"
+     ]
+    },
+    "fr-FR": {
+     "name": "livermorium",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "livermorio",
+     "aliases": [
+      "ununhexio"
+     ]
+    },
+    "it-IT": {
+     "name": "livermorio",
+     "aliases": [
+      "ununexio"
+     ]
+    },
+    "nl-NL": {
+     "name": "livermorium",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "livermório",
+     "aliases": [
+      "ununhexio",
+      "ununhéxio"
+     ]
+    },
+    "pt-PT": {
+     "name": "livermório",
+     "aliases": [
+      "ununhexio",
+      "ununhéxio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 117,
+   "symbol": "Ts",
+   "qid": "Q1306",
+   "names": {
+    "ca-ES": {
+     "name": "tennes",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "tennessin",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Tenness",
+     "aliases": [
+      "Eka-Astat",
+      "Ununseptium"
+     ]
+    },
+    "en-US": {
+     "name": "tennessine",
+     "aliases": [
+      "eka-astatine"
+     ]
+    },
+    "es-ES": {
+     "name": "teneso",
+     "aliases": [
+      "ununseptio"
+     ]
+    },
+    "eu-ES": {
+     "name": "teneso",
+     "aliases": [
+      "ununseptio"
+     ]
+    },
+    "fr-FR": {
+     "name": "tennesse",
+     "aliases": [
+      "eka-astatine"
+     ]
+    },
+    "gl-ES": {
+     "name": "ténnesso",
+     "aliases": [
+      "ununseptio"
+     ]
+    },
+    "it-IT": {
+     "name": "tennesso",
+     "aliases": [
+      "eka-astato",
+      "tennessinio",
+      "tennessio",
+      "ununseptio"
+     ]
+    },
+    "nl-NL": {
+     "name": "tennessine",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "tenessínio",
+     "aliases": [
+      "tenesso",
+      "tennessine",
+      "ununséptio"
+     ]
+    },
+    "pt-PT": {
+     "name": "tenessínio",
+     "aliases": [
+      "tenesso",
+      "tennessine",
+      "ununséptio"
+     ]
+    }
+   }
+  },
+  {
+   "number": 118,
+   "symbol": "Og",
+   "qid": "Q1307",
+   "names": {
+    "ca-ES": {
+     "name": "oganessó",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "oganesson",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Oganesson",
+     "aliases": [
+      "Eka-Radon",
+      "Ununoctium"
+     ]
+    },
+    "en-US": {
+     "name": "oganesson",
+     "aliases": [
+      "eka-radon"
+     ]
+    },
+    "es-ES": {
+     "name": "oganesón",
+     "aliases": [
+      "oganeson",
+      "ununoctio"
+     ]
+    },
+    "eu-ES": {
+     "name": "oganeson",
+     "aliases": [
+      "ununoktio"
+     ]
+    },
+    "fr-FR": {
+     "name": "oganesson",
+     "aliases": [
+      "eka-radon"
+     ]
+    },
+    "gl-ES": {
+     "name": "oganesson",
+     "aliases": [
+      "ununoctio"
+     ]
+    },
+    "it-IT": {
+     "name": "oganesson",
+     "aliases": [
+      "ununoctio",
+      "eka-radon",
+      "oganesso"
+     ]
+    },
+    "nl-NL": {
+     "name": "oganesson",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "oganessônio",
+     "aliases": [
+      "oganesson",
+      "ununóctio"
+     ]
+    },
+    "pt-PT": {
+     "name": "oganésson",
+     "aliases": [
+      "eka-radón",
+      "oganesson",
+      "ununóctio"
+     ]
+    }
+   }
+  }
+ ]
+}

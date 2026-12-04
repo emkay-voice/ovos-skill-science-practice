@@ -1,0 +1,669 @@
+{
+ "source": "Wikidata (CC0), https://www.wikidata.org",
+ "sun": {
+  "ca-ES": {
+   "name": "Sol",
+   "aliases": [
+    "Helios",
+    "el Sol"
+   ]
+  },
+  "da-DK": {
+   "name": "Solen",
+   "aliases": []
+  },
+  "de-DE": {
+   "name": "Sonne",
+   "aliases": [
+    "Helios"
+   ]
+  },
+  "en-US": {
+   "name": "Sun",
+   "aliases": [
+    "the Sun"
+   ]
+  },
+  "es-ES": {
+   "name": "Sol",
+   "aliases": [
+    "astro rey",
+    "helios",
+    "el Sol"
+   ]
+  },
+  "eu-ES": {
+   "name": "Eguzkia",
+   "aliases": [
+    "Eguzki",
+    "Ekia",
+    "Eki"
+   ]
+  },
+  "fr-FR": {
+   "name": "Soleil",
+   "aliases": [
+    "Sol",
+    "Helios",
+    "astre solaire",
+    "Ἥλιος"
+   ]
+  },
+  "gl-ES": {
+   "name": "Sol",
+   "aliases": []
+  },
+  "it-IT": {
+   "name": "Sole",
+   "aliases": []
+  },
+  "nl-NL": {
+   "name": "zon",
+   "aliases": [
+    "Sol",
+    "Helios",
+    "de Zon"
+   ]
+  },
+  "pt-BR": {
+   "name": "Sol",
+   "aliases": []
+  },
+  "pt-PT": {
+   "name": "Sol",
+   "aliases": [
+    "o Sol"
+   ]
+  }
+ },
+ "planets": [
+  {
+   "qid": "Q308",
+   "diameter_km": 4879,
+   "distance_mkm": 57.9,
+   "year_days": 88,
+   "names": {
+    "ca-ES": {
+     "name": "Mercuri",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "Merkur",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Merkur",
+     "aliases": [
+      "Sol I"
+     ]
+    },
+    "en-US": {
+     "name": "Mercury",
+     "aliases": [
+      "Hermes",
+      "Planet Mercury",
+      "Sol b",
+      "Sol I"
+     ]
+    },
+    "es-ES": {
+     "name": "Mercurio",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "Merkurio",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "Mercure",
+     "aliases": [
+      "Sol I"
+     ]
+    },
+    "gl-ES": {
+     "name": "Mercurio",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "Mercurio",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "Mercurius",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "Mercúrio",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "Mercúrio",
+     "aliases": [
+      "planeta Mercúrio"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q313",
+   "diameter_km": 12104,
+   "distance_mkm": 108.2,
+   "year_days": 225,
+   "names": {
+    "ca-ES": {
+     "name": "Venus",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "Venus",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Venus",
+     "aliases": [
+      "Sol II"
+     ]
+    },
+    "en-US": {
+     "name": "Venus",
+     "aliases": [
+      "Planet Venus"
+     ]
+    },
+    "es-ES": {
+     "name": "Venus",
+     "aliases": [
+      "Lucero del Alba"
+     ]
+    },
+    "eu-ES": {
+     "name": "Artizarra",
+     "aliases": [
+      "planeta-ahizpa"
+     ]
+    },
+    "fr-FR": {
+     "name": "Vénus",
+     "aliases": [
+      "Étoile du matin",
+      "Étoile du berger",
+      "Planète ardente",
+      "Sol II"
+     ]
+    },
+    "gl-ES": {
+     "name": "Venus",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "Venere",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "Venus",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "Vênus",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "Vénus",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "qid": "Q2",
+   "diameter_km": 12756,
+   "distance_mkm": 149.6,
+   "year_days": 365,
+   "names": {
+    "ca-ES": {
+     "name": "Terra",
+     "aliases": [
+      "el món",
+      "la terra",
+      "mare terra",
+      "planeta blau"
+     ]
+    },
+    "da-DK": {
+     "name": "Jorden",
+     "aliases": [
+      "Jordkloden",
+      "Kloden",
+      "Jord kloden"
+     ]
+    },
+    "de-DE": {
+     "name": "Erde",
+     "aliases": [
+      "Blauer Planet",
+      "Erdkörper",
+      "Welt"
+     ]
+    },
+    "en-US": {
+     "name": "Earth",
+     "aliases": [
+      "Planet Earth",
+      "The Earth",
+      "World",
+      "Mother Earth"
+     ]
+    },
+    "es-ES": {
+     "name": "Tierra",
+     "aliases": [
+      "el globo",
+      "el mundo",
+      "la Tierra",
+      "planeta Tierra"
+     ]
+    },
+    "eu-ES": {
+     "name": "Lurra",
+     "aliases": [
+      "Lur planeta",
+      "planeta urdina",
+      "mundua"
+     ]
+    },
+    "fr-FR": {
+     "name": "Terre",
+     "aliases": [
+      "la Terre",
+      "notre planète",
+      "Planète bleue",
+      "globe"
+     ]
+    },
+    "gl-ES": {
+     "name": "Terra",
+     "aliases": [
+      "planeta azul",
+      "planeta Terra"
+     ]
+    },
+    "it-IT": {
+     "name": "Terra",
+     "aliases": [
+      "globo terracqueo",
+      "globo terrestre",
+      "pianeta azzurro",
+      "pianeta Terra"
+     ]
+    },
+    "nl-NL": {
+     "name": "Aarde",
+     "aliases": [
+      "Aardbol",
+      "De Blauwe Parel",
+      "De Blauwe Planeet",
+      "Terra Mater"
+     ]
+    },
+    "pt-BR": {
+     "name": "Terra",
+     "aliases": [
+      "Pachamama"
+     ]
+    },
+    "pt-PT": {
+     "name": "Terra",
+     "aliases": [
+      "Globo Terrestre",
+      "Mãe-terra",
+      "Planeta Azul",
+      "Planeta Terra"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q111",
+   "diameter_km": 6792,
+   "distance_mkm": 228.0,
+   "year_days": 687,
+   "names": {
+    "ca-ES": {
+     "name": "Mart",
+     "aliases": [
+      "planeta roig",
+      "planeta vermell"
+     ]
+    },
+    "da-DK": {
+     "name": "Mars",
+     "aliases": [
+      "Den røde planet"
+     ]
+    },
+    "de-DE": {
+     "name": "Mars",
+     "aliases": [
+      "Roter Planet"
+     ]
+    },
+    "en-US": {
+     "name": "Mars",
+     "aliases": [
+      "Red Planet",
+      "Planet Mars"
+     ]
+    },
+    "es-ES": {
+     "name": "Marte",
+     "aliases": [
+      "planeta Marte",
+      "planeta Rojo",
+      "planeta marciano"
+     ]
+    },
+    "eu-ES": {
+     "name": "Marte",
+     "aliases": [
+      "Martitz",
+      "Planeta Gorria"
+     ]
+    },
+    "fr-FR": {
+     "name": "Mars",
+     "aliases": [
+      "Planète rouge"
+     ]
+    },
+    "gl-ES": {
+     "name": "Marte",
+     "aliases": [
+      "Planeta vermello"
+     ]
+    },
+    "it-IT": {
+     "name": "Marte",
+     "aliases": [
+      "Pianeta Marte",
+      "Pianeta rosso"
+     ]
+    },
+    "nl-NL": {
+     "name": "Mars",
+     "aliases": [
+      "De rode planeet"
+     ]
+    },
+    "pt-BR": {
+     "name": "Marte",
+     "aliases": [
+      "planeta Vermelho"
+     ]
+    },
+    "pt-PT": {
+     "name": "Marte",
+     "aliases": [
+      "planeta Marte"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q319",
+   "diameter_km": 142984,
+   "distance_mkm": 778.5,
+   "year_days": 4331,
+   "names": {
+    "ca-ES": {
+     "name": "Júpiter",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "Jupiter",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Jupiter",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "Jupiter",
+     "aliases": [
+      "Planet Jupiter",
+      "Sol V"
+     ]
+    },
+    "es-ES": {
+     "name": "Júpiter",
+     "aliases": [
+      "gigante gaseoso",
+      "Iúpiter",
+      "Júpiter planeta",
+      "planeta Júpiter"
+     ]
+    },
+    "eu-ES": {
+     "name": "Jupiter",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "Jupiter",
+     "aliases": [
+      "Sol f",
+      "Sol V"
+     ]
+    },
+    "gl-ES": {
+     "name": "Xúpiter",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "Giove",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "Jupiter",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "Júpiter",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "Júpiter",
+     "aliases": [
+      "planeta Júpiter"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q193",
+   "diameter_km": 120536,
+   "distance_mkm": 1432.0,
+   "year_days": 10747,
+   "names": {
+    "ca-ES": {
+     "name": "Saturn",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "Saturn",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Saturn",
+     "aliases": []
+    },
+    "en-US": {
+     "name": "Saturn",
+     "aliases": [
+      "Sol VI"
+     ]
+    },
+    "es-ES": {
+     "name": "Saturno",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "Saturno",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "Saturne",
+     "aliases": [
+      "Sol g",
+      "Sol VI"
+     ]
+    },
+    "gl-ES": {
+     "name": "Saturno",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "Saturno",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "Saturnus",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "Saturno",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "Saturno",
+     "aliases": []
+    }
+   }
+  },
+  {
+   "qid": "Q324",
+   "diameter_km": 51118,
+   "distance_mkm": 2867.0,
+   "year_days": 30589,
+   "names": {
+    "ca-ES": {
+     "name": "Urà",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "Uranus",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Uranus",
+     "aliases": [
+      "Sol VII"
+     ]
+    },
+    "en-US": {
+     "name": "Uranus",
+     "aliases": [
+      "Bulls-eye planet",
+      "Georgium Sidus",
+      "Planet Uranus",
+      "Sol h"
+     ]
+    },
+    "es-ES": {
+     "name": "Urano",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "Urano",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "Uranus",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "Urano",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "Urano",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "Uranus",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "Urano",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "Urano",
+     "aliases": [
+      "Úrano",
+      "planeta Úrano"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q332",
+   "diameter_km": 49528,
+   "distance_mkm": 4515.0,
+   "year_days": 60190,
+   "names": {
+    "ca-ES": {
+     "name": "Neptú",
+     "aliases": []
+    },
+    "da-DK": {
+     "name": "Neptun",
+     "aliases": []
+    },
+    "de-DE": {
+     "name": "Neptun",
+     "aliases": [
+      "Sol VIII"
+     ]
+    },
+    "en-US": {
+     "name": "Neptune",
+     "aliases": [
+      "Sol VIII"
+     ]
+    },
+    "es-ES": {
+     "name": "Neptuno",
+     "aliases": []
+    },
+    "eu-ES": {
+     "name": "Neptuno",
+     "aliases": []
+    },
+    "fr-FR": {
+     "name": "Neptune",
+     "aliases": []
+    },
+    "gl-ES": {
+     "name": "Neptuno",
+     "aliases": []
+    },
+    "it-IT": {
+     "name": "Nettuno",
+     "aliases": []
+    },
+    "nl-NL": {
+     "name": "Neptunus",
+     "aliases": []
+    },
+    "pt-BR": {
+     "name": "Netuno",
+     "aliases": []
+    },
+    "pt-PT": {
+     "name": "Neptuno",
+     "aliases": [
+      "planeta Neptuno"
+     ]
+    }
+   }
+  }
+ ]
+}

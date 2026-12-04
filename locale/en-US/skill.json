@@ -1,0 +1,31 @@
+{
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+  "package_name": "ovos-skill-science-practice",
+  "pip_spec": "ovos-skill-science-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Science Practice",
+  "description": "Science practice - the periodic table, the planets and physical constants: facts, teaching and quizzes, with pictures on the screen. Fully offline.",
+  "examples": [
+    "quiz me on the periodic table",
+    "quiz me on the planets",
+    "quiz me on physical constants",
+    "teach me the noble gases",
+    "teach me the planets",
+    "what is the symbol for gold",
+    "what is the speed of light",
+    "quiz me on what you taught me"
+  ],
+  "tags": [
+    "science",
+    "education",
+    "chemistry",
+    "astronomy",
+    "physics",
+    "quiz",
+    "kids",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png"
+}

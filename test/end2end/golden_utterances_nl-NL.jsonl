@@ -1,0 +1,23 @@
+{"utterance": "quiz me over het periodiek systeem", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "quiz me over de planeten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "overhoor me over natuurkundige constanten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "leer me de edelgassen", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "leer me de planeten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
+{"utterance": "wat is het symbool van goud", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info"}
+{"utterance": "wat is de lichtsnelheid", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "overhoor me over wat je me geleerd hebt", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "hoe snel is licht", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "noem de planeten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "som de planeten op", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "quiz me over constanten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "overhoor me over de elementen", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "overhoor me over de planeten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "quiz me over het zonnestelsel", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
+{"utterance": "overhoor me over wetenschap", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "wetenschapsquiz", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
+{"utterance": "quiz me over wat ik net geleerd heb", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "leer me de natuurconstanten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "vertel me over natuurkundige constanten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "leer me de elementen", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "leer me het periodiek systeem", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "vertel me over de planeten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
