@@ -1,4 +1,4 @@
-# Science Practice — a design document, not a working skill yet
+# <img src='icon.png' card_color='#27AE60' width='50' height='50' style='vertical-align:bottom'/> Science Practice — a design document, not a working skill yet
 
 **Status: idea and data-sourcing investigation stage.** Same pattern
 as [ovos-skill-math-practice](https://github.com/emkay-voice/ovos-skill-math-practice):
