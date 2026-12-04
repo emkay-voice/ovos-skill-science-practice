@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "author": "emkay-voice",
   "name": "Treino de ciências",
-  "description": "Treino de ciências - a tabela periódica, os planetas e as constantes físicas: fatos, lições e quizzes, com imagens na tela. Totalmente offline.",
+  "description": "Treino de ciências - a tabela periódica, os planetas, as constantes físicas, os átomos, a eletricidade e o magnetismo, a densidade, o som e a luz, o movimento e a força: fatos, lições e quizzes, com imagens na tela. Totalmente offline.",
   "examples": [
     "me pergunte sobre a tabela periódica",
     "me pergunte sobre os planetas",
@@ -15,6 +15,8 @@
     "me ensine os planetas",
     "qual é o símbolo do ouro",
     "qual é a velocidade da luz",
+    "me ensine sobre eletricidade",
+    "me pergunte sobre densidade",
     "me pergunte sobre o que você me ensinou"
   ],
   "tags": [

@@ -36,8 +36,8 @@ def finished(skill):
 
 
 def run(skill, questions):
-    with patch.object(S, "unique_questions", return_value=questions),          patch.object(S, "mixed_questions", return_value=questions):
-        skill.handle_quiz_science(msg())
+    with patch.object(S, "unique_questions", return_value=questions):
+        skill.handle_quiz_elements(msg())
 
 
 def test_element_by_symbol_graded_by_the_name(skill):

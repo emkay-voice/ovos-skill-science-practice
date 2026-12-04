@@ -83,3 +83,16 @@ def test_every_picture_is_well_formed_in_every_language(lang):
         bodies += [P.constant_picture(cid, lang, q["options"]), P.constant_picture(cid, lang, value_shown=True)]
     for body in bodies:
         ET.fromstring(svg(body))
+
+
+@pytest.mark.parametrize("lang", S.LANGS)
+def test_topic_pictures_are_well_formed(lang):
+    from ovos_skill_science_practice import topics as TP
+    bodies = [P.topic_picture(t, lang) for t in TP.TOPICS]
+    bodies += [P.formula_picture(k, {"r": 1, "i": 2, "u": 3, "m": 4, "v": 5, "s": 6, "t": 7, "f": 8}, a, True)
+               for k in P.FORMULA_PARTS for a in (None, 9)]
+    bodies += [P.atom_picture(n, lang, c) for n in (1, 6, 11, 20, 26, 79) for c in (None, "protons", "electrons")]
+    bodies += [P.float_picture("gold", 19.3, lang, a, True) for a in (False, True)]
+    bodies += [P.fact_picture("Which particle has no charge at all?", ["a", "b", "c"], 0, 1)]
+    for body in bodies:
+        ET.fromstring(svg(body))

@@ -5,18 +5,38 @@
 {"utterance": "ensíname os planetas", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
 {"utterance": "cal é o símbolo do ouro", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info"}
 {"utterance": "cal é a velocidade da luz", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "ensíname a electricidade", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_electricity"}
+{"utterance": "pregúntame sobre a densidade", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_density"}
 {"utterance": "pregúntame sobre o que me ensinaches", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
 {"utterance": "que rápida é a luz", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
 {"utterance": "di os planetas", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
 {"utterance": "nomea os planetas", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "pregúntame sobre os átomos", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_atoms"}
+{"utterance": "pregúntame sobre o átomo", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_atoms"}
 {"utterance": "pregúntame sobre as constantes", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "cuestionario de densidade", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_density"}
+{"utterance": "pregúntame sobre a electricidade", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity"}
+{"utterance": "pregúntame sobre a lei de ohm", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity"}
 {"utterance": "pregúntame sobre os elementos", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "pregúntame sobre o movemento", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion"}
+{"utterance": "pregúntame sobre a velocidade", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion"}
 {"utterance": "pregúntame sobre o sistema solar", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
 {"utterance": "pregúntame sobre ciencias", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
 {"utterance": "cuestionario de ciencias", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
 {"utterance": "faime un cuestionario do que acabo de aprender", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "pregúntame sobre as ondas", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_waves"}
+{"utterance": "pregúntame sobre o son e a luz", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_waves"}
+{"utterance": "ensíname os átomos", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_atoms"}
+{"utterance": "fálame dos átomos", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_atoms"}
 {"utterance": "ensíname as constantes físicas", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
 {"utterance": "fálame das constantes físicas", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "ensíname a densidade", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_density"}
+{"utterance": "explícame a densidade", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_density"}
+{"utterance": "ensíname a lei de ohm", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_electricity"}
 {"utterance": "ensíname os elementos", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
 {"utterance": "ensíname a táboa periódica", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "ensíname o movemento", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion"}
+{"utterance": "fálame da velocidade", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion"}
 {"utterance": "fálame dos planetas", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
+{"utterance": "ensíname as ondas", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_waves"}
+{"utterance": "fálame do son e da luz", "lang": "gl-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_waves"}

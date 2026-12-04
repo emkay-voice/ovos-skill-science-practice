@@ -1,0 +1,1605 @@
+{
+ "about": "Facts quizzed as A/B/C, written for this skill (Apache-2.0); the right option is first, the skill shuffles them.",
+ "facts": [
+  {
+   "id": "negative_particle",
+   "topic": "atoms",
+   "question": {
+    "en-US": "Which particle has a negative charge?",
+    "da-DK": "Hvilken partikel har negativ ladning?",
+    "de-DE": "Welches Teilchen ist negativ geladen?",
+    "es-ES": "¿Qué partícula tiene carga negativa?",
+    "fr-FR": "Quelle particule a une charge négative ?",
+    "it-IT": "Quale particella ha carica negativa?",
+    "nl-NL": "Welk deeltje heeft een negatieve lading?",
+    "pt-BR": "Qual partícula tem carga negativa?",
+    "pt-PT": "Que partícula tem carga negativa?",
+    "ca-ES": "Quina partícula té càrrega negativa?",
+    "gl-ES": "Que partícula ten carga negativa?",
+    "eu-ES": "Zein partikulak du karga negatiboa?"
+   },
+   "options": {
+    "en-US": [
+     "the electron",
+     "the proton",
+     "the neutron"
+    ],
+    "da-DK": [
+     "elektronen",
+     "protonen",
+     "neutronen"
+    ],
+    "de-DE": [
+     "das Elektron",
+     "das Proton",
+     "das Neutron"
+    ],
+    "es-ES": [
+     "el electrón",
+     "el protón",
+     "el neutrón"
+    ],
+    "fr-FR": [
+     "l'électron",
+     "le proton",
+     "le neutron"
+    ],
+    "it-IT": [
+     "l'elettrone",
+     "il protone",
+     "il neutrone"
+    ],
+    "nl-NL": [
+     "het elektron",
+     "het proton",
+     "het neutron"
+    ],
+    "pt-BR": [
+     "o elétron",
+     "o próton",
+     "o nêutron"
+    ],
+    "pt-PT": [
+     "o eletrão",
+     "o protão",
+     "o neutrão"
+    ],
+    "ca-ES": [
+     "l'electró",
+     "el protó",
+     "el neutró"
+    ],
+    "gl-ES": [
+     "o electrón",
+     "o protón",
+     "o neutrón"
+    ],
+    "eu-ES": [
+     "elektroia",
+     "protoia",
+     "neutroia"
+    ]
+   }
+  },
+  {
+   "id": "no_charge",
+   "topic": "atoms",
+   "question": {
+    "en-US": "Which particle has no charge at all?",
+    "da-DK": "Hvilken partikel har slet ingen ladning?",
+    "de-DE": "Welches Teilchen hat gar keine Ladung?",
+    "es-ES": "¿Qué partícula no tiene carga?",
+    "fr-FR": "Quelle particule n'a aucune charge ?",
+    "it-IT": "Quale particella non ha carica?",
+    "nl-NL": "Welk deeltje heeft helemaal geen lading?",
+    "pt-BR": "Qual partícula não tem carga?",
+    "pt-PT": "Que partícula não tem carga?",
+    "ca-ES": "Quina partícula no té càrrega?",
+    "gl-ES": "Que partícula non ten carga?",
+    "eu-ES": "Zein partikulak ez du kargarik?"
+   },
+   "options": {
+    "en-US": [
+     "the neutron",
+     "the proton",
+     "the electron"
+    ],
+    "da-DK": [
+     "neutronen",
+     "protonen",
+     "elektronen"
+    ],
+    "de-DE": [
+     "das Neutron",
+     "das Proton",
+     "das Elektron"
+    ],
+    "es-ES": [
+     "el neutrón",
+     "el protón",
+     "el electrón"
+    ],
+    "fr-FR": [
+     "le neutron",
+     "le proton",
+     "l'électron"
+    ],
+    "it-IT": [
+     "il neutrone",
+     "il protone",
+     "l'elettrone"
+    ],
+    "nl-NL": [
+     "het neutron",
+     "het proton",
+     "het elektron"
+    ],
+    "pt-BR": [
+     "o nêutron",
+     "o próton",
+     "o elétron"
+    ],
+    "pt-PT": [
+     "o neutrão",
+     "o protão",
+     "o eletrão"
+    ],
+    "ca-ES": [
+     "el neutró",
+     "el protó",
+     "l'electró"
+    ],
+    "gl-ES": [
+     "o neutrón",
+     "o protón",
+     "o electrón"
+    ],
+    "eu-ES": [
+     "neutroia",
+     "protoia",
+     "elektroia"
+    ]
+   }
+  },
+  {
+   "id": "nucleus",
+   "topic": "atoms",
+   "question": {
+    "en-US": "What is in the nucleus of an atom?",
+    "da-DK": "Hvad er der i atomkernen?",
+    "de-DE": "Was ist im Atomkern?",
+    "es-ES": "¿Qué hay en el núcleo de un átomo?",
+    "fr-FR": "Qu'y a-t-il dans le noyau d'un atome ?",
+    "it-IT": "Che cosa c'è nel nucleo di un atomo?",
+    "nl-NL": "Wat zit er in de kern van een atoom?",
+    "pt-BR": "O que há no núcleo de um átomo?",
+    "pt-PT": "O que há no núcleo de um átomo?",
+    "ca-ES": "Què hi ha al nucli d'un àtom?",
+    "gl-ES": "Que hai no núcleo dun átomo?",
+    "eu-ES": "Zer dago atomo baten nukleoan?"
+   },
+   "options": {
+    "en-US": [
+     "protons and neutrons",
+     "only electrons",
+     "protons and electrons"
+    ],
+    "da-DK": [
+     "protoner og neutroner",
+     "kun elektroner",
+     "protoner og elektroner"
+    ],
+    "de-DE": [
+     "Protonen und Neutronen",
+     "nur Elektronen",
+     "Protonen und Elektronen"
+    ],
+    "es-ES": [
+     "protones y neutrones",
+     "solo electrones",
+     "protones y electrones"
+    ],
+    "fr-FR": [
+     "des protons et des neutrons",
+     "seulement des électrons",
+     "des protons et des électrons"
+    ],
+    "it-IT": [
+     "protoni e neutroni",
+     "solo elettroni",
+     "protoni ed elettroni"
+    ],
+    "nl-NL": [
+     "protonen en neutronen",
+     "alleen elektronen",
+     "protonen en elektronen"
+    ],
+    "pt-BR": [
+     "prótons e nêutrons",
+     "só elétrons",
+     "prótons e elétrons"
+    ],
+    "pt-PT": [
+     "protões e neutrões",
+     "só eletrões",
+     "protões e eletrões"
+    ],
+    "ca-ES": [
+     "protons i neutrons",
+     "només electrons",
+     "protons i electrons"
+    ],
+    "gl-ES": [
+     "protóns e neutróns",
+     "só electróns",
+     "protóns e electróns"
+    ],
+    "eu-ES": [
+     "protoiak eta neutroiak",
+     "elektroiak bakarrik",
+     "protoiak eta elektroiak"
+    ]
+   }
+  },
+  {
+   "id": "atomic_number_counts",
+   "topic": "atoms",
+   "question": {
+    "en-US": "What does the atomic number count?",
+    "da-DK": "Hvad tæller atomnummeret?",
+    "de-DE": "Was zählt die Ordnungszahl?",
+    "es-ES": "¿Qué cuenta el número atómico?",
+    "fr-FR": "Que compte le numéro atomique ?",
+    "it-IT": "Che cosa conta il numero atomico?",
+    "nl-NL": "Wat telt het atoomnummer?",
+    "pt-BR": "O que o número atômico conta?",
+    "pt-PT": "O que conta o número atómico?",
+    "ca-ES": "Què compta el nombre atòmic?",
+    "gl-ES": "Que conta o número atómico?",
+    "eu-ES": "Zer zenbatzen du zenbaki atomikoak?"
+   },
+   "options": {
+    "en-US": [
+     "the protons",
+     "the neutrons",
+     "the atoms"
+    ],
+    "da-DK": [
+     "protonerne",
+     "neutronerne",
+     "atomerne"
+    ],
+    "de-DE": [
+     "die Protonen",
+     "die Neutronen",
+     "die Atome"
+    ],
+    "es-ES": [
+     "los protones",
+     "los neutrones",
+     "los átomos"
+    ],
+    "fr-FR": [
+     "les protons",
+     "les neutrons",
+     "les atomes"
+    ],
+    "it-IT": [
+     "i protoni",
+     "i neutroni",
+     "gli atomi"
+    ],
+    "nl-NL": [
+     "de protonen",
+     "de neutronen",
+     "de atomen"
+    ],
+    "pt-BR": [
+     "os prótons",
+     "os nêutrons",
+     "os átomos"
+    ],
+    "pt-PT": [
+     "os protões",
+     "os neutrões",
+     "os átomos"
+    ],
+    "ca-ES": [
+     "els protons",
+     "els neutrons",
+     "els àtoms"
+    ],
+    "gl-ES": [
+     "os protóns",
+     "os neutróns",
+     "os átomos"
+    ],
+    "eu-ES": [
+     "protoiak",
+     "neutroiak",
+     "atomoak"
+    ]
+   }
+  },
+  {
+   "id": "resistance_unit",
+   "topic": "electricity",
+   "question": {
+    "en-US": "What is resistance measured in?",
+    "da-DK": "Hvad måles modstand i?",
+    "de-DE": "Worin misst man den Widerstand?",
+    "es-ES": "¿En qué se mide la resistencia?",
+    "fr-FR": "En quoi mesure-t-on la résistance ?",
+    "it-IT": "In che cosa si misura la resistenza?",
+    "nl-NL": "Waarin meet je weerstand?",
+    "pt-BR": "Em que se mede a resistência?",
+    "pt-PT": "Em que se mede a resistência?",
+    "ca-ES": "En què es mesura la resistència?",
+    "gl-ES": "En que se mide a resistencia?",
+    "eu-ES": "Zertan neurtzen da erresistentzia?"
+   },
+   "options": {
+    "en-US": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "da-DK": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "de-DE": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "es-ES": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "fr-FR": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "it-IT": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "nl-NL": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "pt-BR": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "pt-PT": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "ca-ES": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "gl-ES": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "eu-ES": [
+     "ohm",
+     "volt",
+     "ampere"
+    ]
+   }
+  },
+  {
+   "id": "magnet_poles",
+   "topic": "electricity",
+   "question": {
+    "en-US": "What happens when two north poles of magnets meet?",
+    "da-DK": "Hvad sker der, når to nordpoler på magneter mødes?",
+    "de-DE": "Was passiert, wenn zwei Nordpole von Magneten sich treffen?",
+    "es-ES": "¿Qué pasa cuando se juntan dos polos norte de imanes?",
+    "fr-FR": "Que se passe-t-il quand deux pôles nord d'aimants se rencontrent ?",
+    "it-IT": "Che cosa succede quando due poli nord di magneti si incontrano?",
+    "nl-NL": "Wat gebeurt er als twee noordpolen van magneten elkaar raken?",
+    "pt-BR": "O que acontece quando dois polos norte de ímãs se encontram?",
+    "pt-PT": "O que acontece quando dois polos norte de ímanes se encontram?",
+    "ca-ES": "Què passa quan es troben dos pols nord d'imants?",
+    "gl-ES": "Que pasa cando se atopan dous polos norte de imáns?",
+    "eu-ES": "Zer gertatzen da iman bien ipar poloak elkartzean?"
+   },
+   "options": {
+    "en-US": [
+     "they push each other away",
+     "they pull together",
+     "nothing"
+    ],
+    "da-DK": [
+     "de skubber hinanden væk",
+     "de trækker sammen",
+     "ingenting"
+    ],
+    "de-DE": [
+     "sie stoßen sich ab",
+     "sie ziehen sich an",
+     "nichts"
+    ],
+    "es-ES": [
+     "se repelen",
+     "se atraen",
+     "nada"
+    ],
+    "fr-FR": [
+     "ils se repoussent",
+     "ils s'attirent",
+     "rien"
+    ],
+    "it-IT": [
+     "si respingono",
+     "si attraggono",
+     "niente"
+    ],
+    "nl-NL": [
+     "ze stoten elkaar af",
+     "ze trekken elkaar aan",
+     "niets"
+    ],
+    "pt-BR": [
+     "eles se repelem",
+     "eles se atraem",
+     "nada"
+    ],
+    "pt-PT": [
+     "repelem-se",
+     "atraem-se",
+     "nada"
+    ],
+    "ca-ES": [
+     "es repel·leixen",
+     "s'atrauen",
+     "res"
+    ],
+    "gl-ES": [
+     "repélense",
+     "atráense",
+     "nada"
+    ],
+    "eu-ES": [
+     "elkar aldaratzen dute",
+     "elkar erakartzen dute",
+     "ezer ez"
+    ]
+   }
+  },
+  {
+   "id": "magnet_metal",
+   "topic": "electricity",
+   "question": {
+    "en-US": "Which metal does a magnet pull on?",
+    "da-DK": "Hvilket metal trækker en magnet i?",
+    "de-DE": "Welches Metall zieht ein Magnet an?",
+    "es-ES": "¿Qué metal atrae un imán?",
+    "fr-FR": "Quel métal un aimant attire-t-il ?",
+    "it-IT": "Quale metallo attira una calamita?",
+    "nl-NL": "Welk metaal trekt een magneet aan?",
+    "pt-BR": "Que metal um ímã atrai?",
+    "pt-PT": "Que metal atrai um íman?",
+    "ca-ES": "Quin metall atrau un imant?",
+    "gl-ES": "Que metal atrae un imán?",
+    "eu-ES": "Zein metal erakartzen du iman batek?"
+   },
+   "options": {
+    "en-US": [
+     "iron",
+     "copper",
+     "aluminium"
+    ],
+    "da-DK": [
+     "jern",
+     "kobber",
+     "aluminium"
+    ],
+    "de-DE": [
+     "Eisen",
+     "Kupfer",
+     "Aluminium"
+    ],
+    "es-ES": [
+     "el hierro",
+     "el cobre",
+     "el aluminio"
+    ],
+    "fr-FR": [
+     "le fer",
+     "le cuivre",
+     "l'aluminium"
+    ],
+    "it-IT": [
+     "il ferro",
+     "il rame",
+     "l'alluminio"
+    ],
+    "nl-NL": [
+     "ijzer",
+     "koper",
+     "aluminium"
+    ],
+    "pt-BR": [
+     "o ferro",
+     "o cobre",
+     "o alumínio"
+    ],
+    "pt-PT": [
+     "o ferro",
+     "o cobre",
+     "o alumínio"
+    ],
+    "ca-ES": [
+     "el ferro",
+     "el coure",
+     "l'alumini"
+    ],
+    "gl-ES": [
+     "o ferro",
+     "o cobre",
+     "o aluminio"
+    ],
+    "eu-ES": [
+     "burdina",
+     "kobrea",
+     "aluminioa"
+    ]
+   }
+  },
+  {
+   "id": "conductor",
+   "topic": "electricity",
+   "question": {
+    "en-US": "Which of these carries electricity best?",
+    "da-DK": "Hvilket af disse leder strøm bedst?",
+    "de-DE": "Was davon leitet Strom am besten?",
+    "es-ES": "¿Cuál de estos conduce mejor la electricidad?",
+    "fr-FR": "Lequel conduit le mieux l'électricité ?",
+    "it-IT": "Quale di questi conduce meglio l'elettricità?",
+    "nl-NL": "Wat geleidt stroom het best?",
+    "pt-BR": "Qual destes conduz melhor a eletricidade?",
+    "pt-PT": "Qual destes conduz melhor a eletricidade?",
+    "ca-ES": "Quin d'aquests condueix millor l'electricitat?",
+    "gl-ES": "Cal destes conduce mellor a electricidade?",
+    "eu-ES": "Hauetako zeinek eroaten du hobekien elektrizitatea?"
+   },
+   "options": {
+    "en-US": [
+     "copper",
+     "glass",
+     "wood"
+    ],
+    "da-DK": [
+     "kobber",
+     "glas",
+     "træ"
+    ],
+    "de-DE": [
+     "Kupfer",
+     "Glas",
+     "Holz"
+    ],
+    "es-ES": [
+     "el cobre",
+     "el vidrio",
+     "la madera"
+    ],
+    "fr-FR": [
+     "le cuivre",
+     "le verre",
+     "le bois"
+    ],
+    "it-IT": [
+     "il rame",
+     "il vetro",
+     "il legno"
+    ],
+    "nl-NL": [
+     "koper",
+     "glas",
+     "hout"
+    ],
+    "pt-BR": [
+     "o cobre",
+     "o vidro",
+     "a madeira"
+    ],
+    "pt-PT": [
+     "o cobre",
+     "o vidro",
+     "a madeira"
+    ],
+    "ca-ES": [
+     "el coure",
+     "el vidre",
+     "la fusta"
+    ],
+    "gl-ES": [
+     "o cobre",
+     "o vidro",
+     "a madeira"
+    ],
+    "eu-ES": [
+     "kobrea",
+     "beira",
+     "egurra"
+    ]
+   }
+  },
+  {
+   "id": "compass",
+   "topic": "electricity",
+   "question": {
+    "en-US": "Which way does a compass needle point?",
+    "da-DK": "Hvilken vej peger en kompasnål?",
+    "de-DE": "Wohin zeigt eine Kompassnadel?",
+    "es-ES": "¿Hacia dónde apunta la aguja de una brújula?",
+    "fr-FR": "Vers où pointe l'aiguille d'une boussole ?",
+    "it-IT": "Dove punta l'ago di una bussola?",
+    "nl-NL": "Welke kant wijst een kompasnaald op?",
+    "pt-BR": "Para onde aponta a agulha de uma bússola?",
+    "pt-PT": "Para onde aponta a agulha de uma bússola?",
+    "ca-ES": "Cap a on apunta l'agulla d'una brúixola?",
+    "gl-ES": "Cara a onde apunta a agulla dun compás?",
+    "eu-ES": "Nora begiratzen du iparrorratzaren orratzak?"
+   },
+   "options": {
+    "en-US": [
+     "north",
+     "east",
+     "straight down"
+    ],
+    "da-DK": [
+     "mod nord",
+     "mod øst",
+     "lige ned"
+    ],
+    "de-DE": [
+     "nach Norden",
+     "nach Osten",
+     "nach unten"
+    ],
+    "es-ES": [
+     "al norte",
+     "al este",
+     "hacia abajo"
+    ],
+    "fr-FR": [
+     "vers le nord",
+     "vers l'est",
+     "vers le bas"
+    ],
+    "it-IT": [
+     "a nord",
+     "a est",
+     "in basso"
+    ],
+    "nl-NL": [
+     "naar het noorden",
+     "naar het oosten",
+     "recht naar beneden"
+    ],
+    "pt-BR": [
+     "para o norte",
+     "para o leste",
+     "para baixo"
+    ],
+    "pt-PT": [
+     "para norte",
+     "para leste",
+     "para baixo"
+    ],
+    "ca-ES": [
+     "al nord",
+     "a l'est",
+     "cap avall"
+    ],
+    "gl-ES": [
+     "ao norte",
+     "ao leste",
+     "cara abaixo"
+    ],
+    "eu-ES": [
+     "iparraldera",
+     "ekialdera",
+     "behera"
+    ]
+   }
+  },
+  {
+   "id": "feathers_iron",
+   "topic": "density",
+   "question": {
+    "en-US": "Which is heavier: a kilo of feathers or a kilo of iron?",
+    "da-DK": "Hvad er tungest: et kilo fjer eller et kilo jern?",
+    "de-DE": "Was ist schwerer: ein Kilo Federn oder ein Kilo Eisen?",
+    "es-ES": "¿Qué pesa más: un kilo de plumas o un kilo de hierro?",
+    "fr-FR": "Qu'est-ce qui est le plus lourd : un kilo de plumes ou un kilo de fer ?",
+    "it-IT": "Che cosa pesa di più: un chilo di piume o un chilo di ferro?",
+    "nl-NL": "Wat is zwaarder: een kilo veren of een kilo ijzer?",
+    "pt-BR": "O que é mais pesado: um quilo de penas ou um quilo de ferro?",
+    "pt-PT": "O que é mais pesado: um quilo de penas ou um quilo de ferro?",
+    "ca-ES": "Què pesa més: un quilo de plomes o un quilo de ferro?",
+    "gl-ES": "Que pesa máis: un quilo de plumas ou un quilo de ferro?",
+    "eu-ES": "Zerk pisatzen du gehiago: kilo bat luma ala kilo bat burdina?"
+   },
+   "options": {
+    "en-US": [
+     "they weigh the same",
+     "the iron",
+     "the feathers"
+    ],
+    "da-DK": [
+     "de vejer det samme",
+     "jernet",
+     "fjerene"
+    ],
+    "de-DE": [
+     "beide wiegen gleich viel",
+     "das Eisen",
+     "die Federn"
+    ],
+    "es-ES": [
+     "pesan lo mismo",
+     "el hierro",
+     "las plumas"
+    ],
+    "fr-FR": [
+     "ils pèsent pareil",
+     "le fer",
+     "les plumes"
+    ],
+    "it-IT": [
+     "pesano uguale",
+     "il ferro",
+     "le piume"
+    ],
+    "nl-NL": [
+     "ze wegen even veel",
+     "het ijzer",
+     "de veren"
+    ],
+    "pt-BR": [
+     "pesam o mesmo",
+     "o ferro",
+     "as penas"
+    ],
+    "pt-PT": [
+     "pesam o mesmo",
+     "o ferro",
+     "as penas"
+    ],
+    "ca-ES": [
+     "pesen igual",
+     "el ferro",
+     "les plomes"
+    ],
+    "gl-ES": [
+     "pesan o mesmo",
+     "o ferro",
+     "as plumas"
+    ],
+    "eu-ES": [
+     "berdin pisatzen dute",
+     "burdinak",
+     "lumek"
+    ]
+   }
+  },
+  {
+   "id": "water_density",
+   "topic": "density",
+   "question": {
+    "en-US": "What is the density of water?",
+    "da-DK": "Hvad er vands massefylde?",
+    "de-DE": "Wie groß ist die Dichte von Wasser?",
+    "es-ES": "¿Cuál es la densidad del agua?",
+    "fr-FR": "Quelle est la masse volumique de l'eau ?",
+    "it-IT": "Qual è la densità dell'acqua?",
+    "nl-NL": "Wat is de dichtheid van water?",
+    "pt-BR": "Qual é a densidade da água?",
+    "pt-PT": "Qual é a densidade da água?",
+    "ca-ES": "Quina és la densitat de l'aigua?",
+    "gl-ES": "Cal é a densidade da auga?",
+    "eu-ES": "Zein da uraren dentsitatea?"
+   },
+   "options": {
+    "en-US": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "da-DK": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "de-DE": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "es-ES": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "fr-FR": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "it-IT": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "nl-NL": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "pt-BR": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "pt-PT": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "ca-ES": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "gl-ES": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "eu-ES": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ]
+   }
+  },
+  {
+   "id": "steel_ship",
+   "topic": "density",
+   "question": {
+    "en-US": "Why can a big steel ship float?",
+    "da-DK": "Hvorfor kan et stort stålskib flyde?",
+    "de-DE": "Warum kann ein großes Stahlschiff schwimmen?",
+    "es-ES": "¿Por qué flota un gran barco de acero?",
+    "fr-FR": "Pourquoi un grand navire en acier flotte-t-il ?",
+    "it-IT": "Perché una grande nave d'acciaio galleggia?",
+    "nl-NL": "Waarom blijft een groot stalen schip drijven?",
+    "pt-BR": "Por que um grande navio de aço flutua?",
+    "pt-PT": "Porque é que um grande navio de aço flutua?",
+    "ca-ES": "Per què sura un gran vaixell d'acer?",
+    "gl-ES": "Por que flota un gran barco de aceiro?",
+    "eu-ES": "Zergatik flotatzen du altzairuzko itsasontzi handi batek?"
+   },
+   "options": {
+    "en-US": [
+     "it is full of air",
+     "steel is lighter than water",
+     "the engine holds it up"
+    ],
+    "da-DK": [
+     "det er fyldt med luft",
+     "stål er lettere end vand",
+     "motoren holder det oppe"
+    ],
+    "de-DE": [
+     "es ist voller Luft",
+     "Stahl ist leichter als Wasser",
+     "der Motor hält es oben"
+    ],
+    "es-ES": [
+     "está lleno de aire",
+     "el acero pesa menos que el agua",
+     "el motor lo sostiene"
+    ],
+    "fr-FR": [
+     "il est plein d'air",
+     "l'acier est plus léger que l'eau",
+     "le moteur le maintient"
+    ],
+    "it-IT": [
+     "è pieno d'aria",
+     "l'acciaio è più leggero dell'acqua",
+     "il motore la tiene su"
+    ],
+    "nl-NL": [
+     "het zit vol lucht",
+     "staal is lichter dan water",
+     "de motor houdt het omhoog"
+    ],
+    "pt-BR": [
+     "está cheio de ar",
+     "o aço é mais leve que a água",
+     "o motor o sustenta"
+    ],
+    "pt-PT": [
+     "está cheio de ar",
+     "o aço é mais leve do que a água",
+     "o motor segura-o"
+    ],
+    "ca-ES": [
+     "és ple d'aire",
+     "l'acer és més lleuger que l'aigua",
+     "el motor l'aguanta"
+    ],
+    "gl-ES": [
+     "está cheo de aire",
+     "o aceiro é máis lixeiro ca a auga",
+     "o motor sosténo"
+    ],
+    "eu-ES": [
+     "airez beteta dago",
+     "altzairua ura baino arinagoa da",
+     "motorrak eusten dio"
+    ]
+   }
+  },
+  {
+   "id": "faster",
+   "topic": "waves",
+   "question": {
+    "en-US": "Which is faster, light or sound?",
+    "da-DK": "Hvad er hurtigst, lys eller lyd?",
+    "de-DE": "Was ist schneller, Licht oder Schall?",
+    "es-ES": "¿Qué es más rápido, la luz o el sonido?",
+    "fr-FR": "Qu'est-ce qui est le plus rapide, la lumière ou le son ?",
+    "it-IT": "Che cosa è più veloce, la luce o il suono?",
+    "nl-NL": "Wat is sneller, licht of geluid?",
+    "pt-BR": "O que é mais rápido, a luz ou o som?",
+    "pt-PT": "O que é mais rápido, a luz ou o som?",
+    "ca-ES": "Què és més ràpid, la llum o el so?",
+    "gl-ES": "Que é máis rápido, a luz ou o son?",
+    "eu-ES": "Zer da azkarragoa, argia ala soinua?"
+   },
+   "options": {
+    "en-US": [
+     "light",
+     "sound",
+     "they are equally fast"
+    ],
+    "da-DK": [
+     "lys",
+     "lyd",
+     "de er lige hurtige"
+    ],
+    "de-DE": [
+     "Licht",
+     "Schall",
+     "beide gleich schnell"
+    ],
+    "es-ES": [
+     "la luz",
+     "el sonido",
+     "son igual de rápidos"
+    ],
+    "fr-FR": [
+     "la lumière",
+     "le son",
+     "ils sont aussi rapides"
+    ],
+    "it-IT": [
+     "la luce",
+     "il suono",
+     "sono veloci uguale"
+    ],
+    "nl-NL": [
+     "licht",
+     "geluid",
+     "ze zijn even snel"
+    ],
+    "pt-BR": [
+     "a luz",
+     "o som",
+     "são igualmente rápidos"
+    ],
+    "pt-PT": [
+     "a luz",
+     "o som",
+     "são igualmente rápidos"
+    ],
+    "ca-ES": [
+     "la llum",
+     "el so",
+     "són igual de ràpids"
+    ],
+    "gl-ES": [
+     "a luz",
+     "o son",
+     "son igual de rápidos"
+    ],
+    "eu-ES": [
+     "argia",
+     "soinua",
+     "berdin azkarrak dira"
+    ]
+   }
+  },
+  {
+   "id": "frequency_unit",
+   "topic": "waves",
+   "question": {
+    "en-US": "What is frequency measured in?",
+    "da-DK": "Hvad måles frekvens i?",
+    "de-DE": "Worin misst man die Frequenz?",
+    "es-ES": "¿En qué se mide la frecuencia?",
+    "fr-FR": "En quoi mesure-t-on la fréquence ?",
+    "it-IT": "In che cosa si misura la frequenza?",
+    "nl-NL": "Waarin meet je frequentie?",
+    "pt-BR": "Em que se mede a frequência?",
+    "pt-PT": "Em que se mede a frequência?",
+    "ca-ES": "En què es mesura la freqüència?",
+    "gl-ES": "En que se mide a frecuencia?",
+    "eu-ES": "Zertan neurtzen da maiztasuna?"
+   },
+   "options": {
+    "en-US": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "da-DK": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "de-DE": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "es-ES": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "fr-FR": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "it-IT": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "nl-NL": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "pt-BR": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "pt-PT": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "ca-ES": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "gl-ES": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "eu-ES": [
+     "hertz",
+     "watt",
+     "newton"
+    ]
+   }
+  },
+  {
+   "id": "space_sound",
+   "topic": "waves",
+   "question": {
+    "en-US": "Can sound travel through empty space?",
+    "da-DK": "Kan lyd bevæge sig gennem det tomme rum?",
+    "de-DE": "Kann sich Schall durch den leeren Weltraum bewegen?",
+    "es-ES": "¿Puede el sonido viajar por el espacio vacío?",
+    "fr-FR": "Le son peut-il voyager dans le vide spatial ?",
+    "it-IT": "Il suono può viaggiare nello spazio vuoto?",
+    "nl-NL": "Kan geluid door de lege ruimte reizen?",
+    "pt-BR": "O som pode viajar pelo espaço vazio?",
+    "pt-PT": "O som consegue viajar pelo espaço vazio?",
+    "ca-ES": "Pot viatjar el so per l'espai buit?",
+    "gl-ES": "Pode o son viaxar polo espazo baleiro?",
+    "eu-ES": "Soinuak bidaia dezake espazio hutsean?"
+   },
+   "options": {
+    "en-US": [
+     "no",
+     "yes",
+     "only at night"
+    ],
+    "da-DK": [
+     "nej",
+     "ja",
+     "kun om natten"
+    ],
+    "de-DE": [
+     "nein",
+     "ja",
+     "nur nachts"
+    ],
+    "es-ES": [
+     "no",
+     "sí",
+     "solo de noche"
+    ],
+    "fr-FR": [
+     "non",
+     "oui",
+     "seulement la nuit"
+    ],
+    "it-IT": [
+     "no",
+     "sì",
+     "solo di notte"
+    ],
+    "nl-NL": [
+     "nee",
+     "ja",
+     "alleen 's nachts"
+    ],
+    "pt-BR": [
+     "não",
+     "sim",
+     "só à noite"
+    ],
+    "pt-PT": [
+     "não",
+     "sim",
+     "só à noite"
+    ],
+    "ca-ES": [
+     "no",
+     "sí",
+     "només de nit"
+    ],
+    "gl-ES": [
+     "non",
+     "si",
+     "só de noite"
+    ],
+    "eu-ES": [
+     "ez",
+     "bai",
+     "gauez bakarrik"
+    ]
+   }
+  },
+  {
+   "id": "hearing",
+   "topic": "waves",
+   "question": {
+    "en-US": "Roughly which tones can people hear?",
+    "da-DK": "Cirka hvilke toner kan mennesker høre?",
+    "de-DE": "Etwa welche Töne können Menschen hören?",
+    "es-ES": "¿Más o menos qué sonidos pueden oír las personas?",
+    "fr-FR": "Quels sons les humains peuvent-ils entendre, à peu près ?",
+    "it-IT": "Più o meno quali suoni possono sentire le persone?",
+    "nl-NL": "Ongeveer welke tonen kunnen mensen horen?",
+    "pt-BR": "Mais ou menos que sons as pessoas conseguem ouvir?",
+    "pt-PT": "Mais ou menos que sons as pessoas conseguem ouvir?",
+    "ca-ES": "Més o menys quins sons poden sentir les persones?",
+    "gl-ES": "Máis ou menos que sons poden oír as persoas?",
+    "eu-ES": "Gutxi gorabehera zer soinu entzun ditzakete pertsonek?"
+   },
+   "options": {
+    "en-US": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "da-DK": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "de-DE": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "es-ES": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "fr-FR": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "it-IT": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "nl-NL": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "pt-BR": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "pt-PT": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "ca-ES": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "gl-ES": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "eu-ES": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ]
+   }
+  },
+  {
+   "id": "force_unit",
+   "topic": "motion",
+   "question": {
+    "en-US": "What is force measured in?",
+    "da-DK": "Hvad måles kraft i?",
+    "de-DE": "Worin misst man die Kraft?",
+    "es-ES": "¿En qué se mide la fuerza?",
+    "fr-FR": "En quoi mesure-t-on la force ?",
+    "it-IT": "In che cosa si misura la forza?",
+    "nl-NL": "Waarin meet je kracht?",
+    "pt-BR": "Em que se mede a força?",
+    "pt-PT": "Em que se mede a força?",
+    "ca-ES": "En què es mesura la força?",
+    "gl-ES": "En que se mide a forza?",
+    "eu-ES": "Zertan neurtzen da indarra?"
+   },
+   "options": {
+    "en-US": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "da-DK": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "de-DE": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "es-ES": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "fr-FR": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "it-IT": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "nl-NL": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "pt-BR": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "pt-PT": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "ca-ES": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "gl-ES": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "eu-ES": [
+     "newton",
+     "joule",
+     "watt"
+    ]
+   }
+  },
+  {
+   "id": "moon_weight",
+   "topic": "motion",
+   "question": {
+    "en-US": "If you stood on the Moon, how much would you weigh?",
+    "da-DK": "Hvis du stod på Månen, hvor meget ville du så veje?",
+    "de-DE": "Wenn du auf dem Mond stündest, wie viel würdest du wiegen?",
+    "es-ES": "Si estuvieras en la Luna, ¿cuánto pesarías?",
+    "fr-FR": "Si tu étais sur la Lune, combien pèserais-tu ?",
+    "it-IT": "Se fossi sulla Luna, quanto peseresti?",
+    "nl-NL": "Als je op de maan stond, hoeveel zou je dan wegen?",
+    "pt-BR": "Se você estivesse na Lua, quanto pesaria?",
+    "pt-PT": "Se estivesses na Lua, quanto pesarias?",
+    "ca-ES": "Si fossis a la Lluna, quant pesaries?",
+    "gl-ES": "Se estiveses na Lúa, canto pesarías?",
+    "eu-ES": "Ilargian egongo bazina, zenbat pisatuko zenuke?"
+   },
+   "options": {
+    "en-US": [
+     "about a sixth as much",
+     "twice as much",
+     "the same"
+    ],
+    "da-DK": [
+     "cirka en sjettedel",
+     "dobbelt så meget",
+     "det samme"
+    ],
+    "de-DE": [
+     "etwa ein Sechstel",
+     "doppelt so viel",
+     "gleich viel"
+    ],
+    "es-ES": [
+     "más o menos la sexta parte",
+     "el doble",
+     "lo mismo"
+    ],
+    "fr-FR": [
+     "environ un sixième",
+     "le double",
+     "pareil"
+    ],
+    "it-IT": [
+     "circa un sesto",
+     "il doppio",
+     "lo stesso"
+    ],
+    "nl-NL": [
+     "ongeveer een zesde",
+     "twee keer zo veel",
+     "hetzelfde"
+    ],
+    "pt-BR": [
+     "mais ou menos um sexto",
+     "o dobro",
+     "o mesmo"
+    ],
+    "pt-PT": [
+     "mais ou menos um sexto",
+     "o dobro",
+     "o mesmo"
+    ],
+    "ca-ES": [
+     "més o menys una sisena part",
+     "el doble",
+     "el mateix"
+    ],
+    "gl-ES": [
+     "máis ou menos a sexta parte",
+     "o dobre",
+     "o mesmo"
+    ],
+    "eu-ES": [
+     "seigarren bat inguru",
+     "bikoitza",
+     "berdin"
+    ]
+   }
+  },
+  {
+   "id": "hammer_feather",
+   "topic": "motion",
+   "question": {
+    "en-US": "Without any air, which falls faster: a hammer or a feather?",
+    "da-DK": "Uden luft, hvad falder så hurtigst: en hammer eller en fjer?",
+    "de-DE": "Ohne Luft - was fällt schneller: ein Hammer oder eine Feder?",
+    "es-ES": "Sin aire, ¿qué cae más rápido: un martillo o una pluma?",
+    "fr-FR": "Sans air, qu'est-ce qui tombe le plus vite : un marteau ou une plume ?",
+    "it-IT": "Senza aria, che cosa cade più veloce: un martello o una piuma?",
+    "nl-NL": "Zonder lucht, wat valt sneller: een hamer of een veer?",
+    "pt-BR": "Sem ar, o que cai mais rápido: um martelo ou uma pena?",
+    "pt-PT": "Sem ar, o que cai mais depressa: um martelo ou uma pena?",
+    "ca-ES": "Sense aire, què cau més ràpid: un martell o una ploma?",
+    "gl-ES": "Sen aire, que cae máis rápido: un martelo ou unha pluma?",
+    "eu-ES": "Airerik gabe, zer erortzen da azkarrago: mailu bat ala luma bat?"
+   },
+   "options": {
+    "en-US": [
+     "they fall just as fast",
+     "the hammer",
+     "the feather"
+    ],
+    "da-DK": [
+     "de falder lige hurtigt",
+     "hammeren",
+     "fjeren"
+    ],
+    "de-DE": [
+     "beide gleich schnell",
+     "der Hammer",
+     "die Feder"
+    ],
+    "es-ES": [
+     "caen igual de rápido",
+     "el martillo",
+     "la pluma"
+    ],
+    "fr-FR": [
+     "ils tombent aussi vite",
+     "le marteau",
+     "la plume"
+    ],
+    "it-IT": [
+     "cadono alla stessa velocità",
+     "il martello",
+     "la piuma"
+    ],
+    "nl-NL": [
+     "ze vallen even snel",
+     "de hamer",
+     "de veer"
+    ],
+    "pt-BR": [
+     "caem igualmente rápido",
+     "o martelo",
+     "a pena"
+    ],
+    "pt-PT": [
+     "caem igualmente depressa",
+     "o martelo",
+     "a pena"
+    ],
+    "ca-ES": [
+     "cauen igual de ràpid",
+     "el martell",
+     "la ploma"
+    ],
+    "gl-ES": [
+     "caen igual de rápido",
+     "o martelo",
+     "a pluma"
+    ],
+    "eu-ES": [
+     "berdin erortzen dira",
+     "mailua",
+     "luma"
+    ]
+   }
+  },
+  {
+   "id": "friction",
+   "topic": "motion",
+   "question": {
+    "en-US": "What makes a ball rolling on the floor slow down and stop?",
+    "da-DK": "Hvad får en bold, der triller på gulvet, til at sætte farten ned og stoppe?",
+    "de-DE": "Was bremst einen Ball, der über den Boden rollt, bis er stehen bleibt?",
+    "es-ES": "¿Qué hace que una pelota que rueda por el suelo se frene y se pare?",
+    "fr-FR": "Qu'est-ce qui fait ralentir et s'arrêter une balle qui roule par terre ?",
+    "it-IT": "Che cosa fa rallentare e fermare una palla che rotola sul pavimento?",
+    "nl-NL": "Waardoor gaat een bal die over de vloer rolt langzamer en stopt hij?",
+    "pt-BR": "O que faz uma bola que rola no chão ir mais devagar e parar?",
+    "pt-PT": "O que faz uma bola a rolar no chão abrandar e parar?",
+    "ca-ES": "Què fa que una pilota que roda per terra s'alenteixi i s'aturi?",
+    "gl-ES": "Que fai que unha pelota que rola polo chan vaia máis amodo e pare?",
+    "eu-ES": "Zerk moteltzen eta gelditzen du lurrean errodatzen duen pilota?"
+   },
+   "options": {
+    "en-US": [
+     "friction",
+     "magnetism",
+     "light"
+    ],
+    "da-DK": [
+     "gnidning",
+     "magnetisme",
+     "lys"
+    ],
+    "de-DE": [
+     "die Reibung",
+     "der Magnetismus",
+     "das Licht"
+    ],
+    "es-ES": [
+     "el rozamiento",
+     "el magnetismo",
+     "la luz"
+    ],
+    "fr-FR": [
+     "le frottement",
+     "le magnétisme",
+     "la lumière"
+    ],
+    "it-IT": [
+     "l'attrito",
+     "il magnetismo",
+     "la luce"
+    ],
+    "nl-NL": [
+     "wrijving",
+     "magnetisme",
+     "licht"
+    ],
+    "pt-BR": [
+     "o atrito",
+     "o magnetismo",
+     "a luz"
+    ],
+    "pt-PT": [
+     "o atrito",
+     "o magnetismo",
+     "a luz"
+    ],
+    "ca-ES": [
+     "el fregament",
+     "el magnetisme",
+     "la llum"
+    ],
+    "gl-ES": [
+     "o rozamento",
+     "o magnetismo",
+     "a luz"
+    ],
+    "eu-ES": [
+     "marruskadura",
+     "magnetismoa",
+     "argia"
+    ]
+   }
+  }
+ ]
+}

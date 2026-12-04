@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "author": "emkay-voice",
   "name": "Práctica de ciencias",
-  "description": "Práctica de ciencias - la tabla periódica, los planetas y las constantes físicas: datos, lecciones y quizzes, con imágenes en la pantalla. Totalmente sin conexión.",
+  "description": "Práctica de ciencias - la tabla periódica, los planetas, las constantes físicas, los átomos, la electricidad y el magnetismo, la densidad, el sonido y la luz, el movimiento y la fuerza: datos, lecciones y quizzes, con imágenes en la pantalla. Totalmente sin conexión.",
   "examples": [
     "pregúntame sobre la tabla periódica",
     "pregúntame sobre los planetas",
@@ -15,6 +15,8 @@
     "enséñame los planetas",
     "cuál es el símbolo del oro",
     "cuál es la velocidad de la luz",
+    "enséñame sobre la electricidad",
+    "pregúntame sobre la densidad",
     "pregúntame lo que me enseñaste"
   ],
   "tags": [

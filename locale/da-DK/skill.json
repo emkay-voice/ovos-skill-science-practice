@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "author": "emkay-voice",
   "name": "Naturvidenskabstræning",
-  "description": "Naturvidenskabstræning - det periodiske system, planeterne og fysiske konstanter: fakta, undervisning og quizzer, med billeder på skærmen. Fuldstændig offline.",
+  "description": "Naturvidenskabstræning - det periodiske system, planeterne, fysiske konstanter, atomer, elektricitet og magnetisme, massefylde, lyd og lys, bevægelse og kraft: fakta, undervisning og quizzer, med billeder på skærmen. Fuldstændig offline.",
   "examples": [
     "quiz mig i det periodiske system",
     "quiz mig i planeterne",
@@ -15,6 +15,8 @@
     "lær mig planeterne",
     "hvad er symbolet for guld",
     "hvad er lysets hastighed",
+    "lær mig om elektricitet",
+    "quiz mig i massefylde",
     "quiz mig i det du lærte mig"
   ],
   "tags": [

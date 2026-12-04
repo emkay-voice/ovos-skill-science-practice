@@ -27,16 +27,16 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def screens(lang):
-    symbol_q = {"options": ["Ag", "Au", "Al"]}
     planet_q = {"kind": "planet_bigger", "planet": 2, "pair": [2, 5], "answer": 5}
     light = [{"n": 30000, "unit": "km_s"}, {"n": 300000, "unit": "km_s"}, {"n": 3000000, "unit": "km_s"}]
     return [
         S.progress([True], 5) + P.element_picture(26, lang, show_number=False),
-        S.progress([True, True], 5) + P.element_symbol_picture(79, lang, symbol_q["options"], 1, 1) + S.verdict(True),
         S.progress([True, True, False], 5) + P.planet_question_picture(planet_q, lang, True) + S.verdict(True),
-        P.planet_teach_picture(5, lang, 6, 8),
         S.progress([True, False], 5) + P.constant_picture("light", lang, light),
-        P.constant_picture("G", lang, value_shown=True),
+        S.progress([True, True], 5) + P.formula_picture("ohm_u", {"r": 10, "i": 2}),
+        S.progress([True], 5) + P.atom_picture(6, lang, "protons"),
+        S.progress([True, True, True], 5) + P.float_picture(P.science.element_name(3, lang), 0.534, lang, True, True)
+        + S.verdict(True),
     ]
 
 

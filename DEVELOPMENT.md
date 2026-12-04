@@ -5,8 +5,12 @@
 - `science.py` - the science without OVOS: the data, finding an element,
   planet or constant in what was said, saying numbers in each language, and
   making quiz questions. Plain functions, easy to test.
+- `topics.py` - the explained topics (atoms, electricity, density, waves,
+  motion): the sums with friendly numbers and whole-number answers, the
+  A/B/C facts (`data/facts.json`) and float-or-sink (`data/materials.json`).
+  A topic is taught from `topic_<name>.dialog`, every line in order.
 - `pictures.py` - the SVG pictures: the periodic table, an element's card,
-  the solar system, a constant's card.
+  the solar system, a constant's card, formulas, atoms, a tank of water.
 - `screen.py` - the quiz on the screen, the same file in every `*-practice`
   skill. Change it in one, copy it to the others.
 - `__init__.py` - the skill: intents, asking, grading, teaching. Stop and

@@ -1,0 +1,107 @@
+{
+ "about": "Everyday materials for 'does it float?': density in g/cm³ and the name in every language, without an article.",
+ "materials": {
+  "ice": {
+   "density": 0.92,
+   "names": {
+    "en-US": "ice",
+    "da-DK": "is",
+    "de-DE": "Eis",
+    "es-ES": "hielo",
+    "fr-FR": "glace",
+    "it-IT": "ghiaccio",
+    "nl-NL": "ijs",
+    "pt-BR": "gelo",
+    "pt-PT": "gelo",
+    "ca-ES": "gel",
+    "gl-ES": "xeo",
+    "eu-ES": "izotza"
+   }
+  },
+  "cork": {
+   "density": 0.24,
+   "names": {
+    "en-US": "cork",
+    "da-DK": "kork",
+    "de-DE": "Kork",
+    "es-ES": "corcho",
+    "fr-FR": "liège",
+    "it-IT": "sughero",
+    "nl-NL": "kurk",
+    "pt-BR": "cortiça",
+    "pt-PT": "cortiça",
+    "ca-ES": "suro",
+    "gl-ES": "cortiza",
+    "eu-ES": "artelatza"
+   }
+  },
+  "wax": {
+   "density": 0.9,
+   "names": {
+    "en-US": "candle wax",
+    "da-DK": "stearin",
+    "de-DE": "Kerzenwachs",
+    "es-ES": "cera de vela",
+    "fr-FR": "cire de bougie",
+    "it-IT": "cera di candela",
+    "nl-NL": "kaarsvet",
+    "pt-BR": "cera de vela",
+    "pt-PT": "cera de vela",
+    "ca-ES": "cera d'espelma",
+    "gl-ES": "cera de vela",
+    "eu-ES": "kandela-argizaria"
+   }
+  },
+  "glass": {
+   "density": 2.5,
+   "names": {
+    "en-US": "glass",
+    "da-DK": "glas",
+    "de-DE": "Glas",
+    "es-ES": "vidrio",
+    "fr-FR": "verre",
+    "it-IT": "vetro",
+    "nl-NL": "glas",
+    "pt-BR": "vidro",
+    "pt-PT": "vidro",
+    "ca-ES": "vidre",
+    "gl-ES": "vidro",
+    "eu-ES": "beira"
+   }
+  },
+  "stone": {
+   "density": 2.7,
+   "names": {
+    "en-US": "stone",
+    "da-DK": "sten",
+    "de-DE": "Stein",
+    "es-ES": "piedra",
+    "fr-FR": "pierre",
+    "it-IT": "pietra",
+    "nl-NL": "steen",
+    "pt-BR": "pedra",
+    "pt-PT": "pedra",
+    "ca-ES": "pedra",
+    "gl-ES": "pedra",
+    "eu-ES": "harria"
+   }
+  },
+  "oak": {
+   "density": 0.75,
+   "names": {
+    "en-US": "oak wood",
+    "da-DK": "egetræ",
+    "de-DE": "Eichenholz",
+    "es-ES": "madera de roble",
+    "fr-FR": "bois de chêne",
+    "it-IT": "legno di quercia",
+    "nl-NL": "eikenhout",
+    "pt-BR": "madeira de carvalho",
+    "pt-PT": "madeira de carvalho",
+    "ca-ES": "fusta de roure",
+    "gl-ES": "madeira de carballo",
+    "eu-ES": "haritz egurra"
+   }
+  }
+ }
+}

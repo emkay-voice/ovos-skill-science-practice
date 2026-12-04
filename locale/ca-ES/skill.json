@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "author": "emkay-voice",
   "name": "Pràctica de ciències",
-  "description": "Pràctica de ciències - la taula periòdica, els planetes i les constants físiques: dades, lliçons i qüestionaris, amb imatges a la pantalla. Completament fora de línia.",
+  "description": "Pràctica de ciències - la taula periòdica, els planetes, les constants físiques, els àtoms, l'electricitat i el magnetisme, la densitat, el so i la llum, el moviment i la força: dades, lliçons i qüestionaris, amb imatges a la pantalla. Completament fora de línia.",
   "examples": [
     "pregunta'm sobre la taula periòdica",
     "pregunta'm sobre els planetes",
@@ -15,6 +15,8 @@
     "ensenya'm els planetes",
     "quin és el símbol de l'or",
     "quina és la velocitat de la llum",
+    "ensenya'm l'electricitat",
+    "pregunta'm sobre la densitat",
     "pregunta'm sobre el que m'has ensenyat"
   ],
   "tags": [

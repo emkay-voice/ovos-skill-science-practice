@@ -15,7 +15,10 @@
 """
 Science practice: the periodic table, the solar system and the best known
 physical constants - facts when asked, teaching one at a time, and quizzes,
-including a quiz on exactly what was just taught.
+including a quiz on exactly what was just taught. And topics that are
+explained rather than looked up (topics.py): atoms, electricity and
+magnetism, density, sound and light, motion and force - each taught as a
+short story and quizzed with small sums and A/B/C facts.
 
 The same pattern as ovos-skill-math-practice and ovos-skill-geography-practice
 (teach-then-practice, ovos-skill-math-practice#1): the same stop and
@@ -36,6 +39,7 @@ from numtag import Reason, UnsupportedLanguageError, tag_numbers
 
 from . import pictures as P
 from . import science as S
+from . import topics as TP
 from .screen import QuizScreen, RELEASE_AFTER
 
 NUM_QUIZ_QUESTIONS = 5
@@ -236,6 +240,8 @@ class SciencePractice(OVOSSkill):
 
     def _ask_question(self, q):
         kind = q["kind"]
+        if q.get("topic"):
+            return self._ask_topic(q)
         if kind.startswith("element"):
             return self._ask_element(q)
         if kind.startswith("planet"):
@@ -319,6 +325,56 @@ class SciencePractice(OVOSSkill):
                                              "value": spoken[q["correct"]]}, wait=True)
         return False
 
+    def _ask_topic(self, q):
+        """A question from topics.py: an A/B/C fact, float or sink, or a sum."""
+        kind, values = q["kind"], q.get("values", {})
+        if kind == "fact":
+            self.screen.question(P.fact_picture(q["text"], q["options"]))
+            response = self._ask(dialog="ask_choices", data={"question": q["text"], **self._choices_data(q["options"])})
+            picked = self._picked(response, q["options"])
+            ok = picked == q["correct"]
+            self.screen.answered(P.fact_picture(q["text"], q["options"], picked, q["correct"]), ok)
+            if ok:
+                return self._right()
+            self.speak_dialog("wrong_constant", {"letter": LETTERS[q["correct"]],
+                                                 "value": q["options"][q["correct"]]}, wait=True)
+            return False
+        if kind == "float":
+            name = self._material_name(values)
+            self.screen.question(P.float_picture(name, values["rho"], self.lang))
+            response = self._ask(dialog="q_float", data={"what": name})
+            floats = self.voc_match(response, "floats")
+            sinks = self.voc_match(response, "sinks")
+            said = True if floats and not sinks else (False if sinks and not floats else None)
+            ok = said == q["answer"]
+            self.screen.answered(P.float_picture(name, values["rho"], self.lang, True, ok), ok)
+            if ok:
+                return self._right()
+            self.speak_dialog("wrong_floats" if q["answer"] else "wrong_sinks", {"what": name}, wait=True)
+            return False
+        data = dict(values)
+        if kind in ("protons", "electrons"):
+            n = values["n"]
+            data = {"element": S.element_name(n, self.lang)}
+            self.screen.question(P.atom_picture(n, self.lang, kind))
+        else:
+            self.screen.question(P.formula_picture(kind, values))
+        response = self._ask(dialog=f"q_{kind}", data=data)
+        ok = read_number(response, self.lang) == q["answer"]
+        if kind in ("protons", "electrons"):
+            self.screen.answered(P.atom_picture(values["n"], self.lang), ok)
+        else:
+            self.screen.answered(P.formula_picture(kind, values, q["answer"], ok), ok)
+        if ok:
+            return self._right()
+        self.speak_dialog("wrong_worked", {"answer": self._dialog(f"a_{kind}", {"answer": q["answer"]})}, wait=True)
+        return False
+
+    def _material_name(self, values):
+        if values["what"] == "element":
+            return S.element_name(values["key"], self.lang)
+        return TP.MATERIALS[values["key"]]["names"][S.lang_key(self.lang)]
+
     def _run_quiz(self, questions):
         self._start_screen(len(questions))
         correct = sum(1 for q in questions if self._ask_question(q))
@@ -343,7 +399,41 @@ class SciencePractice(OVOSSkill):
     @intent_handler("quiz_science.intent")
     @stoppable
     def handle_quiz_science(self, message):
-        self._run_quiz(S.mixed_questions(NUM_QUIZ_QUESTIONS))
+        """A bit of everything: two from the periodic table, the planets and
+        the constants, three from different explained topics."""
+        questions = S.mixed_questions(2)
+        for topic in random.sample(TP.TOPICS, NUM_QUIZ_QUESTIONS - 2):
+            questions += TP.topic_questions(topic, 1, self.lang)
+        random.shuffle(questions)
+        self._run_quiz(questions)
+
+    def _quiz_topic(self, topic):
+        self._run_quiz(TP.topic_questions(topic, NUM_QUIZ_QUESTIONS, self.lang))
+
+    @intent_handler("quiz_atoms.intent")
+    @stoppable
+    def handle_quiz_atoms(self, message):
+        self._quiz_topic("atoms")
+
+    @intent_handler("quiz_electricity.intent")
+    @stoppable
+    def handle_quiz_electricity(self, message):
+        self._quiz_topic("electricity")
+
+    @intent_handler("quiz_density.intent")
+    @stoppable
+    def handle_quiz_density(self, message):
+        self._quiz_topic("density")
+
+    @intent_handler("quiz_waves.intent")
+    @stoppable
+    def handle_quiz_waves(self, message):
+        self._quiz_topic("waves")
+
+    @intent_handler("quiz_motion.intent")
+    @stoppable
+    def handle_quiz_motion(self, message):
+        self._quiz_topic("motion")
 
     # ------------------------------------------------------------------
     # Teach-then-practice
@@ -417,6 +507,48 @@ class SciencePractice(OVOSSkill):
                   P.constant_picture(c, self.lang, value_shown=True)) for c in ids]
         self._teach(items, self._dialog("teach_constants_intro", {"count": len(ids)}))
 
+    def _teach_topic(self, topic):
+        """The topic's story, sentence by sentence, with its picture; then
+        "repeat" to hear it all again. Remembered for the quiz after."""
+        self._taught = []
+        screen = self._start_screen()
+        screen.show(P.topic_picture(topic, self.lang), dots=False)
+        story = self.resources.load_dialog_file(f"topic_{topic}", {})
+        while True:
+            for sentence in story:
+                self._raise_if_stopped()
+                self.speak(sentence, wait=True)
+            response = self._ask(dialog="repeat_topic_prompt", end_on_no_answer=False)
+            if not (response and self.voc_match(response, "repeat")):
+                break
+        self._taught = [("topic", topic)]
+        self.speak_dialog("topic_finished", wait=True)
+
+    @intent_handler("teach_atoms.intent")
+    @stoppable
+    def handle_teach_atoms(self, message):
+        self._teach_topic("atoms")
+
+    @intent_handler("teach_electricity.intent")
+    @stoppable
+    def handle_teach_electricity(self, message):
+        self._teach_topic("electricity")
+
+    @intent_handler("teach_density.intent")
+    @stoppable
+    def handle_teach_density(self, message):
+        self._teach_topic("density")
+
+    @intent_handler("teach_waves.intent")
+    @stoppable
+    def handle_teach_waves(self, message):
+        self._teach_topic("waves")
+
+    @intent_handler("teach_motion.intent")
+    @stoppable
+    def handle_teach_motion(self, message):
+        self._teach_topic("motion")
+
     @intent_handler("quiz_taught.intent")
     @stoppable
     def handle_quiz_taught(self, message):
@@ -430,6 +562,8 @@ class SciencePractice(OVOSSkill):
                 questions.append(S.element_question(key))
             elif what == "planet":
                 questions.append(S.planet_question(key, random.choice(["planet_at_position", "planet_position"])))
+            elif what == "topic":
+                questions += TP.topic_questions(key, NUM_QUIZ_QUESTIONS, self.lang)
             else:
                 questions.append(S.constant_question(key))
         self._run_quiz(questions)

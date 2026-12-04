@@ -5,19 +5,39 @@
 {"utterance": "leer me de planeten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
 {"utterance": "wat is het symbool van goud", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info"}
 {"utterance": "wat is de lichtsnelheid", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
+{"utterance": "leer me over elektriciteit", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_electricity"}
+{"utterance": "overhoor me over dichtheid", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_density"}
 {"utterance": "overhoor me over wat je me geleerd hebt", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
 {"utterance": "hoe snel is licht", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value"}
 {"utterance": "noem de planeten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
 {"utterance": "som de planeten op", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order"}
+{"utterance": "overhoor me over atomen", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_atoms"}
+{"utterance": "quiz me over atomen", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_atoms"}
 {"utterance": "quiz me over constanten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants"}
+{"utterance": "dichtheid quiz", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_density"}
+{"utterance": "overhoor me over elektriciteit", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity"}
+{"utterance": "quiz me over de wet van ohm", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity"}
 {"utterance": "overhoor me over de elementen", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "overhoor me over beweging", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion"}
+{"utterance": "quiz me over snelheid", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion"}
 {"utterance": "overhoor me over de planeten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
 {"utterance": "quiz me over het zonnestelsel", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
 {"utterance": "overhoor me over wetenschap", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
 {"utterance": "wetenschapsquiz", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science"}
 {"utterance": "quiz me over wat ik net geleerd heb", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught"}
+{"utterance": "overhoor me over golven", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_waves"}
+{"utterance": "quiz me over geluid en licht", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_waves"}
+{"utterance": "leer me over atomen", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_atoms"}
+{"utterance": "vertel me over atomen", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_atoms"}
 {"utterance": "leer me de natuurconstanten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
 {"utterance": "vertel me over natuurkundige constanten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants"}
+{"utterance": "leer me over dichtheid", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_density"}
+{"utterance": "leg dichtheid uit", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_density"}
+{"utterance": "leer me de wet van ohm", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_electricity"}
 {"utterance": "leer me de elementen", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
 {"utterance": "leer me het periodiek systeem", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "leer me over beweging", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion"}
+{"utterance": "vertel me over snelheid", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion"}
 {"utterance": "vertel me over de planeten", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
+{"utterance": "leer me over golven", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_waves"}
+{"utterance": "vertel me over geluid en licht", "lang": "nl-NL", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_waves"}

@@ -1,16 +1,17 @@
 # <img src='icon.png' card_color='#27AE60' width='50' height='50' style='vertical-align:bottom'/> Science Practice
 
 Practice science by voice: the periodic table, the eight planets and the
-best known physical constants. Ask a fact, let Emkay teach you a group one at
-a time, then get a quiz on exactly what you were just taught. Fully offline,
-in all of Emkay's languages.
+best known physical constants - and atoms, electricity and magnetism,
+density, sound and light, motion and force. Ask a fact, let Emkay teach you,
+then get a quiz on exactly what you were just taught. Fully offline, in all
+of Emkay's languages.
 
 Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
 [![Build](https://github.com/emkay-voice/ovos-skill-science-practice/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-science-practice/actions/workflows/publish.yml)
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-science-practice.svg)](https://pypi.org/project/ovos-skill-science-practice/)
 
-<p align="center"><img src="docs/screens.svg" width="900" alt="Six screens: the periodic table with iron's card and its atomic number hidden; gold's symbol as A, B, C with B right; Earth and Saturn next to the Sun; Saturn being taught with its size and distance; the speed of light as A, B, C; the gravitational constant with its value."></p>
+<p align="center"><img src="docs/screens.svg" width="900" alt="Six screens: the periodic table with iron's card and its atomic number hidden; Earth and Saturn next to the Sun; the speed of light as A, B, C; Ohm's law with R and I given and U asked; a carbon atom with its protons asked; lithium floating in a tank of water."></p>
 
 ## Examples
 
@@ -22,14 +23,23 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 "teach me the noble gases"
 "teach me the planets"
 "teach me the physical constants"
+"teach me about atoms"
+"explain ohm's law"
+"why do things float"
+"teach me about sound and light"
+"teach me about force and motion"
 "quiz me on the periodic table"
 "quiz me on the planets"
 "quiz me on physical constants"
+"quiz me on electricity"
+"quiz me on density"
 "quiz me on science"                    (a bit of everything)
 "quiz me on what you taught me"
 "lær mig ædelgasserne"                  (Danish)
 "quiz mig i planeterne"                 (Danish)
 "hvad er lysets hastighed"              (Danish)
+"lær mig ohms lov"                      (Danish)
+"quiz mig i massefylde"                 (Danish)
 ```
 
 ## What it knows
@@ -46,6 +56,14 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
   second"), and quizzed as A, B or C, since nobody says 6.674 × 10⁻¹¹ out
   loud to be graded.
 
+- **Explained topics** - five topics told as a short story, a sentence at a
+  time, with a picture: **atoms** (nucleus, protons, neutrons, electrons),
+  **electricity and magnetism** (current, voltage, resistance, Ohm's law,
+  power, magnets), **density** (mass and volume, what floats and why),
+  **sound and light** (waves, frequency, wavelength, the thunderstorm
+  trick), and **motion and force** (speed, newton, gravity, friction). Say
+  "repeat" to hear it all again.
+
 ## Quizzes
 
 Five questions, a mix of kinds:
@@ -56,6 +74,12 @@ Five questions, a mix of kinds:
 - *Which planet is number 4 from the sun? / What number is Mars? / Which is
   bigger, Earth or Saturn?* - say the planet or the number.
 - *Which of these is the speed of light? A, B or C?* - say the letter.
+- *A resistor of 10 ohm has 2 ampere running through it. How many volt is
+  that?* - small sums with the topic's formula and friendly numbers (Ohm's
+  law, power, density, speed, weight, wavelength, how far away the storm
+  is), always with a whole-number answer.
+- *Does lithium float or sink in water?* - and it floats.
+- *Which particle has no charge at all? A, B or C?* - facts about each topic.
 
 `"quiz me on what you taught me"` asks one question about each thing just
 taught - and only those. The teach-then-practice pattern is shared with
@@ -96,6 +120,9 @@ Nothing is fetched while the skill runs - it all ships with the skill.
   `tools/build_data.py`.
 - **Constants**: written for this skill, from CODATA and NASA values, in
   `data/constants.json`.
+- **The explained topics**: written for this skill - the stories are
+  `topic_*.dialog` in each language, the A/B/C facts `data/facts.json`, the
+  float-or-sink materials `data/materials.json`, the sums `topics.py`.
 
 See [DEVELOPMENT.md](DEVELOPMENT.md) for how it is built.
 
