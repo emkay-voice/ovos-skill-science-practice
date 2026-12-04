@@ -65,3 +65,7 @@ never actually taught. Not re-designed here to avoid the same
 architecture being derived slightly differently in every `*-practice`
 README - the shared design lives in one place and every sibling skill
 points back to it.
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
