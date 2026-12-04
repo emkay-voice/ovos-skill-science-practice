@@ -6,7 +6,7 @@
   planet or constant in what was said, saying numbers in each language, and
   making quiz questions. Plain functions, easy to test.
 - `topics.py` - the explained topics (atoms, electricity, density, waves,
-  motion): the sums with friendly numbers and whole-number answers, the
+  motion, energy, heat): the sums with friendly numbers and whole-number answers, the
   A/B/C facts (`data/facts.json`) and float-or-sink (`data/materials.json`).
   A topic is taught from `topic_<name>.dialog`, every line in order.
 - `pictures.py` - the SVG pictures: the periodic table, an element's card,

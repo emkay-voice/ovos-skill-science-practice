@@ -13,7 +13,8 @@
 # limitations under the License.
 
 """The topics that are explained rather than looked up: atoms, electricity
-and magnetism, density, sound and light, motion and force.
+and magnetism, density, sound and light, motion and force, energy, and
+temperature and states of matter.
 
 Each topic is taught as a short story (topic_<name>.dialog, one sentence per
 line, said in order) and quizzed with questions of two sorts:
@@ -34,13 +35,14 @@ from . import science as S
 
 DATA = Path(__file__).resolve().parent / "data"
 FACTS = json.loads((DATA / "facts.json").read_text(encoding="utf-8"))["facts"]
-TOPICS = ["atoms", "electricity", "density", "waves", "motion"]
+TOPICS = ["atoms", "electricity", "density", "waves", "motion", "energy", "heat"]
 
 # The formula each topic's sums use, as shown on the screen.
 FORMULAS = {
     "ohm_u": "U = R · I", "ohm_i": "I = U / R", "ohm_r": "R = U / I", "power": "P = U · I",
     "density": "ρ = m / V", "speed": "v = s / t", "distance": "s = v · t", "weight": "F = m · g",
     "wavelength": "λ = v / f", "thunder": "s = v · t",
+    "kwh": "E = P · t", "kelvin": "K = °C + 273", "celsius": "°C = K − 273",
 }
 
 # How dense things are, in g/cm³: elements by atomic number, and a few
@@ -141,7 +143,23 @@ def _atoms():
     return {"kind": random.choice(["protons", "electrons"]), "values": {"n": n}, "answer": n}
 
 
-WORKED = {"atoms": _atoms, "electricity": _ohm, "density": _density, "waves": _waves, "motion": _motion}
+def _energy():
+    """Watt for hours -> kilowatt-hours, always whole."""
+    p, t = random.choice([(1000, 1), (1000, 3), (2000, 1), (2000, 2), (2000, 3), (3000, 2), (500, 2),
+                          (500, 4), (100, 10), (250, 4), (1500, 2)])
+    return {"kind": "kwh", "values": {"p": p, "t": t}, "answer": p * t // 1000}
+
+
+def _heat():
+    if random.random() < 0.5:
+        c = random.choice([0, 20, 25, 37, 100, -73, -173])
+        return {"kind": "kelvin", "values": {"c": c}, "answer": c + 273}
+    k = random.choice([273, 293, 300, 373, 200, 100])
+    return {"kind": "celsius", "values": {"k": k}, "answer": k - 273}
+
+
+WORKED = {"atoms": _atoms, "electricity": _ohm, "density": _density, "waves": _waves, "motion": _motion,
+          "energy": _energy, "heat": _heat}
 
 
 def topic_questions(topic, count, lang):

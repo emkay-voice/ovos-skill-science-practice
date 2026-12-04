@@ -18,6 +18,10 @@
 {"utterance": "galdetu elektrizitateari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity"}
 {"utterance": "galdetu ohmen legeari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity"}
 {"utterance": "galdetu elementuei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "galdetu energiari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_energy"}
+{"utterance": "energia galdetegia", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_energy"}
+{"utterance": "galdetu tenperaturari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_heat"}
+{"utterance": "galdetu beroari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_heat"}
 {"utterance": "galdetu mugimenduari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion"}
 {"utterance": "galdetu abiadurari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion"}
 {"utterance": "galdetu eguzki-sistemari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
@@ -35,6 +39,10 @@
 {"utterance": "irakatsi ohmen legea", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_electricity"}
 {"utterance": "irakatsi elementuak", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
 {"utterance": "irakatsi taula periodikoa", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "irakatsi energia", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_energy"}
+{"utterance": "azaldu energia", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_energy"}
+{"utterance": "irakatsi tenperatura", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_heat"}
+{"utterance": "azaldu beroa", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_heat"}
 {"utterance": "irakatsi mugimendua", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion"}
 {"utterance": "hitz egin abiadurari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion"}
 {"utterance": "hitz egin planetei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}

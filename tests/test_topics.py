@@ -72,12 +72,13 @@ def test_worked_answers_are_whole_and_right(seed):
             if kind == "float":
                 assert a == (v["rho"] < 1)
                 continue
-            assert isinstance(a, int) and a > 0
+            assert isinstance(a, int) and (a > 0 or kind == "celsius")
             expected = {
                 "ohm_u": lambda: v["r"] * v["i"], "ohm_i": lambda: v["u"] / v["r"], "ohm_r": lambda: v["u"] / v["i"],
                 "power": lambda: v["u"] * v["i"], "density": lambda: v["m"] / v["v"], "speed": lambda: v["s"] / v["t"],
                 "distance": lambda: v["v"] * v["t"], "weight": lambda: v["m"] * 10, "wavelength": lambda: 340 / v["f"],
                 "thunder": lambda: 340 * v["t"], "protons": lambda: v["n"], "electrons": lambda: v["n"],
+                "kwh": lambda: v["p"] * v["t"] / 1000, "kelvin": lambda: v["c"] + 273, "celsius": lambda: v["k"] - 273,
             }[kind]()
             assert a == expected, q
 
@@ -147,7 +148,8 @@ def test_protons(skill):
 
 
 @pytest.mark.parametrize("handler", ["handle_quiz_atoms", "handle_quiz_electricity", "handle_quiz_density",
-                                     "handle_quiz_waves", "handle_quiz_motion", "handle_quiz_science"])
+                                     "handle_quiz_waves", "handle_quiz_motion", "handle_quiz_energy",
+                                     "handle_quiz_heat", "handle_quiz_science"])
 def test_every_topic_quiz_runs_five_questions(skill, handler):
     skill.get_response = MagicMock(return_value="no idea")
     getattr(skill, handler)(msg())
@@ -213,3 +215,11 @@ def test_topic_pictures(skill, gui):
     pics = gui.pictures()
     assert "R = 10 Ω" in pics[-3] and "U = ?" in pics[-3]
     assert "U = 20 V" in pics[-2]
+
+
+def test_negative_celsius_is_read(skill):
+    q = {"kind": "celsius", "topic": "heat", "values": {"k": 200}, "answer": -73}
+    skill.get_response = MagicMock(return_value="minus seventy three")
+    with patch.object(TP, "topic_questions", return_value=[q]):
+        skill.handle_quiz_heat(msg())
+    assert finished(skill) == {"correct": 1, "total": 1}

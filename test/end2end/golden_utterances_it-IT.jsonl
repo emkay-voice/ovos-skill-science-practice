@@ -18,6 +18,10 @@
 {"utterance": "fammi un quiz sull'elettricità", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity"}
 {"utterance": "fammi un quiz sulla legge di ohm", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity"}
 {"utterance": "fammi un quiz sugli elementi", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "fammi un quiz sull'energia", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_energy"}
+{"utterance": "quiz sull'energia", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_energy"}
+{"utterance": "fammi un quiz sulla temperatura", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_heat"}
+{"utterance": "fammi un quiz sul calore", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_heat"}
 {"utterance": "fammi un quiz sul moto", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion"}
 {"utterance": "fammi un quiz sulla velocità", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion"}
 {"utterance": "fammi un quiz sul sistema solare", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
@@ -35,6 +39,10 @@
 {"utterance": "insegnami la legge di ohm", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_electricity"}
 {"utterance": "insegnami gli elementi", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
 {"utterance": "insegnami la tavola periodica", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "insegnami l'energia", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_energy"}
+{"utterance": "spiegami l'energia", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_energy"}
+{"utterance": "insegnami la temperatura", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_heat"}
+{"utterance": "spiegami il calore", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_heat"}
 {"utterance": "insegnami il moto", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion"}
 {"utterance": "parlami della velocità", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion"}
 {"utterance": "parlami dei pianeti", "lang": "it-IT", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}

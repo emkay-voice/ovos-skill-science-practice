@@ -1600,6 +1600,646 @@
      "argia"
     ]
    }
+  },
+  {
+   "id": "energy_unit",
+   "topic": "energy",
+   "question": {
+    "en-US": "What is energy measured in?",
+    "da-DK": "Hvad måles energi i?",
+    "de-DE": "Worin misst man Energie?",
+    "es-ES": "¿En qué se mide la energía?",
+    "fr-FR": "En quoi mesure-t-on l'énergie ?",
+    "it-IT": "In che cosa si misura l'energia?",
+    "nl-NL": "Waarin meet je energie?",
+    "pt-BR": "Em que se mede a energia?",
+    "pt-PT": "Em que se mede a energia?",
+    "ca-ES": "En què es mesura l'energia?",
+    "gl-ES": "En que se mide a enerxía?",
+    "eu-ES": "Zertan neurtzen da energia?"
+   },
+   "options": {
+    "en-US": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "da-DK": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "de-DE": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "es-ES": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "fr-FR": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "it-IT": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "nl-NL": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "pt-BR": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "pt-PT": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "ca-ES": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "gl-ES": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "eu-ES": [
+     "joule",
+     "newton",
+     "volt"
+    ]
+   }
+  },
+  {
+   "id": "renewable",
+   "topic": "energy",
+   "question": {
+    "en-US": "Which of these is a renewable energy source?",
+    "da-DK": "Hvilken af disse er en vedvarende energikilde?",
+    "de-DE": "Welche davon ist eine erneuerbare Energiequelle?",
+    "es-ES": "¿Cuál de estas es una fuente de energía renovable?",
+    "fr-FR": "Laquelle de ces sources d'énergie est renouvelable ?",
+    "it-IT": "Quale di queste è una fonte di energia rinnovabile?",
+    "nl-NL": "Welke hiervan is een hernieuwbare energiebron?",
+    "pt-BR": "Qual destas é uma fonte de energia renovável?",
+    "pt-PT": "Qual destas é uma fonte de energia renovável?",
+    "ca-ES": "Quina d'aquestes és una font d'energia renovable?",
+    "gl-ES": "Cal destas é unha fonte de enerxía renovable?",
+    "eu-ES": "Hauetako zein da energia-iturri berriztagarria?"
+   },
+   "options": {
+    "en-US": [
+     "the wind",
+     "coal",
+     "oil"
+    ],
+    "da-DK": [
+     "vinden",
+     "kul",
+     "olie"
+    ],
+    "de-DE": [
+     "der Wind",
+     "Kohle",
+     "Erdöl"
+    ],
+    "es-ES": [
+     "el viento",
+     "el carbón",
+     "el petróleo"
+    ],
+    "fr-FR": [
+     "le vent",
+     "le charbon",
+     "le pétrole"
+    ],
+    "it-IT": [
+     "il vento",
+     "il carbone",
+     "il petrolio"
+    ],
+    "nl-NL": [
+     "de wind",
+     "steenkool",
+     "olie"
+    ],
+    "pt-BR": [
+     "o vento",
+     "o carvão",
+     "o petróleo"
+    ],
+    "pt-PT": [
+     "o vento",
+     "o carvão",
+     "o petróleo"
+    ],
+    "ca-ES": [
+     "el vent",
+     "el carbó",
+     "el petroli"
+    ],
+    "gl-ES": [
+     "o vento",
+     "o carbón",
+     "o petróleo"
+    ],
+    "eu-ES": [
+     "haizea",
+     "ikatza",
+     "petrolioa"
+    ]
+   }
+  },
+  {
+   "id": "solar_panel",
+   "topic": "energy",
+   "question": {
+    "en-US": "What does a solar panel turn sunlight into?",
+    "da-DK": "Hvad laver et solpanel sollys om til?",
+    "de-DE": "Wozu macht eine Solarzelle das Sonnenlicht?",
+    "es-ES": "¿En qué convierte la luz del sol un panel solar?",
+    "fr-FR": "En quoi un panneau solaire transforme-t-il la lumière du soleil ?",
+    "it-IT": "In che cosa trasforma la luce del sole un pannello solare?",
+    "nl-NL": "Waarin zet een zonnepaneel zonlicht om?",
+    "pt-BR": "Em que um painel solar transforma a luz do sol?",
+    "pt-PT": "Em que transforma um painel solar a luz do sol?",
+    "ca-ES": "En què converteix la llum del sol un panell solar?",
+    "gl-ES": "En que converte a luz do sol un panel solar?",
+    "eu-ES": "Zertan bihurtzen du eguzki-panel batek eguzki-argia?"
+   },
+   "options": {
+    "en-US": [
+     "electricity",
+     "water",
+     "wind"
+    ],
+    "da-DK": [
+     "strøm",
+     "vand",
+     "vind"
+    ],
+    "de-DE": [
+     "Strom",
+     "Wasser",
+     "Wind"
+    ],
+    "es-ES": [
+     "electricidad",
+     "agua",
+     "viento"
+    ],
+    "fr-FR": [
+     "de l'électricité",
+     "de l'eau",
+     "du vent"
+    ],
+    "it-IT": [
+     "elettricità",
+     "acqua",
+     "vento"
+    ],
+    "nl-NL": [
+     "stroom",
+     "water",
+     "wind"
+    ],
+    "pt-BR": [
+     "eletricidade",
+     "água",
+     "vento"
+    ],
+    "pt-PT": [
+     "eletricidade",
+     "água",
+     "vento"
+    ],
+    "ca-ES": [
+     "electricitat",
+     "aigua",
+     "vent"
+    ],
+    "gl-ES": [
+     "electricidade",
+     "auga",
+     "vento"
+    ],
+    "eu-ES": [
+     "elektrizitate",
+     "ur",
+     "haize"
+    ]
+   }
+  },
+  {
+   "id": "food_energy",
+   "topic": "energy",
+   "question": {
+    "en-US": "Where does the energy in our food first come from?",
+    "da-DK": "Hvor kommer energien i vores mad oprindeligt fra?",
+    "de-DE": "Woher kommt die Energie in unserem Essen ursprünglich?",
+    "es-ES": "¿De dónde viene al principio la energía de nuestra comida?",
+    "fr-FR": "D'où vient au départ l'énergie de notre nourriture ?",
+    "it-IT": "Da dove viene all'inizio l'energia del nostro cibo?",
+    "nl-NL": "Waar komt de energie in ons eten oorspronkelijk vandaan?",
+    "pt-BR": "De onde vem, no começo, a energia da nossa comida?",
+    "pt-PT": "De onde vem, à partida, a energia da nossa comida?",
+    "ca-ES": "D'on ve al principi l'energia del nostre menjar?",
+    "gl-ES": "De onde vén ao principio a enerxía da nosa comida?",
+    "eu-ES": "Nondik dator hasieran gure janariaren energia?"
+   },
+   "options": {
+    "en-US": [
+     "the Sun",
+     "the fridge",
+     "salt"
+    ],
+    "da-DK": [
+     "Solen",
+     "køleskabet",
+     "salt"
+    ],
+    "de-DE": [
+     "von der Sonne",
+     "aus dem Kühlschrank",
+     "vom Salz"
+    ],
+    "es-ES": [
+     "del Sol",
+     "de la nevera",
+     "de la sal"
+    ],
+    "fr-FR": [
+     "du Soleil",
+     "du frigo",
+     "du sel"
+    ],
+    "it-IT": [
+     "dal Sole",
+     "dal frigorifero",
+     "dal sale"
+    ],
+    "nl-NL": [
+     "van de zon",
+     "uit de koelkast",
+     "van zout"
+    ],
+    "pt-BR": [
+     "do Sol",
+     "da geladeira",
+     "do sal"
+    ],
+    "pt-PT": [
+     "do Sol",
+     "do frigorífico",
+     "do sal"
+    ],
+    "ca-ES": [
+     "del Sol",
+     "de la nevera",
+     "de la sal"
+    ],
+    "gl-ES": [
+     "do Sol",
+     "da neveira",
+     "do sal"
+    ],
+    "eu-ES": [
+     "Eguzkitik",
+     "hozkailutik",
+     "gatzetik"
+    ]
+   }
+  },
+  {
+   "id": "water_freezes",
+   "topic": "heat",
+   "question": {
+    "en-US": "At what temperature does water freeze?",
+    "da-DK": "Ved hvilken temperatur fryser vand?",
+    "de-DE": "Bei welcher Temperatur gefriert Wasser?",
+    "es-ES": "¿A qué temperatura se congela el agua?",
+    "fr-FR": "À quelle température l'eau gèle-t-elle ?",
+    "it-IT": "A che temperatura gela l'acqua?",
+    "nl-NL": "Bij welke temperatuur bevriest water?",
+    "pt-BR": "A que temperatura a água congela?",
+    "pt-PT": "A que temperatura congela a água?",
+    "ca-ES": "A quina temperatura es congela l'aigua?",
+    "gl-ES": "A que temperatura se conxela a auga?",
+    "eu-ES": "Zein tenperaturatan izozten da ura?"
+   },
+   "options": {
+    "en-US": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "da-DK": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "de-DE": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "es-ES": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "fr-FR": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "it-IT": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "nl-NL": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "pt-BR": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "pt-PT": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "ca-ES": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "gl-ES": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "eu-ES": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ]
+   }
+  },
+  {
+   "id": "melting",
+   "topic": "heat",
+   "question": {
+    "en-US": "What is it called when a solid turns into a liquid?",
+    "da-DK": "Hvad hedder det, når noget fast bliver flydende?",
+    "de-DE": "Wie nennt man es, wenn ein Feststoff flüssig wird?",
+    "es-ES": "¿Cómo se llama cuando un sólido se vuelve líquido?",
+    "fr-FR": "Comment appelle-t-on le passage d'un solide à un liquide ?",
+    "it-IT": "Come si chiama quando un solido diventa liquido?",
+    "nl-NL": "Hoe heet het als iets vasts vloeibaar wordt?",
+    "pt-BR": "Como se chama quando um sólido vira líquido?",
+    "pt-PT": "Como se chama quando um sólido passa a líquido?",
+    "ca-ES": "Com es diu quan un sòlid es torna líquid?",
+    "gl-ES": "Como se chama cando un sólido se volve líquido?",
+    "eu-ES": "Nola deitzen da solido bat likido bihurtzean?"
+   },
+   "options": {
+    "en-US": [
+     "melting",
+     "boiling",
+     "freezing"
+    ],
+    "da-DK": [
+     "smeltning",
+     "kogning",
+     "frysning"
+    ],
+    "de-DE": [
+     "Schmelzen",
+     "Sieden",
+     "Gefrieren"
+    ],
+    "es-ES": [
+     "fusión",
+     "ebullición",
+     "congelación"
+    ],
+    "fr-FR": [
+     "la fusion",
+     "l'ébullition",
+     "la congélation"
+    ],
+    "it-IT": [
+     "fusione",
+     "ebollizione",
+     "congelamento"
+    ],
+    "nl-NL": [
+     "smelten",
+     "koken",
+     "bevriezen"
+    ],
+    "pt-BR": [
+     "fusão",
+     "ebulição",
+     "congelamento"
+    ],
+    "pt-PT": [
+     "fusão",
+     "ebulição",
+     "congelação"
+    ],
+    "ca-ES": [
+     "fusió",
+     "ebullició",
+     "congelació"
+    ],
+    "gl-ES": [
+     "fusión",
+     "ebulición",
+     "conxelación"
+    ],
+    "eu-ES": [
+     "urtzea",
+     "irakitea",
+     "izoztea"
+    ]
+   }
+  },
+  {
+   "id": "states",
+   "topic": "heat",
+   "question": {
+    "en-US": "What are the three everyday states of matter?",
+    "da-DK": "Hvad er stoffets tre almindelige tilstandsformer?",
+    "de-DE": "Was sind die drei alltäglichen Aggregatzustände?",
+    "es-ES": "¿Cuáles son los tres estados de la materia de todos los días?",
+    "fr-FR": "Quels sont les trois états courants de la matière ?",
+    "it-IT": "Quali sono i tre stati comuni della materia?",
+    "nl-NL": "Wat zijn de drie gewone fasen van een stof?",
+    "pt-BR": "Quais são os três estados comuns da matéria?",
+    "pt-PT": "Quais são os três estados comuns da matéria?",
+    "ca-ES": "Quins són els tres estats habituals de la matèria?",
+    "gl-ES": "Cales son os tres estados habituais da materia?",
+    "eu-ES": "Zein dira materiaren ohiko hiru egoerak?"
+   },
+   "options": {
+    "en-US": [
+     "solid, liquid and gas",
+     "hot, warm and cold",
+     "big, medium and small"
+    ],
+    "da-DK": [
+     "fast, flydende og gas",
+     "varm, lun og kold",
+     "stor, mellem og lille"
+    ],
+    "de-DE": [
+     "fest, flüssig und gasförmig",
+     "heiß, warm und kalt",
+     "groß, mittel und klein"
+    ],
+    "es-ES": [
+     "sólido, líquido y gaseoso",
+     "caliente, templado y frío",
+     "grande, mediano y pequeño"
+    ],
+    "fr-FR": [
+     "solide, liquide et gazeux",
+     "chaud, tiède et froid",
+     "grand, moyen et petit"
+    ],
+    "it-IT": [
+     "solido, liquido e gassoso",
+     "caldo, tiepido e freddo",
+     "grande, medio e piccolo"
+    ],
+    "nl-NL": [
+     "vast, vloeibaar en gas",
+     "heet, warm en koud",
+     "groot, middel en klein"
+    ],
+    "pt-BR": [
+     "sólido, líquido e gasoso",
+     "quente, morno e frio",
+     "grande, médio e pequeno"
+    ],
+    "pt-PT": [
+     "sólido, líquido e gasoso",
+     "quente, morno e frio",
+     "grande, médio e pequeno"
+    ],
+    "ca-ES": [
+     "sòlid, líquid i gasós",
+     "calent, tebi i fred",
+     "gran, mitjà i petit"
+    ],
+    "gl-ES": [
+     "sólido, líquido e gasoso",
+     "quente, morno e frío",
+     "grande, mediano e pequeno"
+    ],
+    "eu-ES": [
+     "solidoa, likidoa eta gasa",
+     "beroa, epela eta hotza",
+     "handia, ertaina eta txikia"
+    ]
+   }
+  },
+  {
+   "id": "steam",
+   "topic": "heat",
+   "question": {
+    "en-US": "When water boils, what does it turn into?",
+    "da-DK": "Når vand koger, hvad bliver det så til?",
+    "de-DE": "Wenn Wasser kocht, wozu wird es?",
+    "es-ES": "Cuando el agua hierve, ¿en qué se convierte?",
+    "fr-FR": "Quand l'eau bout, en quoi se transforme-t-elle ?",
+    "it-IT": "Quando l'acqua bolle, in che cosa si trasforma?",
+    "nl-NL": "Als water kookt, waarin verandert het dan?",
+    "pt-BR": "Quando a água ferve, em que se transforma?",
+    "pt-PT": "Quando a água ferve, em que se transforma?",
+    "ca-ES": "Quan l'aigua bull, en què es converteix?",
+    "gl-ES": "Cando a auga ferve, en que se converte?",
+    "eu-ES": "Ura irakitean, zer bihurtzen da?"
+   },
+   "options": {
+    "en-US": [
+     "water vapour",
+     "ice",
+     "salt"
+    ],
+    "da-DK": [
+     "vanddamp",
+     "is",
+     "salt"
+    ],
+    "de-DE": [
+     "Wasserdampf",
+     "Eis",
+     "Salz"
+    ],
+    "es-ES": [
+     "vapor de agua",
+     "hielo",
+     "sal"
+    ],
+    "fr-FR": [
+     "de la vapeur d'eau",
+     "de la glace",
+     "du sel"
+    ],
+    "it-IT": [
+     "vapore acqueo",
+     "ghiaccio",
+     "sale"
+    ],
+    "nl-NL": [
+     "waterdamp",
+     "ijs",
+     "zout"
+    ],
+    "pt-BR": [
+     "vapor de água",
+     "gelo",
+     "sal"
+    ],
+    "pt-PT": [
+     "vapor de água",
+     "gelo",
+     "sal"
+    ],
+    "ca-ES": [
+     "vapor d'aigua",
+     "gel",
+     "sal"
+    ],
+    "gl-ES": [
+     "vapor de auga",
+     "xeo",
+     "sal"
+    ],
+    "eu-ES": [
+     "ur-lurruna",
+     "izotza",
+     "gatza"
+    ]
+   }
   }
  ]
 }

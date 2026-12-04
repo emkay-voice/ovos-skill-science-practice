@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ovos-skill-science-practice"
 version = "0.1.0a1"
-description = "Science practice - the periodic table, the planets, physical constants, atoms, electricity and magnetism, density, sound and light, motion and force: facts, teaching and quizzes. Fully offline."
+description = "Science practice - the periodic table, the planets, physical constants, atoms, electricity and magnetism, density, sound and light, motion and force, energy and temperature: facts, teaching and quizzes. Fully offline."
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [{name = "emkay-voice"}]

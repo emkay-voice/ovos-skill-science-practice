@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "author": "emkay-voice",
   "name": "Zientzia praktika",
-  "description": "Zientzia praktika - taula periodikoa, planetak, konstante fisikoak, atomoak, elektrizitatea eta magnetismoa, dentsitatea, soinua eta argia, mugimendua eta indarra: datuak, ikasgaiak eta galdetegiak, irudiekin pantailan. Guztiz lineaz kanpo.",
+  "description": "Zientzia praktika - taula periodikoa, planetak, konstante fisikoak, atomoak, elektrizitatea eta magnetismoa, dentsitatea, soinua eta argia, mugimendua eta indarra, energia eta tenperatura: datuak, ikasgaiak eta galdetegiak, irudiekin pantailan. Guztiz lineaz kanpo.",
   "examples": [
     "galdetu taula periodikoari buruz",
     "galdetu planetei buruz",

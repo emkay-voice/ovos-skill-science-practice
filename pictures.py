@@ -198,6 +198,9 @@ FORMULA_PARTS = {
     "weight": ([("m", "m", "kg"), ("g", None, "≈ 10 N/kg")], ("F", "N")),
     "wavelength": ([("v", None, "340 m/s"), ("f", "f", "Hz")], ("λ", "m")),
     "thunder": ([("v", None, "340 m/s"), ("t", "t", "s")], ("s", "m")),
+    "kwh": ([("P", "p", "W"), ("t", "t", "h")], ("E", "kWh")),
+    "kelvin": ([("°C", "c", "")], ("K", "")),
+    "celsius": ([("K", "k", "")], ("°C", "")),
 }
 
 
@@ -298,5 +301,24 @@ def topic_picture(topic, lang):
             '<rect x="240" y="310" width="60" height="40" rx="6" fill="#8aa1b1"/>')  # ice floats, stone sinks
     if topic == "waves":
         return wave_picture()
+    if topic == "energy":
+        return (text(200, 110, "E = P · t", 46, BLUE, weight="bold") + text(200, 180, "1 kWh = 1000 W · 1 h", 28, WHITE)
+                + '<path d="M200 220 L170 290 L196 290 L180 350 L236 270 L208 270 L226 220 Z" fill="#f6c343"/>')
+    if topic == "heat":
+        return thermometer_picture()
     return (text(200, 120, "v = s / t", 46, BLUE, weight="bold") +
             text(200, 210, "F = m · a", 46, WHITE, weight="bold") + text(200, 290, "F = m · g", 34, GREY))
+
+
+def thermometer_picture():
+    """A thermometer with the three states of water beside it."""
+    body = text(200, 80, "K = °C + 273", 40, BLUE, weight="bold")
+    body += '<rect x="80" y="110" width="30" height="230" rx="15" stroke="#fff" stroke-width="3"/>'
+    body += '<circle cx="95" cy="350" r="26" fill="#e0675a"/><rect x="88" y="220" width="14" height="130" fill="#e0675a"/>'
+    for y, label, colour in ((150, "100 °C", "#dff3ff"), (330, "0 °C", "#8fd3e0")):
+        body += f'<path d="M115 {y} L135 {y}" stroke="#fff" stroke-width="3"/>' + text(145, y + 8, label, 22, WHITE, "start")
+    body += '<rect x="250" y="300" width="50" height="40" rx="6" fill="#dff3ff"/>'          # ice
+    body += '<path d="M240 250 Q 275 235 310 250 L310 270 L240 270 Z" fill="#4f9de0"/>'   # water
+    body += ''.join(f'<circle cx="{x}" cy="{y}" r="9" fill="#8aa1b1" fill-opacity="0.7"/>'
+                    for x, y in ((255, 170), (285, 150), (300, 185), (270, 200)))       # steam
+    return body

@@ -2,7 +2,8 @@
 
 Practice science by voice: the periodic table, the eight planets and the
 best known physical constants - and atoms, electricity and magnetism,
-density, sound and light, motion and force. Ask a fact, let Emkay teach you,
+density, sound and light, motion and force, energy, temperature and states
+of matter. Ask a fact, let Emkay teach you,
 then get a quiz on exactly what you were just taught. Fully offline, in all
 of Emkay's languages.
 
@@ -28,6 +29,8 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 "why do things float"
 "teach me about sound and light"
 "teach me about force and motion"
+"teach me about energy"
+"teach me about temperature"
 "quiz me on the periodic table"
 "quiz me on the planets"
 "quiz me on physical constants"
@@ -56,13 +59,15 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
   second"), and quizzed as A, B or C, since nobody says 6.674 × 10⁻¹¹ out
   loud to be graded.
 
-- **Explained topics** - five topics told as a short story, a sentence at a
+- **Explained topics** - seven topics told as a short story, a sentence at a
   time, with a picture: **atoms** (nucleus, protons, neutrons, electrons),
   **electricity and magnetism** (current, voltage, resistance, Ohm's law,
   power, magnets), **density** (mass and volume, what floats and why),
   **sound and light** (waves, frequency, wavelength, the thunderstorm
-  trick), and **motion and force** (speed, newton, gravity, friction). Say
-  "repeat" to hear it all again.
+  trick), **motion and force** (speed, newton, gravity, friction),
+  **energy** (forms of energy, joule and kilowatt-hours, renewable sources)
+  and **temperature** (solid, liquid and gas, melting and boiling, kelvin).
+  Say "repeat" to hear it all again.
 
 ## Quizzes
 
@@ -77,7 +82,7 @@ Five questions, a mix of kinds:
 - *A resistor of 10 ohm has 2 ampere running through it. How many volt is
   that?* - small sums with the topic's formula and friendly numbers (Ohm's
   law, power, density, speed, weight, wavelength, how far away the storm
-  is), always with a whole-number answer.
+  is, kilowatt-hours, Celsius and kelvin), always with a whole-number answer.
 - *Does lithium float or sink in water?* - and it floats.
 - *Which particle has no charge at all? A, B or C?* - facts about each topic.
 

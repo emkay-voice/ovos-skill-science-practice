@@ -17,7 +17,8 @@ Science practice: the periodic table, the solar system and the best known
 physical constants - facts when asked, teaching one at a time, and quizzes,
 including a quiz on exactly what was just taught. And topics that are
 explained rather than looked up (topics.py): atoms, electricity and
-magnetism, density, sound and light, motion and force - each taught as a
+magnetism, density, sound and light, motion and force, energy, temperature
+and states of matter - each taught as a
 short story and quizzed with small sums and A/B/C facts.
 
 The same pattern as ovos-skill-math-practice and ovos-skill-geography-practice
@@ -435,6 +436,16 @@ class SciencePractice(OVOSSkill):
     def handle_quiz_motion(self, message):
         self._quiz_topic("motion")
 
+    @intent_handler("quiz_energy.intent")
+    @stoppable
+    def handle_quiz_energy(self, message):
+        self._quiz_topic("energy")
+
+    @intent_handler("quiz_heat.intent")
+    @stoppable
+    def handle_quiz_heat(self, message):
+        self._quiz_topic("heat")
+
     # ------------------------------------------------------------------
     # Teach-then-practice
     # ------------------------------------------------------------------
@@ -548,6 +559,16 @@ class SciencePractice(OVOSSkill):
     @stoppable
     def handle_teach_motion(self, message):
         self._teach_topic("motion")
+
+    @intent_handler("teach_energy.intent")
+    @stoppable
+    def handle_teach_energy(self, message):
+        self._teach_topic("energy")
+
+    @intent_handler("teach_heat.intent")
+    @stoppable
+    def handle_teach_heat(self, message):
+        self._teach_topic("heat")
 
     @intent_handler("quiz_taught.intent")
     @stoppable

@@ -18,6 +18,10 @@
 {"utterance": "quiz mig i elektricitet", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity"}
 {"utterance": "quiz mig i ohms lov", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity"}
 {"utterance": "quiz mig i grundstofferne", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements"}
+{"utterance": "quiz mig i energi", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_energy"}
+{"utterance": "energiquiz", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_energy"}
+{"utterance": "quiz mig i temperatur", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_heat"}
+{"utterance": "quiz mig i varme", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_heat"}
 {"utterance": "quiz mig i bevægelse", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion"}
 {"utterance": "quiz mig i fart", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion"}
 {"utterance": "quiz mig i solsystemet", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets"}
@@ -35,6 +39,10 @@
 {"utterance": "lær mig ohms lov", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_electricity"}
 {"utterance": "lær mig grundstofferne", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
 {"utterance": "lær mig det periodiske system", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements"}
+{"utterance": "lær mig om energi", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_energy"}
+{"utterance": "forklar energi", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_energy"}
+{"utterance": "lær mig om temperatur", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_heat"}
+{"utterance": "lær mig om varme", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_heat"}
 {"utterance": "lær mig om bevægelse", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion"}
 {"utterance": "lær mig om fart", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion"}
 {"utterance": "lær mig om planeterne", "lang": "da-DK", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets"}
