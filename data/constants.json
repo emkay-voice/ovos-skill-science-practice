@@ -77,6 +77,20 @@
     ],
     "eu-ES": [
      "argiaren abiadura"
+    ],
+    "sv-SE": [
+     "ljusets hastighet",
+     "ljusets hastighet",
+     "ljushastigheten",
+     "hur snabbt är ljus",
+     "hur snabbt färdas ljuset"
+    ],
+    "nb-NO": [
+     "lysets hastighet",
+     "lysets hastighet",
+     "lyshastigheten",
+     "hvor raskt er lys",
+     "hvor fort går lyset"
     ]
    }
   },
@@ -153,6 +167,18 @@
     "eu-ES": [
      "soinuaren abiadura airean",
      "soinuaren abiadura"
+    ],
+    "sv-SE": [
+     "ljudets hastighet i luft",
+     "ljudets hastighet",
+     "ljudhastigheten",
+     "hur snabbt är ljud"
+    ],
+    "nb-NO": [
+     "lydens hastighet i luft",
+     "lydens hastighet",
+     "lydhastigheten",
+     "hvor raskt er lyd"
     ]
    }
   },
@@ -222,6 +248,15 @@
      "zero absolutua",
      "zero absolutua",
      "zero absolutu"
+    ],
+    "sv-SE": [
+     "absoluta nollpunkten",
+     "absoluta nollpunkten",
+     "absolut nollpunkt"
+    ],
+    "nb-NO": [
+     "det absolutte nullpunktet",
+     "absolutt nullpunkt"
     ]
    }
   },
@@ -293,6 +328,16 @@
     "eu-ES": [
      "uraren irakite-puntua",
      "uraren irakite puntua"
+    ],
+    "sv-SE": [
+     "vattnets kokpunkt",
+     "vattnets kokpunkt",
+     "när kokar vatten"
+    ],
+    "nb-NO": [
+     "kokepunktet til vann",
+     "vannets kokepunkt",
+     "når koker vann"
     ]
    }
   },
@@ -367,6 +412,16 @@
     "eu-ES": [
      "Lurreko grabitatearen azelerazioa",
      "grabitatearen azelerazioa"
+    ],
+    "sv-SE": [
+     "tyngdaccelerationen på jorden",
+     "tyngdaccelerationen",
+     "tyngdacceleration"
+    ],
+    "nb-NO": [
+     "tyngdeakselerasjonen på jorda",
+     "tyngdeakselerasjonen",
+     "tyngdeakselerasjon"
     ]
    }
   },
@@ -446,6 +501,15 @@
     "eu-ES": [
      "grabitazio-konstantea",
      "grabitazio konstantea"
+    ],
+    "sv-SE": [
+     "gravitationskonstanten",
+     "gravitationskonstanten",
+     "gravitationskonstant"
+    ],
+    "nb-NO": [
+     "gravitasjonskonstanten",
+     "gravitasjonskonstant"
     ]
    }
   },
@@ -521,6 +585,16 @@
     "eu-ES": [
      "Plancken konstantea",
      "Planck konstantea"
+    ],
+    "sv-SE": [
+     "Plancks konstant",
+     "Plancks konstant",
+     "Planck konstanten"
+    ],
+    "nb-NO": [
+     "Plancks konstant",
+     "Plancks konstant",
+     "Planck konstanten"
     ]
    }
   },
@@ -596,6 +670,17 @@
     "eu-ES": [
      "oinarrizko karga elektrikoa",
      "oinarrizko karga"
+    ],
+    "sv-SE": [
+     "elementarladdningen",
+     "elementarladdningen",
+     "elementarladdning",
+     "elektronens laddning"
+    ],
+    "nb-NO": [
+     "elementærladningen",
+     "elementærladning",
+     "elektronets ladning"
     ]
    }
   },
@@ -682,6 +767,16 @@
      "Avogadroren konstantea",
      "Avogadroren konstantea",
      "Avogadroren zenbakia"
+    ],
+    "sv-SE": [
+     "Avogadros konstant",
+     "Avogadros konstant",
+     "Avogadros tal"
+    ],
+    "nb-NO": [
+     "Avogadros konstant",
+     "Avogadros konstant",
+     "Avogadros tall"
     ]
    }
   },
@@ -762,6 +857,16 @@
      "argi-urte bat",
      "argi-urte",
      "argi urte"
+    ],
+    "sv-SE": [
+     "ett ljusår",
+     "ljusår",
+     "hur långt är ett ljusår"
+    ],
+    "nb-NO": [
+     "et lysår",
+     "lysår",
+     "hvor langt er et lysår"
     ]
    }
   },
@@ -846,6 +951,18 @@
      "Lurretik Eguzkirainoko distantzia",
      "eguzkirainoko distantzia",
      "unitate astronomikoa"
+    ],
+    "sv-SE": [
+     "avståndet från jorden till solen",
+     "avståndet till solen",
+     "hur långt bort är solen",
+     "astronomisk enhet"
+    ],
+    "nb-NO": [
+     "avstanden fra jorda til sola",
+     "avstanden til sola",
+     "hvor langt unna er sola",
+     "astronomisk enhet"
     ]
    }
   }
@@ -1354,6 +1471,90 @@
     "milioi km",
     "milioi kilometro"
    ]
+  },
+  "sv-SE": {
+   "km_s": [
+    "km/s",
+    "kilometer per sekund"
+   ],
+   "m_s": [
+    "m/s",
+    "meter per sekund"
+   ],
+   "celsius": [
+    "°C",
+    "grader celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "meter per sekund i kvadrat"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton kvadratmeter per kilogram i kvadrat"
+   ],
+   "J_s": [
+    "J·s",
+    "joulesekunder"
+   ],
+   "C": [
+    "C",
+    "coulomb"
+   ],
+   "per_mol": [
+    "/mol",
+    "per mol"
+   ],
+   "km": [
+    "km",
+    "kilometer"
+   ],
+   "million_km": [
+    "milj. km",
+    "miljoner kilometer"
+   ]
+  },
+  "nb-NO": {
+   "km_s": [
+    "km/s",
+    "kilometer i sekundet"
+   ],
+   "m_s": [
+    "m/s",
+    "meter i sekundet"
+   ],
+   "celsius": [
+    "°C",
+    "grader celsius"
+   ],
+   "m_s2": [
+    "m/s²",
+    "meter per sekund i andre"
+   ],
+   "G": [
+    "N·m²/kg²",
+    "newton kvadratmeter per kilogram i andre"
+   ],
+   "J_s": [
+    "J·s",
+    "joulesekunder"
+   ],
+   "C": [
+    "C",
+    "coulomb"
+   ],
+   "per_mol": [
+    "/mol",
+    "per mol"
+   ],
+   "km": [
+    "km",
+    "kilometer"
+   ],
+   "million_km": [
+    "mill. km",
+    "millioner kilometer"
+   ]
   }
  },
  "numbers": {
@@ -1416,6 +1617,16 @@
    "decimal": ",",
    "minus": "ken",
    "power": "{m} bider hamar ber {e}"
+  },
+  "sv-SE": {
+   "decimal": ",",
+   "minus": "minus",
+   "power": "{m} gånger tio upphöjt till {e}"
+  },
+  "nb-NO": {
+   "decimal": ",",
+   "minus": "minus",
+   "power": "{m} ganger ti opphøyd i {e}"
   }
  }
 }

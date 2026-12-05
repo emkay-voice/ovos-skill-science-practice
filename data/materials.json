@@ -15,7 +15,9 @@
     "pt-PT": "gelo",
     "ca-ES": "gel",
     "gl-ES": "xeo",
-    "eu-ES": "izotza"
+    "eu-ES": "izotza",
+    "sv-SE": "is",
+    "nb-NO": "is"
    }
   },
   "cork": {
@@ -32,7 +34,9 @@
     "pt-PT": "cortiça",
     "ca-ES": "suro",
     "gl-ES": "cortiza",
-    "eu-ES": "artelatza"
+    "eu-ES": "artelatza",
+    "sv-SE": "kork",
+    "nb-NO": "kork"
    }
   },
   "wax": {
@@ -49,7 +53,9 @@
     "pt-PT": "cera de vela",
     "ca-ES": "cera d'espelma",
     "gl-ES": "cera de vela",
-    "eu-ES": "kandela-argizaria"
+    "eu-ES": "kandela-argizaria",
+    "sv-SE": "stearin",
+    "nb-NO": "stearin"
    }
   },
   "glass": {
@@ -66,7 +72,9 @@
     "pt-PT": "vidro",
     "ca-ES": "vidre",
     "gl-ES": "vidro",
-    "eu-ES": "beira"
+    "eu-ES": "beira",
+    "sv-SE": "glas",
+    "nb-NO": "glass"
    }
   },
   "stone": {
@@ -83,7 +91,9 @@
     "pt-PT": "pedra",
     "ca-ES": "pedra",
     "gl-ES": "pedra",
-    "eu-ES": "harria"
+    "eu-ES": "harria",
+    "sv-SE": "sten",
+    "nb-NO": "stein"
    }
   },
   "oak": {
@@ -100,7 +110,9 @@
     "pt-PT": "madeira de carvalho",
     "ca-ES": "fusta de roure",
     "gl-ES": "madeira de carballo",
-    "eu-ES": "haritz egurra"
+    "eu-ES": "haritz egurra",
+    "sv-SE": "ek",
+    "nb-NO": "eik"
    }
   }
  }

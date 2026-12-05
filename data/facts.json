@@ -16,7 +16,9 @@
     "pt-PT": "Que partícula tem carga negativa?",
     "ca-ES": "Quina partícula té càrrega negativa?",
     "gl-ES": "Que partícula ten carga negativa?",
-    "eu-ES": "Zein partikulak du karga negatiboa?"
+    "eu-ES": "Zein partikulak du karga negatiboa?",
+    "sv-SE": "Vilken partikel har negativ laddning?",
+    "nb-NO": "Hvilken partikkel har negativ ladning?"
    },
    "options": {
     "en-US": [
@@ -78,6 +80,16 @@
      "elektroia",
      "protoia",
      "neutroia"
+    ],
+    "sv-SE": [
+     "elektronen",
+     "protonen",
+     "neutronen"
+    ],
+    "nb-NO": [
+     "elektronet",
+     "protonet",
+     "nøytronet"
     ]
    }
   },
@@ -96,7 +108,9 @@
     "pt-PT": "Que partícula não tem carga?",
     "ca-ES": "Quina partícula no té càrrega?",
     "gl-ES": "Que partícula non ten carga?",
-    "eu-ES": "Zein partikulak ez du kargarik?"
+    "eu-ES": "Zein partikulak ez du kargarik?",
+    "sv-SE": "Vilken partikel har ingen laddning alls?",
+    "nb-NO": "Hvilken partikkel har ingen ladning i det hele tatt?"
    },
    "options": {
     "en-US": [
@@ -158,6 +172,16 @@
      "neutroia",
      "protoia",
      "elektroia"
+    ],
+    "sv-SE": [
+     "neutronen",
+     "protonen",
+     "elektronen"
+    ],
+    "nb-NO": [
+     "nøytronet",
+     "protonet",
+     "elektronet"
     ]
    }
   },
@@ -176,7 +200,9 @@
     "pt-PT": "O que há no núcleo de um átomo?",
     "ca-ES": "Què hi ha al nucli d'un àtom?",
     "gl-ES": "Que hai no núcleo dun átomo?",
-    "eu-ES": "Zer dago atomo baten nukleoan?"
+    "eu-ES": "Zer dago atomo baten nukleoan?",
+    "sv-SE": "Vad finns i atomkärnan?",
+    "nb-NO": "Hva er det i atomkjernen?"
    },
    "options": {
     "en-US": [
@@ -238,6 +264,16 @@
      "protoiak eta neutroiak",
      "elektroiak bakarrik",
      "protoiak eta elektroiak"
+    ],
+    "sv-SE": [
+     "protoner och neutroner",
+     "bara elektroner",
+     "protoner och elektroner"
+    ],
+    "nb-NO": [
+     "protoner og nøytroner",
+     "bare elektroner",
+     "protoner og elektroner"
     ]
    }
   },
@@ -256,7 +292,9 @@
     "pt-PT": "O que conta o número atómico?",
     "ca-ES": "Què compta el nombre atòmic?",
     "gl-ES": "Que conta o número atómico?",
-    "eu-ES": "Zer zenbatzen du zenbaki atomikoak?"
+    "eu-ES": "Zer zenbatzen du zenbaki atomikoak?",
+    "sv-SE": "Vad räknar atomnumret?",
+    "nb-NO": "Hva teller atomnummeret?"
    },
    "options": {
     "en-US": [
@@ -318,6 +356,16 @@
      "protoiak",
      "neutroiak",
      "atomoak"
+    ],
+    "sv-SE": [
+     "protonerna",
+     "neutronerna",
+     "atomerna"
+    ],
+    "nb-NO": [
+     "protonene",
+     "nøytronene",
+     "atomene"
     ]
    }
   },
@@ -336,7 +384,9 @@
     "pt-PT": "Em que se mede a resistência?",
     "ca-ES": "En què es mesura la resistència?",
     "gl-ES": "En que se mide a resistencia?",
-    "eu-ES": "Zertan neurtzen da erresistentzia?"
+    "eu-ES": "Zertan neurtzen da erresistentzia?",
+    "sv-SE": "Vad mäts resistans i?",
+    "nb-NO": "Hva måles motstand i?"
    },
    "options": {
     "en-US": [
@@ -398,6 +448,16 @@
      "ohm",
      "volt",
      "ampere"
+    ],
+    "sv-SE": [
+     "ohm",
+     "volt",
+     "ampere"
+    ],
+    "nb-NO": [
+     "ohm",
+     "volt",
+     "ampere"
     ]
    }
   },
@@ -416,7 +476,9 @@
     "pt-PT": "O que acontece quando dois polos norte de ímanes se encontram?",
     "ca-ES": "Què passa quan es troben dos pols nord d'imants?",
     "gl-ES": "Que pasa cando se atopan dous polos norte de imáns?",
-    "eu-ES": "Zer gertatzen da iman bien ipar poloak elkartzean?"
+    "eu-ES": "Zer gertatzen da iman bien ipar poloak elkartzean?",
+    "sv-SE": "Vad händer när två nordpoler på magneter möts?",
+    "nb-NO": "Hva skjer når to nordpoler på magneter møtes?"
    },
    "options": {
     "en-US": [
@@ -478,6 +540,16 @@
      "elkar aldaratzen dute",
      "elkar erakartzen dute",
      "ezer ez"
+    ],
+    "sv-SE": [
+     "de stöter bort varandra",
+     "de dras ihop",
+     "ingenting"
+    ],
+    "nb-NO": [
+     "de skyver hverandre bort",
+     "de trekker seg sammen",
+     "ingenting"
     ]
    }
   },
@@ -496,7 +568,9 @@
     "pt-PT": "Que metal atrai um íman?",
     "ca-ES": "Quin metall atrau un imant?",
     "gl-ES": "Que metal atrae un imán?",
-    "eu-ES": "Zein metal erakartzen du iman batek?"
+    "eu-ES": "Zein metal erakartzen du iman batek?",
+    "sv-SE": "Vilken metall drar en magnet i?",
+    "nb-NO": "Hvilket metall trekker en magnet i?"
    },
    "options": {
     "en-US": [
@@ -558,6 +632,16 @@
      "burdina",
      "kobrea",
      "aluminioa"
+    ],
+    "sv-SE": [
+     "järn",
+     "koppar",
+     "aluminium"
+    ],
+    "nb-NO": [
+     "jern",
+     "kobber",
+     "aluminium"
     ]
    }
   },
@@ -576,7 +660,9 @@
     "pt-PT": "Qual destes conduz melhor a eletricidade?",
     "ca-ES": "Quin d'aquests condueix millor l'electricitat?",
     "gl-ES": "Cal destes conduce mellor a electricidade?",
-    "eu-ES": "Hauetako zeinek eroaten du hobekien elektrizitatea?"
+    "eu-ES": "Hauetako zeinek eroaten du hobekien elektrizitatea?",
+    "sv-SE": "Vilket av dessa leder ström bäst?",
+    "nb-NO": "Hvilket av disse leder strøm best?"
    },
    "options": {
     "en-US": [
@@ -638,6 +724,16 @@
      "kobrea",
      "beira",
      "egurra"
+    ],
+    "sv-SE": [
+     "koppar",
+     "glas",
+     "trä"
+    ],
+    "nb-NO": [
+     "kobber",
+     "glass",
+     "tre"
     ]
    }
   },
@@ -656,7 +752,9 @@
     "pt-PT": "Para onde aponta a agulha de uma bússola?",
     "ca-ES": "Cap a on apunta l'agulla d'una brúixola?",
     "gl-ES": "Cara a onde apunta a agulla dun compás?",
-    "eu-ES": "Nora begiratzen du iparrorratzaren orratzak?"
+    "eu-ES": "Nora begiratzen du iparrorratzaren orratzak?",
+    "sv-SE": "Åt vilket håll pekar en kompassnål?",
+    "nb-NO": "Hvilken vei peker en kompassnål?"
    },
    "options": {
     "en-US": [
@@ -718,6 +816,16 @@
      "iparraldera",
      "ekialdera",
      "behera"
+    ],
+    "sv-SE": [
+     "mot norr",
+     "mot öster",
+     "rakt ner"
+    ],
+    "nb-NO": [
+     "mot nord",
+     "mot øst",
+     "rett ned"
     ]
    }
   },
@@ -736,7 +844,9 @@
     "pt-PT": "O que é mais pesado: um quilo de penas ou um quilo de ferro?",
     "ca-ES": "Què pesa més: un quilo de plomes o un quilo de ferro?",
     "gl-ES": "Que pesa máis: un quilo de plumas ou un quilo de ferro?",
-    "eu-ES": "Zerk pisatzen du gehiago: kilo bat luma ala kilo bat burdina?"
+    "eu-ES": "Zerk pisatzen du gehiago: kilo bat luma ala kilo bat burdina?",
+    "sv-SE": "Vad är tyngst: ett kilo fjädrar eller ett kilo järn?",
+    "nb-NO": "Hva er tyngst: et kilo fjær eller et kilo jern?"
    },
    "options": {
     "en-US": [
@@ -798,6 +908,16 @@
      "berdin pisatzen dute",
      "burdinak",
      "lumek"
+    ],
+    "sv-SE": [
+     "de väger lika mycket",
+     "järnet",
+     "fjädrarna"
+    ],
+    "nb-NO": [
+     "de veier like mye",
+     "jernet",
+     "fjærene"
     ]
    }
   },
@@ -816,7 +936,9 @@
     "pt-PT": "Qual é a densidade da água?",
     "ca-ES": "Quina és la densitat de l'aigua?",
     "gl-ES": "Cal é a densidade da auga?",
-    "eu-ES": "Zein da uraren dentsitatea?"
+    "eu-ES": "Zein da uraren dentsitatea?",
+    "sv-SE": "Vad är vattnets densitet?",
+    "nb-NO": "Hva er massetettheten til vann?"
    },
    "options": {
     "en-US": [
@@ -878,6 +1000,16 @@
      "1 g/cm³",
      "10 g/cm³",
      "100 g/cm³"
+    ],
+    "sv-SE": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
+    ],
+    "nb-NO": [
+     "1 g/cm³",
+     "10 g/cm³",
+     "100 g/cm³"
     ]
    }
   },
@@ -896,7 +1028,9 @@
     "pt-PT": "Porque é que um grande navio de aço flutua?",
     "ca-ES": "Per què sura un gran vaixell d'acer?",
     "gl-ES": "Por que flota un gran barco de aceiro?",
-    "eu-ES": "Zergatik flotatzen du altzairuzko itsasontzi handi batek?"
+    "eu-ES": "Zergatik flotatzen du altzairuzko itsasontzi handi batek?",
+    "sv-SE": "Varför kan ett stort stålskepp flyta?",
+    "nb-NO": "Hvorfor kan et stort stålskip flyte?"
    },
    "options": {
     "en-US": [
@@ -958,6 +1092,16 @@
      "airez beteta dago",
      "altzairua ura baino arinagoa da",
      "motorrak eusten dio"
+    ],
+    "sv-SE": [
+     "det är fyllt med luft",
+     "stål är lättare än vatten",
+     "motorn håller det uppe"
+    ],
+    "nb-NO": [
+     "det er fylt med luft",
+     "stål er lettere enn vann",
+     "motoren holder det oppe"
     ]
    }
   },
@@ -976,7 +1120,9 @@
     "pt-PT": "O que é mais rápido, a luz ou o som?",
     "ca-ES": "Què és més ràpid, la llum o el so?",
     "gl-ES": "Que é máis rápido, a luz ou o son?",
-    "eu-ES": "Zer da azkarragoa, argia ala soinua?"
+    "eu-ES": "Zer da azkarragoa, argia ala soinua?",
+    "sv-SE": "Vad är snabbast, ljus eller ljud?",
+    "nb-NO": "Hva er raskest, lys eller lyd?"
    },
    "options": {
     "en-US": [
@@ -1038,6 +1184,16 @@
      "argia",
      "soinua",
      "berdin azkarrak dira"
+    ],
+    "sv-SE": [
+     "ljus",
+     "ljud",
+     "de är lika snabba"
+    ],
+    "nb-NO": [
+     "lys",
+     "lyd",
+     "de er like raske"
     ]
    }
   },
@@ -1056,7 +1212,9 @@
     "pt-PT": "Em que se mede a frequência?",
     "ca-ES": "En què es mesura la freqüència?",
     "gl-ES": "En que se mide a frecuencia?",
-    "eu-ES": "Zertan neurtzen da maiztasuna?"
+    "eu-ES": "Zertan neurtzen da maiztasuna?",
+    "sv-SE": "Vad mäts frekvens i?",
+    "nb-NO": "Hva måles frekvens i?"
    },
    "options": {
     "en-US": [
@@ -1118,6 +1276,16 @@
      "hertz",
      "watt",
      "newton"
+    ],
+    "sv-SE": [
+     "hertz",
+     "watt",
+     "newton"
+    ],
+    "nb-NO": [
+     "hertz",
+     "watt",
+     "newton"
     ]
    }
   },
@@ -1136,7 +1304,9 @@
     "pt-PT": "O som consegue viajar pelo espaço vazio?",
     "ca-ES": "Pot viatjar el so per l'espai buit?",
     "gl-ES": "Pode o son viaxar polo espazo baleiro?",
-    "eu-ES": "Soinuak bidaia dezake espazio hutsean?"
+    "eu-ES": "Soinuak bidaia dezake espazio hutsean?",
+    "sv-SE": "Kan ljud färdas genom tomma rymden?",
+    "nb-NO": "Kan lyd bevege seg gjennom det tomme rommet?"
    },
    "options": {
     "en-US": [
@@ -1198,6 +1368,16 @@
      "ez",
      "bai",
      "gauez bakarrik"
+    ],
+    "sv-SE": [
+     "nej",
+     "ja",
+     "bara på natten"
+    ],
+    "nb-NO": [
+     "nei",
+     "ja",
+     "bare om natta"
     ]
    }
   },
@@ -1216,7 +1396,9 @@
     "pt-PT": "Mais ou menos que sons as pessoas conseguem ouvir?",
     "ca-ES": "Més o menys quins sons poden sentir les persones?",
     "gl-ES": "Máis ou menos que sons poden oír as persoas?",
-    "eu-ES": "Gutxi gorabehera zer soinu entzun ditzakete pertsonek?"
+    "eu-ES": "Gutxi gorabehera zer soinu entzun ditzakete pertsonek?",
+    "sv-SE": "Ungefär vilka toner kan människor höra?",
+    "nb-NO": "Omtrent hvilke toner kan mennesker høre?"
    },
    "options": {
     "en-US": [
@@ -1275,6 +1457,16 @@
      "2 000 – 200 000 Hz"
     ],
     "eu-ES": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "sv-SE": [
+     "20 – 20 000 Hz",
+     "2 – 200 Hz",
+     "2 000 – 200 000 Hz"
+    ],
+    "nb-NO": [
      "20 – 20 000 Hz",
      "2 – 200 Hz",
      "2 000 – 200 000 Hz"
@@ -1296,7 +1488,9 @@
     "pt-PT": "Em que se mede a força?",
     "ca-ES": "En què es mesura la força?",
     "gl-ES": "En que se mide a forza?",
-    "eu-ES": "Zertan neurtzen da indarra?"
+    "eu-ES": "Zertan neurtzen da indarra?",
+    "sv-SE": "Vad mäts kraft i?",
+    "nb-NO": "Hva måles kraft i?"
    },
    "options": {
     "en-US": [
@@ -1358,6 +1552,16 @@
      "newton",
      "joule",
      "watt"
+    ],
+    "sv-SE": [
+     "newton",
+     "joule",
+     "watt"
+    ],
+    "nb-NO": [
+     "newton",
+     "joule",
+     "watt"
     ]
    }
   },
@@ -1376,7 +1580,9 @@
     "pt-PT": "Se estivesses na Lua, quanto pesarias?",
     "ca-ES": "Si fossis a la Lluna, quant pesaries?",
     "gl-ES": "Se estiveses na Lúa, canto pesarías?",
-    "eu-ES": "Ilargian egongo bazina, zenbat pisatuko zenuke?"
+    "eu-ES": "Ilargian egongo bazina, zenbat pisatuko zenuke?",
+    "sv-SE": "Om du stod på månen, hur mycket skulle du då väga?",
+    "nb-NO": "Hvis du sto på månen, hvor mye ville du da veie?"
    },
    "options": {
     "en-US": [
@@ -1438,6 +1644,16 @@
      "seigarren bat inguru",
      "bikoitza",
      "berdin"
+    ],
+    "sv-SE": [
+     "ungefär en sjättedel",
+     "dubbelt så mycket",
+     "lika mycket"
+    ],
+    "nb-NO": [
+     "omtrent en sjettedel",
+     "dobbelt så mye",
+     "det samme"
     ]
    }
   },
@@ -1456,7 +1672,9 @@
     "pt-PT": "Sem ar, o que cai mais depressa: um martelo ou uma pena?",
     "ca-ES": "Sense aire, què cau més ràpid: un martell o una ploma?",
     "gl-ES": "Sen aire, que cae máis rápido: un martelo ou unha pluma?",
-    "eu-ES": "Airerik gabe, zer erortzen da azkarrago: mailu bat ala luma bat?"
+    "eu-ES": "Airerik gabe, zer erortzen da azkarrago: mailu bat ala luma bat?",
+    "sv-SE": "Utan luft, vad faller snabbast: en hammare eller en fjäder?",
+    "nb-NO": "Uten luft, hva faller raskest: en hammer eller en fjær?"
    },
    "options": {
     "en-US": [
@@ -1518,6 +1736,16 @@
      "berdin erortzen dira",
      "mailua",
      "luma"
+    ],
+    "sv-SE": [
+     "de faller lika snabbt",
+     "hammaren",
+     "fjädern"
+    ],
+    "nb-NO": [
+     "de faller like raskt",
+     "hammeren",
+     "fjæra"
     ]
    }
   },
@@ -1536,7 +1764,9 @@
     "pt-PT": "O que faz uma bola a rolar no chão abrandar e parar?",
     "ca-ES": "Què fa que una pilota que roda per terra s'alenteixi i s'aturi?",
     "gl-ES": "Que fai que unha pelota que rola polo chan vaia máis amodo e pare?",
-    "eu-ES": "Zerk moteltzen eta gelditzen du lurrean errodatzen duen pilota?"
+    "eu-ES": "Zerk moteltzen eta gelditzen du lurrean errodatzen duen pilota?",
+    "sv-SE": "Vad får en boll som rullar på golvet att sakta in och stanna?",
+    "nb-NO": "Hva får en ball som triller på gulvet til å bremse opp og stoppe?"
    },
    "options": {
     "en-US": [
@@ -1598,6 +1828,16 @@
      "marruskadura",
      "magnetismoa",
      "argia"
+    ],
+    "sv-SE": [
+     "friktion",
+     "magnetism",
+     "ljus"
+    ],
+    "nb-NO": [
+     "friksjon",
+     "magnetisme",
+     "lys"
     ]
    }
   },
@@ -1616,7 +1856,9 @@
     "pt-PT": "Em que se mede a energia?",
     "ca-ES": "En què es mesura l'energia?",
     "gl-ES": "En que se mide a enerxía?",
-    "eu-ES": "Zertan neurtzen da energia?"
+    "eu-ES": "Zertan neurtzen da energia?",
+    "sv-SE": "Vad mäts energi i?",
+    "nb-NO": "Hva måles energi i?"
    },
    "options": {
     "en-US": [
@@ -1678,6 +1920,16 @@
      "joule",
      "newton",
      "volt"
+    ],
+    "sv-SE": [
+     "joule",
+     "newton",
+     "volt"
+    ],
+    "nb-NO": [
+     "joule",
+     "newton",
+     "volt"
     ]
    }
   },
@@ -1696,7 +1948,9 @@
     "pt-PT": "Qual destas é uma fonte de energia renovável?",
     "ca-ES": "Quina d'aquestes és una font d'energia renovable?",
     "gl-ES": "Cal destas é unha fonte de enerxía renovable?",
-    "eu-ES": "Hauetako zein da energia-iturri berriztagarria?"
+    "eu-ES": "Hauetako zein da energia-iturri berriztagarria?",
+    "sv-SE": "Vilken av dessa är en förnybar energikälla?",
+    "nb-NO": "Hvilken av disse er en fornybar energikilde?"
    },
    "options": {
     "en-US": [
@@ -1758,6 +2012,16 @@
      "haizea",
      "ikatza",
      "petrolioa"
+    ],
+    "sv-SE": [
+     "vinden",
+     "kol",
+     "olja"
+    ],
+    "nb-NO": [
+     "vinden",
+     "kull",
+     "olje"
     ]
    }
   },
@@ -1776,7 +2040,9 @@
     "pt-PT": "Em que transforma um painel solar a luz do sol?",
     "ca-ES": "En què converteix la llum del sol un panell solar?",
     "gl-ES": "En que converte a luz do sol un panel solar?",
-    "eu-ES": "Zertan bihurtzen du eguzki-panel batek eguzki-argia?"
+    "eu-ES": "Zertan bihurtzen du eguzki-panel batek eguzki-argia?",
+    "sv-SE": "Vad gör en solpanel om solljus till?",
+    "nb-NO": "Hva gjør et solcellepanel sollys om til?"
    },
    "options": {
     "en-US": [
@@ -1838,6 +2104,16 @@
      "elektrizitate",
      "ur",
      "haize"
+    ],
+    "sv-SE": [
+     "el",
+     "vatten",
+     "vind"
+    ],
+    "nb-NO": [
+     "strøm",
+     "vann",
+     "vind"
     ]
    }
   },
@@ -1856,7 +2132,9 @@
     "pt-PT": "De onde vem, à partida, a energia da nossa comida?",
     "ca-ES": "D'on ve al principi l'energia del nostre menjar?",
     "gl-ES": "De onde vén ao principio a enerxía da nosa comida?",
-    "eu-ES": "Nondik dator hasieran gure janariaren energia?"
+    "eu-ES": "Nondik dator hasieran gure janariaren energia?",
+    "sv-SE": "Var kommer energin i vår mat ursprungligen ifrån?",
+    "nb-NO": "Hvor kommer energien i maten vår opprinnelig fra?"
    },
    "options": {
     "en-US": [
@@ -1918,6 +2196,16 @@
      "Eguzkitik",
      "hozkailutik",
      "gatzetik"
+    ],
+    "sv-SE": [
+     "solen",
+     "kylskåpet",
+     "salt"
+    ],
+    "nb-NO": [
+     "sola",
+     "kjøleskapet",
+     "salt"
     ]
    }
   },
@@ -1936,7 +2224,9 @@
     "pt-PT": "A que temperatura congela a água?",
     "ca-ES": "A quina temperatura es congela l'aigua?",
     "gl-ES": "A que temperatura se conxela a auga?",
-    "eu-ES": "Zein tenperaturatan izozten da ura?"
+    "eu-ES": "Zein tenperaturatan izozten da ura?",
+    "sv-SE": "Vid vilken temperatur fryser vatten?",
+    "nb-NO": "Ved hvilken temperatur fryser vann?"
    },
    "options": {
     "en-US": [
@@ -1998,6 +2288,16 @@
      "0 °C",
      "10 °C",
      "−10 °C"
+    ],
+    "sv-SE": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
+    ],
+    "nb-NO": [
+     "0 °C",
+     "10 °C",
+     "−10 °C"
     ]
    }
   },
@@ -2016,7 +2316,9 @@
     "pt-PT": "Como se chama quando um sólido passa a líquido?",
     "ca-ES": "Com es diu quan un sòlid es torna líquid?",
     "gl-ES": "Como se chama cando un sólido se volve líquido?",
-    "eu-ES": "Nola deitzen da solido bat likido bihurtzean?"
+    "eu-ES": "Nola deitzen da solido bat likido bihurtzean?",
+    "sv-SE": "Vad heter det när något fast blir flytande?",
+    "nb-NO": "Hva heter det når noe fast blir flytende?"
    },
    "options": {
     "en-US": [
@@ -2078,6 +2380,16 @@
      "urtzea",
      "irakitea",
      "izoztea"
+    ],
+    "sv-SE": [
+     "smältning",
+     "kokning",
+     "frysning"
+    ],
+    "nb-NO": [
+     "smelting",
+     "koking",
+     "frysing"
     ]
    }
   },
@@ -2096,7 +2408,9 @@
     "pt-PT": "Quais são os três estados comuns da matéria?",
     "ca-ES": "Quins són els tres estats habituals de la matèria?",
     "gl-ES": "Cales son os tres estados habituais da materia?",
-    "eu-ES": "Zein dira materiaren ohiko hiru egoerak?"
+    "eu-ES": "Zein dira materiaren ohiko hiru egoerak?",
+    "sv-SE": "Vilka är ämnens tre vanliga aggregationstillstånd?",
+    "nb-NO": "Hva er stoffenes tre vanlige tilstandsformer?"
    },
    "options": {
     "en-US": [
@@ -2158,6 +2472,16 @@
      "solidoa, likidoa eta gasa",
      "beroa, epela eta hotza",
      "handia, ertaina eta txikia"
+    ],
+    "sv-SE": [
+     "fast, flytande och gas",
+     "varm, ljum och kall",
+     "stor, mellan och liten"
+    ],
+    "nb-NO": [
+     "fast, flytende og gass",
+     "varm, lunken og kald",
+     "stor, middels og liten"
     ]
    }
   },
@@ -2176,7 +2500,9 @@
     "pt-PT": "Quando a água ferve, em que se transforma?",
     "ca-ES": "Quan l'aigua bull, en què es converteix?",
     "gl-ES": "Cando a auga ferve, en que se converte?",
-    "eu-ES": "Ura irakitean, zer bihurtzen da?"
+    "eu-ES": "Ura irakitean, zer bihurtzen da?",
+    "sv-SE": "När vatten kokar, vad blir det då till?",
+    "nb-NO": "Når vann koker, hva blir det da til?"
    },
    "options": {
     "en-US": [
@@ -2238,6 +2564,16 @@
      "ur-lurruna",
      "izotza",
      "gatza"
+    ],
+    "sv-SE": [
+     "vattenånga",
+     "is",
+     "salt"
+    ],
+    "nb-NO": [
+     "vanndamp",
+     "is",
+     "salt"
     ]
    }
   }

@@ -49,6 +49,10 @@
      "name": "idrogeno",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "hydrogen",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "waterstof",
      "aliases": []
@@ -59,6 +63,10 @@
     },
     "pt-PT": {
      "name": "hidrogénio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "väte",
      "aliases": []
     }
    }
@@ -104,6 +112,10 @@
      "name": "elio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "helium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "helium",
      "aliases": []
@@ -114,6 +126,10 @@
     },
     "pt-PT": {
      "name": "hélio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "helium",
      "aliases": []
     }
    }
@@ -159,6 +175,10 @@
      "name": "litio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "litium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "lithium",
      "aliases": []
@@ -169,6 +189,10 @@
     },
     "pt-PT": {
      "name": "lítio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "litium",
      "aliases": []
     }
    }
@@ -220,6 +244,10 @@
      "name": "berillio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "beryllium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "beryllium",
      "aliases": []
@@ -230,6 +258,10 @@
     },
     "pt-PT": {
      "name": "berílio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "beryllium",
      "aliases": []
     }
    }
@@ -283,6 +315,10 @@
      "name": "boro",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "bor",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "boor",
      "aliases": [
@@ -295,6 +331,10 @@
     },
     "pt-PT": {
      "name": "boro",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "bor",
      "aliases": []
     }
    }
@@ -343,6 +383,12 @@
      "name": "carbonio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "karbon",
+     "aliases": [
+      "kullstoff"
+     ]
+    },
     "nl-NL": {
      "name": "koolstof",
      "aliases": []
@@ -353,6 +399,10 @@
     },
     "pt-PT": {
      "name": "carbono",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "kol",
      "aliases": []
     }
    }
@@ -409,6 +459,14 @@
       "nitrogen"
      ]
     },
+    "nb-NO": {
+     "name": "nitrogen",
+     "aliases": [
+      "kvelestoff",
+      "kvelstoff",
+      "tidlegare kalla kvelstoff"
+     ]
+    },
     "nl-NL": {
      "name": "stikstof",
      "aliases": []
@@ -424,6 +482,10 @@
      "aliases": [
       "nitrogénio"
      ]
+    },
+    "sv-SE": {
+     "name": "kväve",
+     "aliases": []
     }
    }
   },
@@ -477,6 +539,12 @@
      "name": "ossigeno",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "oksygen",
+     "aliases": [
+      "surstoff"
+     ]
+    },
     "nl-NL": {
      "name": "zuurstof",
      "aliases": []
@@ -487,6 +555,10 @@
     },
     "pt-PT": {
      "name": "oxigénio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "syre",
      "aliases": []
     }
    }
@@ -534,6 +606,10 @@
      "name": "fluoro",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "fluor",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "fluor",
      "aliases": []
@@ -544,6 +620,10 @@
     },
     "pt-PT": {
      "name": "flúor",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "fluor",
      "aliases": []
     }
    }
@@ -593,6 +673,10 @@
       "neo"
      ]
     },
+    "nb-NO": {
+     "name": "neon",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "neon",
      "aliases": []
@@ -608,6 +692,10 @@
       "neon",
       "neônio"
      ]
+    },
+    "sv-SE": {
+     "name": "neon",
+     "aliases": []
     }
    }
   },
@@ -652,6 +740,10 @@
      "name": "sodio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "natrium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "natrium",
      "aliases": [
@@ -664,6 +756,10 @@
     },
     "pt-PT": {
      "name": "sódio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "natrium",
      "aliases": []
     }
    }
@@ -711,6 +807,10 @@
      "name": "magnesio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "magnesium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "magnesium",
      "aliases": []
@@ -721,6 +821,10 @@
     },
     "pt-PT": {
      "name": "magnésio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "magnesium",
      "aliases": []
     }
    }
@@ -768,6 +872,10 @@
      "name": "alluminio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "aluminium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "aluminium",
      "aliases": []
@@ -778,6 +886,10 @@
     },
     "pt-PT": {
      "name": "alumínio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "aluminium",
      "aliases": []
     }
    }
@@ -825,6 +937,10 @@
      "name": "silicio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "silisium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "silicium",
      "aliases": [
@@ -837,6 +953,10 @@
     },
     "pt-PT": {
      "name": "silício",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "kisel",
      "aliases": []
     }
    }
@@ -888,6 +1008,10 @@
       "fòsforo"
      ]
     },
+    "nb-NO": {
+     "name": "fosfor",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "fosfor",
      "aliases": []
@@ -898,6 +1022,10 @@
     },
     "pt-PT": {
      "name": "fósforo",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "fosfor",
      "aliases": []
     }
    }
@@ -948,6 +1076,10 @@
      "name": "zolfo",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "svovel",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "zwavel",
      "aliases": []
@@ -958,6 +1090,10 @@
     },
     "pt-PT": {
      "name": "enxofre",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "svavel",
      "aliases": []
     }
    }
@@ -1009,6 +1145,10 @@
      "name": "cloro",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "klor",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "chloor",
      "aliases": []
@@ -1019,6 +1159,10 @@
     },
     "pt-PT": {
      "name": "cloro",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "klor",
      "aliases": []
     }
    }
@@ -1068,6 +1212,10 @@
       "argo"
      ]
     },
+    "nb-NO": {
+     "name": "argon",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "argon",
      "aliases": []
@@ -1084,6 +1232,10 @@
       "argónio",
       "argônio"
      ]
+    },
+    "sv-SE": {
+     "name": "argon",
+     "aliases": []
     }
    }
   },
@@ -1128,6 +1280,10 @@
      "name": "potassio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "kalium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "kalium",
      "aliases": []
@@ -1138,6 +1294,10 @@
     },
     "pt-PT": {
      "name": "potássio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "kalium",
      "aliases": []
     }
    }
@@ -1185,6 +1345,10 @@
      "name": "calcio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "kalsium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "calcium",
      "aliases": []
@@ -1195,6 +1359,10 @@
     },
     "pt-PT": {
      "name": "cálcio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "kalcium",
      "aliases": []
     }
    }
@@ -1243,6 +1411,10 @@
      "name": "scandio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "scandium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "scandium",
      "aliases": []
@@ -1253,6 +1425,10 @@
     },
     "pt-PT": {
      "name": "escândio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "skandium",
      "aliases": []
     }
    }
@@ -1300,6 +1476,10 @@
      "name": "titanio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "titan",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "titaan",
      "aliases": [
@@ -1312,6 +1492,10 @@
     },
     "pt-PT": {
      "name": "titânio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "titan",
      "aliases": []
     }
    }
@@ -1359,6 +1543,10 @@
      "name": "vanadio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "vanadium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "vanadium",
      "aliases": []
@@ -1369,6 +1557,10 @@
     },
     "pt-PT": {
      "name": "vanádio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "vanadin",
      "aliases": []
     }
    }
@@ -1414,6 +1606,10 @@
      "name": "cromo",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "krom",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "chroom",
      "aliases": [
@@ -1431,6 +1627,10 @@
      "aliases": [
       "crómio"
      ]
+    },
+    "sv-SE": {
+     "name": "krom",
+     "aliases": []
     }
    }
   },
@@ -1475,6 +1675,10 @@
      "name": "manganese",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "mangan",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "mangaan",
      "aliases": []
@@ -1488,6 +1692,10 @@
      "aliases": [
       "manganésio"
      ]
+    },
+    "sv-SE": {
+     "name": "mangan",
+     "aliases": []
     }
    }
   },
@@ -1537,6 +1745,10 @@
      "name": "ferro",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "jern",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "ijzer",
      "aliases": []
@@ -1547,6 +1759,10 @@
     },
     "pt-PT": {
      "name": "ferro",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "järn",
      "aliases": []
     }
    }
@@ -1600,6 +1816,10 @@
      "name": "cobalto",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "kobolt",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "kobalt",
      "aliases": []
@@ -1610,6 +1830,10 @@
     },
     "pt-PT": {
      "name": "cobalto",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "kobolt",
      "aliases": []
     }
    }
@@ -1662,6 +1886,10 @@
       "nickel"
      ]
     },
+    "nb-NO": {
+     "name": "nikkel",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "nikkel",
      "aliases": []
@@ -1672,6 +1900,10 @@
     },
     "pt-PT": {
      "name": "níquel",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "nickel",
      "aliases": []
     }
    }
@@ -1728,6 +1960,12 @@
      "name": "rame",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "kobber",
+     "aliases": [
+      "kopper"
+     ]
+    },
     "nl-NL": {
      "name": "koper",
      "aliases": []
@@ -1738,6 +1976,10 @@
     },
     "pt-PT": {
      "name": "cobre",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "koppar",
      "aliases": []
     }
    }
@@ -1785,6 +2027,10 @@
      "name": "zinco",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "sink",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "zink",
      "aliases": []
@@ -1795,6 +2041,10 @@
     },
     "pt-PT": {
      "name": "zinco",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "zink",
      "aliases": []
     }
    }
@@ -1840,6 +2090,10 @@
      "name": "gallio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "gallium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "gallium",
      "aliases": []
@@ -1850,6 +2104,10 @@
     },
     "pt-PT": {
      "name": "gálio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "gallium",
      "aliases": []
     }
    }
@@ -1897,6 +2155,10 @@
       "ekasilicio"
      ]
     },
+    "nb-NO": {
+     "name": "germanium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "germanium",
      "aliases": []
@@ -1907,6 +2169,10 @@
     },
     "pt-PT": {
      "name": "germânio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "germanium",
      "aliases": []
     }
    }
@@ -1954,6 +2220,10 @@
      "name": "arsenico",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "arsen",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "arseen",
      "aliases": [
@@ -1971,6 +2241,10 @@
      "aliases": [
       "arsénico"
      ]
+    },
+    "sv-SE": {
+     "name": "arsenik",
+     "aliases": []
     }
    }
   },
@@ -2017,6 +2291,10 @@
      "name": "selenio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "selen",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "seleen",
      "aliases": [
@@ -2034,6 +2312,10 @@
      "aliases": [
       "selênio"
      ]
+    },
+    "sv-SE": {
+     "name": "selen",
+     "aliases": []
     }
    }
   },
@@ -2084,6 +2366,10 @@
      "name": "bromo",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "brom",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "broom",
      "aliases": []
@@ -2094,6 +2380,10 @@
     },
     "pt-PT": {
      "name": "bromo",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "brom",
      "aliases": []
     }
    }
@@ -2148,6 +2438,10 @@
       "kripto"
      ]
     },
+    "nb-NO": {
+     "name": "krypton",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "krypton",
      "aliases": []
@@ -2158,6 +2452,10 @@
     },
     "pt-PT": {
      "name": "crípton",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "krypton",
      "aliases": []
     }
    }
@@ -2203,6 +2501,10 @@
      "name": "rubidio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "rubidium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "rubidium",
      "aliases": []
@@ -2213,6 +2515,10 @@
     },
     "pt-PT": {
      "name": "rubídio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "rubidium",
      "aliases": []
     }
    }
@@ -2258,6 +2564,10 @@
      "name": "stronzio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "strontium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "strontium",
      "aliases": []
@@ -2268,6 +2578,10 @@
     },
     "pt-PT": {
      "name": "estrôncio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "strontium",
      "aliases": []
     }
    }
@@ -2313,6 +2627,10 @@
      "name": "ittrio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "yttrium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "yttrium",
      "aliases": []
@@ -2323,6 +2641,10 @@
     },
     "pt-PT": {
      "name": "ítrio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "yttrium",
      "aliases": []
     }
    }
@@ -2374,6 +2696,10 @@
      "name": "zirconio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "zirkonium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "zirkonium",
      "aliases": []
@@ -2387,6 +2713,10 @@
      "aliases": [
       "zircônio"
      ]
+    },
+    "sv-SE": {
+     "name": "zirkonium",
+     "aliases": []
     }
    }
   },
@@ -2441,6 +2771,10 @@
      "name": "niobio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "niob",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "niobium",
      "aliases": []
@@ -2451,6 +2785,10 @@
     },
     "pt-PT": {
      "name": "nióbio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "niob",
      "aliases": []
     }
    }
@@ -2504,6 +2842,10 @@
      "name": "molibdeno",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "molybden",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "molybdeen",
      "aliases": []
@@ -2519,6 +2861,10 @@
      "aliases": [
       "molibdênio"
      ]
+    },
+    "sv-SE": {
+     "name": "molybden",
+     "aliases": []
     }
    }
   },
@@ -2574,6 +2920,10 @@
       "tecneto"
      ]
     },
+    "nb-NO": {
+     "name": "technetium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "technetium",
      "aliases": []
@@ -2584,6 +2934,10 @@
     },
     "pt-PT": {
      "name": "tecnécio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "teknetium",
      "aliases": []
     }
    }
@@ -2634,6 +2988,10 @@
      "name": "rutenio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "ruthenium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "ruthenium",
      "aliases": []
@@ -2647,6 +3005,10 @@
      "aliases": [
       "vestium"
      ]
+    },
+    "sv-SE": {
+     "name": "rutenium",
+     "aliases": []
     }
    }
   },
@@ -2691,6 +3053,10 @@
      "name": "rodio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "rhodium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "rodium",
      "aliases": [
@@ -2703,6 +3069,10 @@
     },
     "pt-PT": {
      "name": "ródio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "rodium",
      "aliases": []
     }
    }
@@ -2748,6 +3118,10 @@
      "name": "palladio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "palladium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "palladium",
      "aliases": []
@@ -2758,6 +3132,10 @@
     },
     "pt-PT": {
      "name": "paládio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "palladium",
      "aliases": []
     }
    }
@@ -2805,6 +3183,10 @@
      "name": "argento",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "sølv",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "zilver",
      "aliases": []
@@ -2815,6 +3197,10 @@
     },
     "pt-PT": {
      "name": "prata",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "silver",
      "aliases": []
     }
    }
@@ -2862,6 +3248,10 @@
      "name": "cadmio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "kadmium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "cadmium",
      "aliases": []
@@ -2872,6 +3262,10 @@
     },
     "pt-PT": {
      "name": "cádmio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "kadmium",
      "aliases": []
     }
    }
@@ -2919,6 +3313,10 @@
      "name": "indio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "indium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "indium",
      "aliases": []
@@ -2929,6 +3327,10 @@
     },
     "pt-PT": {
      "name": "índio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "indium",
      "aliases": []
     }
    }
@@ -2974,6 +3376,10 @@
      "name": "stagno",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "tinn",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "tin",
      "aliases": []
@@ -2984,6 +3390,10 @@
     },
     "pt-PT": {
      "name": "estanho",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "tenn",
      "aliases": []
     }
    }
@@ -3033,6 +3443,10 @@
       "stibium"
      ]
     },
+    "nb-NO": {
+     "name": "antimon",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "antimoon",
      "aliases": [
@@ -3046,6 +3460,10 @@
     },
     "pt-PT": {
      "name": "antimónio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "antimon",
      "aliases": []
     }
    }
@@ -3095,6 +3513,10 @@
      "name": "tellurio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "tellur",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "telluur",
      "aliases": []
@@ -3105,6 +3527,10 @@
     },
     "pt-PT": {
      "name": "telúrio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "tellur",
      "aliases": []
     }
    }
@@ -3154,6 +3580,10 @@
      "name": "iodio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "jod",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "jood",
      "aliases": [
@@ -3166,6 +3596,10 @@
     },
     "pt-PT": {
      "name": "iodo",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "jod",
      "aliases": []
     }
    }
@@ -3217,6 +3651,10 @@
       "xenon"
      ]
     },
+    "nb-NO": {
+     "name": "xenon",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "xenon",
      "aliases": []
@@ -3227,6 +3665,10 @@
     },
     "pt-PT": {
      "name": "xenón",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "xenon",
      "aliases": []
     }
    }
@@ -3283,6 +3725,10 @@
      "name": "cesio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "cesium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "cesium",
      "aliases": [
@@ -3295,6 +3741,10 @@
     },
     "pt-PT": {
      "name": "césio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "cesium",
      "aliases": []
     }
    }
@@ -3340,6 +3790,10 @@
      "name": "bario",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "barium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "barium",
      "aliases": []
@@ -3350,6 +3804,10 @@
     },
     "pt-PT": {
      "name": "bário",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "barium",
      "aliases": []
     }
    }
@@ -3399,6 +3857,10 @@
      "name": "lantanio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "lantan",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "lanthaan",
      "aliases": []
@@ -3409,6 +3871,10 @@
     },
     "pt-PT": {
      "name": "lantânio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "lantan",
      "aliases": []
     }
    }
@@ -3457,6 +3923,10 @@
      "name": "cerio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "cerium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "cerium",
      "aliases": []
@@ -3467,6 +3937,10 @@
     },
     "pt-PT": {
      "name": "cério",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "cerium",
      "aliases": []
     }
    }
@@ -3512,6 +3986,10 @@
      "name": "praseodimio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "praseodym",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "praseodymium",
      "aliases": []
@@ -3522,6 +4000,10 @@
     },
     "pt-PT": {
      "name": "praseodímio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "praseodym",
      "aliases": []
     }
    }
@@ -3567,6 +4049,10 @@
      "name": "neodimio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "neodym",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "neodymium",
      "aliases": []
@@ -3577,6 +4063,10 @@
     },
     "pt-PT": {
      "name": "neodímio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "neodym",
      "aliases": []
     }
    }
@@ -3626,6 +4116,10 @@
       "prometeo"
      ]
     },
+    "nb-NO": {
+     "name": "promethium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "promethium",
      "aliases": []
@@ -3636,6 +4130,10 @@
     },
     "pt-PT": {
      "name": "promécio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "prometium",
      "aliases": []
     }
    }
@@ -3681,6 +4179,10 @@
      "name": "samario",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "samarium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "samarium",
      "aliases": []
@@ -3691,6 +4193,10 @@
     },
     "pt-PT": {
      "name": "samário",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "samarium",
      "aliases": []
     }
    }
@@ -3736,6 +4242,10 @@
      "name": "europio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "europium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "europium",
      "aliases": []
@@ -3746,6 +4256,10 @@
     },
     "pt-PT": {
      "name": "európio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "europium",
      "aliases": []
     }
    }
@@ -3798,6 +4312,10 @@
      "name": "gadolinio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "gadolinium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "gadolinium",
      "aliases": []
@@ -3808,6 +4326,10 @@
     },
     "pt-PT": {
      "name": "gadolínio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "gadolinium",
      "aliases": []
     }
    }
@@ -3853,6 +4375,10 @@
      "name": "terbio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "terbium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "terbium",
      "aliases": []
@@ -3863,6 +4389,10 @@
     },
     "pt-PT": {
      "name": "térbio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "terbium",
      "aliases": []
     }
    }
@@ -3908,6 +4438,10 @@
      "name": "disprosio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "dysprosium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "dysprosium",
      "aliases": []
@@ -3918,6 +4452,10 @@
     },
     "pt-PT": {
      "name": "disprósio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "dysprosium",
      "aliases": []
     }
    }
@@ -3963,6 +4501,10 @@
      "name": "olmio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "holmium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "holmium",
      "aliases": []
@@ -3973,6 +4515,10 @@
     },
     "pt-PT": {
      "name": "hólmio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "holmium",
      "aliases": []
     }
    }
@@ -4018,6 +4564,10 @@
      "name": "erbio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "erbium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "erbium",
      "aliases": []
@@ -4028,6 +4578,10 @@
     },
     "pt-PT": {
      "name": "érbio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "erbium",
      "aliases": []
     }
    }
@@ -4073,6 +4627,10 @@
      "name": "tulio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "thulium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "thulium",
      "aliases": []
@@ -4083,6 +4641,10 @@
     },
     "pt-PT": {
      "name": "túlio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "tulium",
      "aliases": []
     }
    }
@@ -4130,6 +4692,10 @@
      "name": "itterbio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "ytterbium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "ytterbium",
      "aliases": []
@@ -4140,6 +4706,10 @@
     },
     "pt-PT": {
      "name": "itérbio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "ytterbium",
      "aliases": []
     }
    }
@@ -4195,6 +4765,10 @@
      "name": "lutezio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "lutetium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "lutetium",
      "aliases": []
@@ -4205,6 +4779,10 @@
     },
     "pt-PT": {
      "name": "lutécio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "lutetium",
      "aliases": []
     }
    }
@@ -4252,6 +4830,10 @@
      "name": "afnio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "hafnium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "hafnium",
      "aliases": []
@@ -4265,6 +4847,10 @@
      "aliases": [
       "céltio"
      ]
+    },
+    "sv-SE": {
+     "name": "hafnium",
+     "aliases": []
     }
    }
   },
@@ -4312,6 +4898,10 @@
      "name": "tantalio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "tantal",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "tantaal",
      "aliases": []
@@ -4327,6 +4917,10 @@
      "aliases": [
       "tantálio"
      ]
+    },
+    "sv-SE": {
+     "name": "tantal",
+     "aliases": []
     }
    }
   },
@@ -4383,6 +4977,10 @@
       "wolframio"
      ]
     },
+    "nb-NO": {
+     "name": "wolfram",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "wolfraam",
      "aliases": []
@@ -4399,6 +4997,10 @@
       "volfrâmio",
       "wolfrâmio"
      ]
+    },
+    "sv-SE": {
+     "name": "volfram",
+     "aliases": []
     }
    }
   },
@@ -4449,6 +5051,10 @@
      "name": "renio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "rhenium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "renium",
      "aliases": []
@@ -4461,6 +5067,10 @@
     },
     "pt-PT": {
      "name": "rénio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "rhenium",
      "aliases": []
     }
    }
@@ -4506,6 +5116,10 @@
      "name": "osmio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "osmium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "osmium",
      "aliases": []
@@ -4516,6 +5130,10 @@
     },
     "pt-PT": {
      "name": "ósmio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "osmium",
      "aliases": []
     }
    }
@@ -4561,6 +5179,10 @@
      "name": "iridio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "iridium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "iridium",
      "aliases": []
@@ -4571,6 +5193,10 @@
     },
     "pt-PT": {
      "name": "irídio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "iridium",
      "aliases": []
     }
    }
@@ -4616,6 +5242,10 @@
      "name": "platino",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "platina",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "platina",
      "aliases": [
@@ -4627,6 +5257,10 @@
      "aliases": []
     },
     "pt-PT": {
+     "name": "platina",
+     "aliases": []
+    },
+    "sv-SE": {
      "name": "platina",
      "aliases": []
     }
@@ -4673,6 +5307,10 @@
      "name": "oro",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "gull",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "goud",
      "aliases": []
@@ -4683,6 +5321,10 @@
     },
     "pt-PT": {
      "name": "ouro",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "guld",
      "aliases": []
     }
    }
@@ -4744,6 +5386,10 @@
       "argento vivo"
      ]
     },
+    "nb-NO": {
+     "name": "kvikksølv",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "kwik",
      "aliases": [
@@ -4756,6 +5402,10 @@
     },
     "pt-PT": {
      "name": "mercúrio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "kvicksilver",
      "aliases": []
     }
    }
@@ -4803,6 +5453,10 @@
      "name": "tallio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "thallium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "thallium",
      "aliases": []
@@ -4813,6 +5467,10 @@
     },
     "pt-PT": {
      "name": "tálio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "tallium",
      "aliases": []
     }
    }
@@ -4858,6 +5516,10 @@
      "name": "piombo",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "bly",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "lood",
      "aliases": [
@@ -4870,6 +5532,10 @@
     },
     "pt-PT": {
      "name": "chumbo",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "bly",
      "aliases": []
     }
    }
@@ -4918,6 +5584,10 @@
      "name": "bismuto",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "vismut",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "bismut",
      "aliases": []
@@ -4928,6 +5598,10 @@
     },
     "pt-PT": {
      "name": "bismuto",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "vismut",
      "aliases": []
     }
    }
@@ -4973,6 +5647,10 @@
      "name": "polonio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "polonium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "polonium",
      "aliases": []
@@ -4983,6 +5661,10 @@
     },
     "pt-PT": {
      "name": "polónio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "polonium",
      "aliases": []
     }
    }
@@ -5030,6 +5712,10 @@
      "name": "astato",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "astat",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "astaat",
      "aliases": []
@@ -5047,6 +5733,10 @@
       "astatínio",
       "ástato"
      ]
+    },
+    "sv-SE": {
+     "name": "astat",
+     "aliases": []
     }
    }
   },
@@ -5095,6 +5785,10 @@
       "rado"
      ]
     },
+    "nb-NO": {
+     "name": "radon",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "radon",
      "aliases": [
@@ -5111,6 +5805,10 @@
       "rádon",
       "radónio"
      ]
+    },
+    "sv-SE": {
+     "name": "radon",
+     "aliases": []
     }
    }
   },
@@ -5168,6 +5866,10 @@
      "name": "francio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "francium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "francium",
      "aliases": []
@@ -5178,6 +5880,10 @@
     },
     "pt-PT": {
      "name": "frâncio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "francium",
      "aliases": []
     }
    }
@@ -5223,6 +5929,10 @@
      "name": "radio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "radium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "radium",
      "aliases": []
@@ -5233,6 +5943,10 @@
     },
     "pt-PT": {
      "name": "rádio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "radium",
      "aliases": []
     }
    }
@@ -5282,6 +5996,10 @@
      "name": "attinio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "actinium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "actinium",
      "aliases": []
@@ -5292,6 +6010,10 @@
     },
     "pt-PT": {
      "name": "actínio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "aktinium",
      "aliases": []
     }
    }
@@ -5337,6 +6059,10 @@
      "name": "torio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "thorium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "thorium",
      "aliases": []
@@ -5347,6 +6073,10 @@
     },
     "pt-PT": {
      "name": "tório",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "torium",
      "aliases": []
     }
    }
@@ -5398,6 +6128,10 @@
      "name": "protoattinio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "protactinium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "protactinium",
      "aliases": []
@@ -5408,6 +6142,10 @@
     },
     "pt-PT": {
      "name": "protactínio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "protaktinium",
      "aliases": []
     }
    }
@@ -5453,6 +6191,10 @@
      "name": "uranio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "uran",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "uraan",
      "aliases": [
@@ -5465,6 +6207,10 @@
     },
     "pt-PT": {
      "name": "urânio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "uran",
      "aliases": []
     }
    }
@@ -5510,6 +6256,10 @@
      "name": "nettunio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "neptunium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "neptunium",
      "aliases": []
@@ -5523,6 +6273,10 @@
      "aliases": [
       "netúnio"
      ]
+    },
+    "sv-SE": {
+     "name": "neptunium",
+     "aliases": []
     }
    }
   },
@@ -5567,6 +6321,10 @@
      "name": "plutonio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "plutonium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "plutonium",
      "aliases": []
@@ -5577,6 +6335,10 @@
     },
     "pt-PT": {
      "name": "plutónio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "plutonium",
      "aliases": []
     }
    }
@@ -5622,6 +6384,10 @@
      "name": "americio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "americium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "americium",
      "aliases": []
@@ -5632,6 +6398,10 @@
     },
     "pt-PT": {
      "name": "amerício",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "americium",
      "aliases": []
     }
    }
@@ -5677,6 +6447,10 @@
      "name": "curio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "curium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "curium",
      "aliases": []
@@ -5687,6 +6461,10 @@
     },
     "pt-PT": {
      "name": "cúrio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "curium",
      "aliases": []
     }
    }
@@ -5734,6 +6512,10 @@
      "name": "berkelio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "berkelium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "berkelium",
      "aliases": []
@@ -5747,6 +6529,10 @@
      "aliases": [
       "berkélio"
      ]
+    },
+    "sv-SE": {
+     "name": "berkelium",
+     "aliases": []
     }
    }
   },
@@ -5791,6 +6577,10 @@
      "name": "californio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "californium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "californium",
      "aliases": []
@@ -5801,6 +6591,10 @@
     },
     "pt-PT": {
      "name": "califórnio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "californium",
      "aliases": []
     }
    }
@@ -5848,6 +6642,10 @@
      "name": "einsteinio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "einsteinium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "einsteinium",
      "aliases": []
@@ -5858,6 +6656,10 @@
     },
     "pt-PT": {
      "name": "einsténio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "einsteinium",
      "aliases": []
     }
    }
@@ -5903,6 +6705,10 @@
      "name": "fermio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "fermium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "fermium",
      "aliases": []
@@ -5913,6 +6719,10 @@
     },
     "pt-PT": {
      "name": "férmio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "fermium",
      "aliases": []
     }
    }
@@ -5960,6 +6770,10 @@
      "name": "mendelevio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "mendelevium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "mendelevium",
      "aliases": []
@@ -5970,6 +6784,10 @@
     },
     "pt-PT": {
      "name": "mendelévio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "mendelevium",
      "aliases": []
     }
    }
@@ -6017,6 +6835,10 @@
       "unnilbio"
      ]
     },
+    "nb-NO": {
+     "name": "nobelium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "nobelium",
      "aliases": []
@@ -6027,6 +6849,10 @@
     },
     "pt-PT": {
      "name": "nobélio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "nobelium",
      "aliases": []
     }
    }
@@ -6074,6 +6900,10 @@
      "name": "laurenzio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "lawrencium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "lawrencium",
      "aliases": []
@@ -6090,6 +6920,10 @@
       "lawrêncio",
       "unniltrío"
      ]
+    },
+    "sv-SE": {
+     "name": "lawrencium",
+     "aliases": []
     }
    }
   },
@@ -6145,6 +6979,10 @@
       "unnilquadio"
      ]
     },
+    "nb-NO": {
+     "name": "rutherfordium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "rutherfordium",
      "aliases": []
@@ -6159,6 +6997,10 @@
       "eka-háfnio",
       "kurchatovium"
      ]
+    },
+    "sv-SE": {
+     "name": "rutherfordium",
+     "aliases": []
     }
    }
   },
@@ -6207,6 +7049,10 @@
      "name": "dubnio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "dubnium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "dubnium",
      "aliases": []
@@ -6217,6 +7063,10 @@
     },
     "pt-PT": {
      "name": "dúbnio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "dubnium",
      "aliases": []
     }
    }
@@ -6267,6 +7117,10 @@
       "unnilexio"
      ]
     },
+    "nb-NO": {
+     "name": "seaborgium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "seaborgium",
      "aliases": []
@@ -6282,6 +7136,10 @@
      "aliases": [
       "eka-tungsténio"
      ]
+    },
+    "sv-SE": {
+     "name": "seaborgium",
+     "aliases": []
     }
    }
   },
@@ -6333,6 +7191,10 @@
       "unnilseptio"
      ]
     },
+    "nb-NO": {
+     "name": "bohrium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "bohrium",
      "aliases": []
@@ -6348,6 +7210,10 @@
      "aliases": [
       "eka-rénio"
      ]
+    },
+    "sv-SE": {
+     "name": "bohrium",
+     "aliases": []
     }
    }
   },
@@ -6398,6 +7264,10 @@
       "unniloctio"
      ]
     },
+    "nb-NO": {
+     "name": "hassium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "hassium",
      "aliases": []
@@ -6408,6 +7278,10 @@
     },
     "pt-PT": {
      "name": "hássio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "hassium",
      "aliases": []
     }
    }
@@ -6458,6 +7332,10 @@
       "unnilenio"
      ]
     },
+    "nb-NO": {
+     "name": "meitnerium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "meitnerium",
      "aliases": []
@@ -6468,6 +7346,10 @@
     },
     "pt-PT": {
      "name": "meitnério",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "meitnerium",
      "aliases": []
     }
    }
@@ -6520,6 +7402,10 @@
       "ununnilio"
      ]
     },
+    "nb-NO": {
+     "name": "darmstadtium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "darmstadtium",
      "aliases": []
@@ -6530,6 +7416,10 @@
     },
     "pt-PT": {
      "name": "darmstácio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "darmstadtium",
      "aliases": []
     }
    }
@@ -6585,6 +7475,10 @@
       "unununio"
      ]
     },
+    "nb-NO": {
+     "name": "røntgenium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "röntgenium",
      "aliases": [
@@ -6599,6 +7493,10 @@
     },
     "pt-PT": {
      "name": "roentgénio",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "röntgenium",
      "aliases": []
     }
    }
@@ -6656,6 +7554,10 @@
       "ununbio"
      ]
     },
+    "nb-NO": {
+     "name": "copernicium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "copernicium",
      "aliases": []
@@ -6671,6 +7573,10 @@
      "aliases": [
       "copérnio"
      ]
+    },
+    "sv-SE": {
+     "name": "copernicium",
+     "aliases": []
     }
    }
   },
@@ -6733,6 +7639,10 @@
       "ununtrio"
      ]
     },
+    "nb-NO": {
+     "name": "nihonium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "nihonium",
      "aliases": []
@@ -6753,6 +7663,10 @@
       "nihonium",
       "nipónio"
      ]
+    },
+    "sv-SE": {
+     "name": "nihonium",
+     "aliases": []
     }
    }
   },
@@ -6804,6 +7718,10 @@
      "name": "flerovio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "flerovium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "flerovium",
      "aliases": []
@@ -6819,6 +7737,10 @@
      "aliases": [
       "ununquádio"
      ]
+    },
+    "sv-SE": {
+     "name": "flerovium",
+     "aliases": []
     }
    }
   },
@@ -6875,6 +7797,10 @@
       "ununpentio"
      ]
     },
+    "nb-NO": {
+     "name": "moscovium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "moscovium",
      "aliases": []
@@ -6891,6 +7817,10 @@
       "eka-bismuto",
       "ununpêntio"
      ]
+    },
+    "sv-SE": {
+     "name": "moskovium",
+     "aliases": []
     }
    }
   },
@@ -6950,6 +7880,10 @@
       "ununexio"
      ]
     },
+    "nb-NO": {
+     "name": "livermorium",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "livermorium",
      "aliases": []
@@ -6967,6 +7901,10 @@
       "ununhexio",
       "ununhéxio"
      ]
+    },
+    "sv-SE": {
+     "name": "livermorium",
+     "aliases": []
     }
    }
   },
@@ -7029,6 +7967,10 @@
       "ununseptio"
      ]
     },
+    "nb-NO": {
+     "name": "tenness",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "tennessine",
      "aliases": []
@@ -7048,6 +7990,10 @@
       "tennessine",
       "ununséptio"
      ]
+    },
+    "sv-SE": {
+     "name": "tenness",
+     "aliases": []
     }
    }
   },
@@ -7110,6 +8056,10 @@
       "oganesso"
      ]
     },
+    "nb-NO": {
+     "name": "oganesson",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "oganesson",
      "aliases": []
@@ -7128,6 +8078,10 @@
       "oganesson",
       "ununóctio"
      ]
+    },
+    "sv-SE": {
+     "name": "oganesson",
+     "aliases": []
     }
    }
   }

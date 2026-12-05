@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+  "package_name": "ovos-skill-science-practice",
+  "pip_spec": "ovos-skill-science-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Naturvetenskapsövning",
+  "description": "Naturvetenskapsövning - periodiska systemet, planeterna, fysikaliska konstanter, atomer, elektricitet och magnetism, densitet, ljud och ljus, rörelse och kraft, energi och temperatur: fakta, lektioner och frågesporter, med bilder på skärmen. Helt offline.",
+  "examples": [
+    "lär mig om atomer",
+    "förhör mig på grundämnena",
+    "förhör mig på planeterna",
+    "vad är ljusets hastighet",
+    "vilket grundämne har symbolen Fe",
+    "förhör mig på naturvetenskap"
+  ],
+  "tags": [
+    "naturvetenskap",
+    "utbildning",
+    "kemi",
+    "astronomi",
+    "fysik",
+    "quiz",
+    "barn",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png"
+}
