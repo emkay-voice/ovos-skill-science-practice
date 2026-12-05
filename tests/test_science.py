@@ -78,7 +78,7 @@ def test_constants_have_names_units_and_numbers_in_every_language():
 
 
 @pytest.mark.parametrize("lang,expected", [("en-us", "en-US"), ("da_DK", "da-DK"), ("pt-ao", "pt-BR"),
-                                           ("sv-se", "en-US"), ("", "en-US")])
+                                           ("sv-se", "sv-SE"), ("nb-no", "nb-NO"), ("fi-fi", "en-US"), ("", "en-US")])
 def test_lang_key(lang, expected):
     assert S.lang_key(lang) == expected
 
