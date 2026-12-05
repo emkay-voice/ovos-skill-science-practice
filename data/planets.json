@@ -57,6 +57,12 @@
    "name": "Sole",
    "aliases": []
   },
+  "nb-NO": {
+   "name": "solen",
+   "aliases": [
+    "sola"
+   ]
+  },
   "nl-NL": {
    "name": "zon",
    "aliases": [
@@ -73,6 +79,13 @@
    "name": "Sol",
    "aliases": [
     "o Sol"
+   ]
+  },
+  "sv-SE": {
+   "name": "solen",
+   "aliases": [
+    "sol",
+    "sola"
    ]
   }
  },
@@ -128,6 +141,10 @@
      "name": "Mercurio",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "Merkur",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "Mercurius",
      "aliases": []
@@ -140,6 +157,13 @@
      "name": "Mercúrio",
      "aliases": [
       "planeta Mercúrio"
+     ]
+    },
+    "sv-SE": {
+     "name": "Merkurius",
+     "aliases": [
+      "Planeten Merkurius",
+      "Sol I"
      ]
     }
    }
@@ -199,6 +223,10 @@
      "name": "Venere",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "Venus",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "Venus",
      "aliases": []
@@ -210,6 +238,12 @@
     "pt-PT": {
      "name": "Vénus",
      "aliases": []
+    },
+    "sv-SE": {
+     "name": "Venus",
+     "aliases": [
+      "Sol II"
+     ]
     }
    }
   },
@@ -295,6 +329,13 @@
       "pianeta Terra"
      ]
     },
+    "nb-NO": {
+     "name": "jorden",
+     "aliases": [
+      "jorda",
+      "jordkloden"
+     ]
+    },
     "nl-NL": {
      "name": "Aarde",
      "aliases": [
@@ -317,6 +358,15 @@
       "Mãe-terra",
       "Planeta Azul",
       "Planeta Terra"
+     ]
+    },
+    "sv-SE": {
+     "name": "jorden",
+     "aliases": [
+      "jordklotet",
+      "planeten jorden",
+      "jord",
+      "världen"
      ]
     }
    }
@@ -387,6 +437,12 @@
       "Pianeta rosso"
      ]
     },
+    "nb-NO": {
+     "name": "Mars",
+     "aliases": [
+      "den røde planeten"
+     ]
+    },
     "nl-NL": {
      "name": "Mars",
      "aliases": [
@@ -403,6 +459,12 @@
      "name": "Marte",
      "aliases": [
       "planeta Marte"
+     ]
+    },
+    "sv-SE": {
+     "name": "Mars",
+     "aliases": [
+      "Planeten Mars"
      ]
     }
    }
@@ -460,6 +522,10 @@
      "name": "Giove",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "Jupiter",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "Jupiter",
      "aliases": []
@@ -473,6 +539,10 @@
      "aliases": [
       "planeta Júpiter"
      ]
+    },
+    "sv-SE": {
+     "name": "Jupiter",
+     "aliases": []
     }
    }
   },
@@ -523,6 +593,10 @@
      "name": "Saturno",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "Saturn",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "Saturnus",
      "aliases": []
@@ -533,6 +607,10 @@
     },
     "pt-PT": {
      "name": "Saturno",
+     "aliases": []
+    },
+    "sv-SE": {
+     "name": "Saturnus",
      "aliases": []
     }
    }
@@ -586,6 +664,10 @@
      "name": "Urano",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "Uranus",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "Uranus",
      "aliases": []
@@ -600,6 +682,10 @@
       "Úrano",
       "planeta Úrano"
      ]
+    },
+    "sv-SE": {
+     "name": "Uranus",
+     "aliases": []
     }
    }
   },
@@ -649,6 +735,10 @@
      "name": "Nettuno",
      "aliases": []
     },
+    "nb-NO": {
+     "name": "Neptun",
+     "aliases": []
+    },
     "nl-NL": {
      "name": "Neptunus",
      "aliases": []
@@ -661,6 +751,12 @@
      "name": "Neptuno",
      "aliases": [
       "planeta Neptuno"
+     ]
+    },
+    "sv-SE": {
+     "name": "Neptunus",
+     "aliases": [
+      "Sol VIII"
      ]
     }
    }

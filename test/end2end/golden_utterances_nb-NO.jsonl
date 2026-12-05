@@ -1,0 +1,56 @@
+{"utterance": "hva er verdien av lysets hastighet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er lysets hastighet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvilket grunnstoff har atomnummer 8", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_by_number", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er grunnstoff nummer 8", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_by_number", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvilket grunnstoff har symbolet Fe", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_by_symbol", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva står symbolet Fe for", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_by_symbol", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er symbolet for jern", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er det kjemiske tegnet for jern", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvilken planet er nummer 8 fra sola", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planet_at_position", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvilken er planet nummer 8 fra sola", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planet_at_position", "machine_generated": true, "needs_manual": true}
+{"utterance": "nevn planetene", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order", "machine_generated": true, "needs_manual": true}
+{"utterance": "ram opp planetene", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i atomer", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_atoms", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i atomet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_atoms", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i fysiske konstanter", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i konstanter", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i massetetthet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_density", "machine_generated": true, "needs_manual": true}
+{"utterance": "massetetthetsquiz", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_density", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i elektrisitet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i ohms lov", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i grunnstoffene", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i det periodiske systemet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i energi", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_energy", "machine_generated": true, "needs_manual": true}
+{"utterance": "energiquiz", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_energy", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i temperatur", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_heat", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i varme", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_heat", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i bevegelse", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i fart", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i planetene", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i solsystemet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i naturfag", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science", "machine_generated": true, "needs_manual": true}
+{"utterance": "naturfagsquiz", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i det du lærte meg", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i det jeg nettopp lærte", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i bølger", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_waves", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i lyd og lys", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_waves", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om atomer", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_atoms", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om atomet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_atoms", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg de fysiske konstantene", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om fysiske konstanter", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om massetetthet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_density", "machine_generated": true, "needs_manual": true}
+{"utterance": "forklar massetetthet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_density", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om elektrisitet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_electricity", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg ohms lov", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_electricity", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg grunnstoffene", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg det periodiske systemet", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om energi", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_energy", "machine_generated": true, "needs_manual": true}
+{"utterance": "forklar energi", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_energy", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om temperatur", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_heat", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om varme", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_heat", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om bevegelse", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om fart", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg planetene", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om planetene", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om bølger", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_waves", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om lyd og lys", "lang": "nb-NO", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_waves", "machine_generated": true, "needs_manual": true}

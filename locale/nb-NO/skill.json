@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+  "package_name": "ovos-skill-science-practice",
+  "pip_spec": "ovos-skill-science-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Naturfagsøving",
+  "description": "Naturfagsøving - det periodiske systemet, planetene, fysiske konstanter, atomer, elektrisitet og magnetisme, massetetthet, lyd og lys, bevegelse og kraft, energi og temperatur: fakta, undervisning og quizer, med bilder på skjermen. Helt offline.",
+  "examples": [
+    "lær meg om atomer",
+    "quiz meg i grunnstoffene",
+    "quiz meg i planetene",
+    "hva er lysets hastighet",
+    "hvilket grunnstoff har symbolet Fe",
+    "quiz meg i naturfag"
+  ],
+  "tags": [
+    "naturfag",
+    "utdanning",
+    "kjemi",
+    "astronomi",
+    "fysikk",
+    "quiz",
+    "barn",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png"
+}

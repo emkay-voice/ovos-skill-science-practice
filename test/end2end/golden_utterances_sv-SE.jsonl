@@ -1,0 +1,56 @@
+{"utterance": "vad är värdet av ljusets hastighet", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är ljusets hastighet", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "constant_value", "machine_generated": true, "needs_manual": true}
+{"utterance": "vilket grundämne har atomnummer 8", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_by_number", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är grundämne nummer 8", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_by_number", "machine_generated": true, "needs_manual": true}
+{"utterance": "vilket grundämne har symbolen Fe", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_by_symbol", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad står symbolen Fe för", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_by_symbol", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är symbolen för järn", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är den kemiska beteckningen för järn", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "element_info", "machine_generated": true, "needs_manual": true}
+{"utterance": "vilken planet är nummer 8 från solen", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planet_at_position", "machine_generated": true, "needs_manual": true}
+{"utterance": "vilken är planet nummer 8 från solen", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planet_at_position", "machine_generated": true, "needs_manual": true}
+{"utterance": "räkna upp planeterna", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order", "machine_generated": true, "needs_manual": true}
+{"utterance": "nämn planeterna", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "planets_in_order", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på atomer", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_atoms", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på atomen", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_atoms", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på fysikaliska konstanter", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på konstanter", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_constants", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på densitet", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_density", "machine_generated": true, "needs_manual": true}
+{"utterance": "densitetsquiz", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_density", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på elektricitet", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på ohms lag", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_electricity", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på grundämnena", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på periodiska systemet", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_elements", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på energi", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_energy", "machine_generated": true, "needs_manual": true}
+{"utterance": "energiquiz", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_energy", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på temperatur", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_heat", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på värme", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_heat", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på rörelse", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på fart", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_motion", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på planeterna", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på solsystemet", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_planets", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på naturvetenskap", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science", "machine_generated": true, "needs_manual": true}
+{"utterance": "naturvetenskapsquiz", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_science", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på det du lärde mig", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på det jag just lärde mig", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_taught", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på vågor", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_waves", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på ljud och ljus", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "quiz_waves", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om atomer", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_atoms", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om atomen", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_atoms", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig de fysikaliska konstanterna", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om fysikaliska konstanter", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_constants", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om densitet", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_density", "machine_generated": true, "needs_manual": true}
+{"utterance": "förklara densitet", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_density", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om elektricitet", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_electricity", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig ohms lag", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_electricity", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig grundämnena", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig periodiska systemet", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_elements", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om energi", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_energy", "machine_generated": true, "needs_manual": true}
+{"utterance": "förklara energi", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_energy", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om temperatur", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_heat", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om värme", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_heat", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om rörelse", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om fart", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_motion", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig planeterna", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om planeterna", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_planets", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om vågor", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_waves", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om ljud och ljus", "lang": "sv-SE", "skill_id": "ovos-skill-science-practice.emkay-voice", "intent_label": "teach_waves", "machine_generated": true, "needs_manual": true}

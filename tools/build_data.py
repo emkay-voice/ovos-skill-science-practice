@@ -37,7 +37,8 @@ UA = "emkay-voice science-practice data build (https://github.com/emkay-voice/ov
 # Emkay's languages -> Wikidata's language codes (pt-BR falls back to pt)
 LANGS = {"ca-ES": ["ca"], "da-DK": ["da"], "de-DE": ["de"], "en-US": ["en"], "es-ES": ["es"],
          "eu-ES": ["eu"], "fr-FR": ["fr"], "gl-ES": ["gl"], "it-IT": ["it"], "nl-NL": ["nl"],
-         "pt-BR": ["pt-br", "pt"], "pt-PT": ["pt"]}
+         "pt-BR": ["pt-br", "pt"], "pt-PT": ["pt"],
+         "sv-SE": ["sv"], "nb-NO": ["nb", "no"]}
 WD_LANGS = sorted({c for codes in LANGS.values() for c in codes})
 
 # Mercury .. Neptune with NASA's and JPL's numbers (rounded):
