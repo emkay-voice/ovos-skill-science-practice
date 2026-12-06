@@ -11,7 +11,7 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-"""A question nobody answers ends the quiz: get_response() is bounded and
+"""A question nobody answers ends the quiz: listen_for_answer() is bounded and
 None ends it instead of asking the next question."""
 from unittest.mock import MagicMock
 
@@ -20,10 +20,10 @@ from conftest import msg, said
 
 
 def test_no_answer_ends_the_quiz(skill):
-    skill.get_response = MagicMock(return_value=None)
+    skill.listen_for_answer = MagicMock(return_value=None)
     skill.handle_quiz_science(msg())
-    assert skill.get_response.call_count == 1
+    assert skill.listen_for_answer.call_count == 1
     assert said(skill).count("quiz_no_answer") == 1
     assert "quiz_finished" not in said(skill)
-    assert skill.get_response.call_args[1]["num_retries"] == skill_module.ASK_RETRIES >= 1
+    assert skill.listen_for_answer.call_args[1]["num_retries"] == skill_module.ASK_RETRIES >= 1
     assert not skill.can_stop(msg())

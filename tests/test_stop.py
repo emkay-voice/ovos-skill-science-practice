@@ -35,15 +35,13 @@ def test_stop_ends_the_quiz_in_that_session(skill):
             return None
         return "gold"
 
-    skill.get_response = MagicMock(side_effect=answer)
+    skill.listen_for_answer = MagicMock(side_effect=answer)
     skill.handle_quiz_elements(_msg("s1"))
     assert len(asked) == 2
     said = [c[0][0] for c in skill.speak_dialog.call_args_list]
     assert "quiz_finished" not in said and "quiz_no_answer" not in said
     assert not skill.can_stop(_msg("s1"))
-    aborts = [c[0][0] for c in skill.bus.emit.call_args_list
-              if c[0][0].msg_type == "mycroft.skills.abort_question"]
-    assert len(aborts) == 1 and aborts[0].context["session"]["session_id"] == "s1"
+    # a waiting question is woken through converse's waiter (asking.py, test_asking.py)
 
 
 def test_stop_during_teaching(skill):
@@ -51,9 +49,9 @@ def test_stop_during_teaching(skill):
         skill.stop_session(Session("s1"))
         return None
 
-    skill.get_response = MagicMock(side_effect=answer)
+    skill.listen_for_answer = MagicMock(side_effect=answer)
     skill.handle_teach_planets(_msg("s1"))
-    assert skill.get_response.call_count == 1
+    assert skill.listen_for_answer.call_count == 1
     assert len(skill._taught) == 1
     assert "teaching_finished" not in [c[0][0] for c in skill.speak_dialog.call_args_list]
 

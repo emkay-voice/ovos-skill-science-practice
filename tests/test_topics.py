@@ -28,7 +28,7 @@ def finished(skill):
 
 
 def run(skill, questions, *answers):
-    skill.get_response = MagicMock(side_effect=list(answers))
+    skill.listen_for_answer = MagicMock(side_effect=list(answers))
     with patch.object(TP, "topic_questions", return_value=questions):
         skill.handle_quiz_electricity(msg())
 
@@ -105,7 +105,7 @@ def test_topic_questions_mix_facts_and_sums_without_repeats():
 def test_ohms_law_question(skill):
     q = {"kind": "ohm_u", "topic": "electricity", "values": {"r": 10, "i": 2}, "answer": 20}
     run(skill, [q, dict(q)], "twenty volt", "thirty")
-    first = skill.get_response.call_args_list[0][1]
+    first = skill.listen_for_answer.call_args_list[0][1]
     assert first["dialog"] == "q_ohm_u" and first["data"] == {"r": 10, "i": 2}
     assert finished(skill) == {"correct": 1, "total": 2}
     wrong = [c[0][1] for c in skill.speak_dialog.call_args_list if c[0][0] == "wrong_worked"][0]
@@ -116,7 +116,7 @@ def test_float_or_sink(skill):
     gold = {"kind": "float", "topic": "density", "values": {"what": "element", "key": 79, "rho": 19.3}, "answer": False}
     ice = {"kind": "float", "topic": "density", "values": {"what": "material", "key": "ice", "rho": 0.92}, "answer": True}
     run(skill, [gold, ice, dict(ice)], "it sinks", "it floats", "sinks")
-    data = [c[1]["data"] for c in skill.get_response.call_args_list]
+    data = [c[1]["data"] for c in skill.listen_for_answer.call_args_list]
     assert data == [{"what": "gold"}, {"what": "ice"}, {"what": "ice"}]
     assert finished(skill) == {"correct": 2, "total": 3}
     assert ("wrong_floats", {"what": "ice"}) in [c[0][:2] for c in skill.speak_dialog.call_args_list]
@@ -124,10 +124,10 @@ def test_float_or_sink(skill):
 
 def test_float_in_danish(danish):
     gold = {"kind": "float", "topic": "density", "values": {"what": "element", "key": 79, "rho": 19.3}, "answer": False}
-    danish.get_response = MagicMock(return_value="den synker")
+    danish.listen_for_answer = MagicMock(return_value="den synker")
     with patch.object(TP, "topic_questions", return_value=[gold]):
         danish.handle_quiz_density(msg())
-    assert danish.get_response.call_args[1]["data"] == {"what": "guld"}
+    assert danish.listen_for_answer.call_args[1]["data"] == {"what": "guld"}
     assert finished(danish) == {"correct": 1, "total": 1}
 
 
@@ -136,14 +136,14 @@ def test_fact_question(skill):
     q = next(x for x in TP.fact_questions("atoms", "en-us") if x["id"] == "negative_particle")
     letter = "abc"[q["correct"]]
     run(skill, [q, dict(q)], letter, "the proton" if q["options"][q["correct"]] != "the proton" else "the neutron")
-    assert skill.get_response.call_args_list[0][1]["dialog"] == "ask_choices"
+    assert skill.listen_for_answer.call_args_list[0][1]["dialog"] == "ask_choices"
     assert finished(skill) == {"correct": 1, "total": 2}
 
 
 def test_protons(skill):
     q = {"kind": "protons", "topic": "atoms", "values": {"n": 6}, "answer": 6}
     run(skill, [q], "six")
-    assert skill.get_response.call_args[1]["data"] == {"element": "carbon"}
+    assert skill.listen_for_answer.call_args[1]["data"] == {"element": "carbon"}
     assert finished(skill) == {"correct": 1, "total": 1}
 
 
@@ -151,9 +151,9 @@ def test_protons(skill):
                                      "handle_quiz_waves", "handle_quiz_motion", "handle_quiz_energy",
                                      "handle_quiz_heat", "handle_quiz_science"])
 def test_every_topic_quiz_runs_five_questions(skill, handler):
-    skill.get_response = MagicMock(return_value="no idea")
+    skill.listen_for_answer = MagicMock(return_value="no idea")
     getattr(skill, handler)(msg())
-    assert skill.get_response.call_count == 5
+    assert skill.listen_for_answer.call_count == 5
     assert finished(skill) == {"correct": 0, "total": 5}
 
 
@@ -175,7 +175,7 @@ def test_every_question_kind_has_its_words_in_every_language(monkeypatch, lang):
 
 @pytest.mark.parametrize("topic", TP.TOPICS)
 def test_teaching_a_topic_tells_the_whole_story(skill, topic):
-    skill.get_response = MagicMock(return_value=None)
+    skill.listen_for_answer = MagicMock(return_value=None)
     getattr(skill, f"handle_teach_{topic}")(msg())
     spoken = [c[0][0] for c in skill.speak.call_args_list]
     assert len(spoken) >= 5
@@ -184,30 +184,30 @@ def test_teaching_a_topic_tells_the_whole_story(skill, topic):
 
 
 def test_teaching_electricity_says_ohms_law(skill):
-    skill.get_response = MagicMock(return_value=None)
+    skill.listen_for_answer = MagicMock(return_value=None)
     skill.handle_teach_electricity(msg())
     assert any("U equals R times I" in c[0][0] for c in skill.speak.call_args_list)
 
 
 def test_repeat_tells_it_again(skill):
-    skill.get_response = MagicMock(side_effect=["repeat", None])
+    skill.listen_for_answer = MagicMock(side_effect=["repeat", None])
     skill.handle_teach_atoms(msg())
     assert skill.speak.call_count == 10
 
 
 def test_quiz_on_a_taught_topic(skill):
-    skill.get_response = MagicMock(return_value=None)
+    skill.listen_for_answer = MagicMock(return_value=None)
     skill.handle_teach_waves(msg())
     skill.speak_dialog.reset_mock()
-    skill.get_response = MagicMock(return_value="no idea")
+    skill.listen_for_answer = MagicMock(return_value="no idea")
     with patch.object(TP, "topic_questions", wraps=TP.topic_questions) as made:
         skill.handle_quiz_taught(msg())
     assert made.call_args[0][0] == "waves"
-    assert skill.get_response.call_count == 5
+    assert skill.listen_for_answer.call_count == 5
 
 
 def test_topic_pictures(skill, gui):
-    skill.get_response = MagicMock(return_value=None)
+    skill.listen_for_answer = MagicMock(return_value=None)
     skill.handle_teach_electricity(msg())
     assert "U = R · I" in gui.pictures()[0]
     q = {"kind": "ohm_u", "topic": "electricity", "values": {"r": 10, "i": 2}, "answer": 20}
@@ -219,7 +219,7 @@ def test_topic_pictures(skill, gui):
 
 def test_negative_celsius_is_read(skill):
     q = {"kind": "celsius", "topic": "heat", "values": {"k": 200}, "answer": -73}
-    skill.get_response = MagicMock(return_value="minus seventy three")
+    skill.listen_for_answer = MagicMock(return_value="minus seventy three")
     with patch.object(TP, "topic_questions", return_value=[q]):
         skill.handle_quiz_heat(msg())
     assert finished(skill) == {"correct": 1, "total": 1}

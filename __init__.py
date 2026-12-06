@@ -35,9 +35,11 @@ import threading
 from ovos_bus_client.message import Message
 from ovos_bus_client.session import SessionManager
 from ovos_workshop.decorators import intent_handler
+from ovos_workshop.skills.converse import ConversationalSkill
 from ovos_workshop.skills import OVOSSkill
 from numtag import Reason, UnsupportedLanguageError, tag_numbers
 
+from .asking import Asking
 from . import pictures as P
 from . import science as S
 from . import topics as TP
@@ -83,6 +85,7 @@ def stoppable(handler):
         state["active"].add(sid)
         state["requested"].discard(sid)
         state["local"].sid = sid
+        state["local"].message = message
         try:
             return handler(self, message)
         except QuizStopped:
@@ -97,6 +100,8 @@ def stoppable(handler):
             state["active"].discard(sid)
             state["requested"].discard(sid)
             state["local"].sid = None
+            state["local"].message = None
+            self.leave()
     return wrapper
 
 
@@ -120,7 +125,7 @@ def read_number(text, lang):
     return None
 
 
-class SciencePractice(OVOSSkill):
+class SciencePractice(Asking, ConversationalSkill):
 
     # ------------------------------------------------------------------
     # Stop support (session-scoped) - as in the other *-practice skills
@@ -139,14 +144,25 @@ class SciencePractice(OVOSSkill):
         if sid is not None and sid in state["requested"]:
             raise QuizStopped()
 
-    def _ask(self, *args, end_on_no_answer=True, **kwargs):
-        """get_response() that ends the quiz/lesson once stop was requested,
-        and ends it (QuizAbandoned) when nobody answers. end_on_no_answer=False
-        is for prompts where silence means "go on"."""
-        kwargs.setdefault("num_retries", ASK_RETRIES)
+    def _ask(self, dialog="", data=None, num_retries=ASK_RETRIES, end_on_no_answer=True, **_):
+        """Ask and wait for the answer through converse (asking.py), and end
+        the quiz/lesson once stop was requested - before asking, and after
+        the (then woken) wait.
+
+        Listens at most num_retries more times for an answer, and when there
+        is still none (or the user said "cancel"), ends the quiz via
+        QuizAbandoned instead of asking the next question.
+        end_on_no_answer=False is for prompts where silence means "go on"."""
         self._raise_if_stopped()
-        response = self.get_response(*args, **kwargs)
+        message = getattr(self._stop_state()["local"], "message", None) or Message("")
+        response = self.listen_for_answer(dialog=dialog, data=data, num_retries=num_retries, message=message)
         self._raise_if_stopped()
+        if response:
+            try:
+                if self.voc_match(response, "cancel"):
+                    response = None
+            except Exception:  # no cancel words for this language
+                pass
         if response is None and end_on_no_answer:
             raise QuizAbandoned()
         return response
@@ -158,16 +174,7 @@ class SciencePractice(OVOSSkill):
         state = self._stop_state()
         if session.session_id in state["active"]:
             state["requested"].add(session.session_id)
-            # End a get_response() that is waiting right now (7.x and 9.x).
-            self.bus.emit(Message("mycroft.skills.abort_question",
-                                  {"skill_id": self.skill_id},
-                                  {"session": session.serialize(),
-                                   "skill_id": self.skill_id}))
-            # ovos-workshop 7.x keeps polling its validated answer after the
-            # abort; None is what workshop itself sets on "cancel".
-            validated = getattr(self, "_OVOSSkill__validated_responses", None)
-            if isinstance(validated, dict):
-                validated[session.session_id] = None
+            self.wake(session.session_id)   # a question waiting right now ends at once
             return True
         return False
 

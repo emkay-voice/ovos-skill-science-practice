@@ -25,7 +25,7 @@ from conftest import msg
 
 
 def test_element_quiz_on_screen(skill, gui):
-    skill.get_response = MagicMock(return_value="gold")
+    skill.listen_for_answer = MagicMock(return_value="gold")
     with patch.object(S, "unique_questions", return_value=[S.element_question(79, "element_by_symbol")]):
         skill.handle_quiz_elements(msg())
     pics = gui.pictures()
@@ -36,7 +36,7 @@ def test_element_quiz_on_screen(skill, gui):
 
 
 def test_teaching_shows_each_item(skill, gui):
-    skill.get_response = MagicMock(return_value=None)
+    skill.listen_for_answer = MagicMock(return_value=None)
     skill.handle_teach_planets(msg())
     pics = gui.pictures()
     assert len(pics) == 8
@@ -53,10 +53,10 @@ def test_no_screen_is_the_same_quiz(skill, monkeypatch):
     gui.connected = False
     monkeypatch.setattr(type(skill), "gui", gui, raising=False)
     monkeypatch.setattr(type(skill), "settings", {}, raising=False)
-    skill.get_response = MagicMock(return_value="no idea")
+    skill.listen_for_answer = MagicMock(return_value="no idea")
     skill.handle_quiz_planets(msg())
     gui.show_page.assert_not_called()
-    assert skill.get_response.call_count == 5
+    assert skill.listen_for_answer.call_count == 5
 
 
 def test_pictures_off_in_settings(skill, monkeypatch):
@@ -64,7 +64,7 @@ def test_pictures_off_in_settings(skill, monkeypatch):
     gui.connected = True
     monkeypatch.setattr(type(skill), "gui", gui, raising=False)
     monkeypatch.setattr(type(skill), "settings", {"show_pictures": False}, raising=False)
-    skill.get_response = MagicMock(return_value="no idea")
+    skill.listen_for_answer = MagicMock(return_value="no idea")
     skill.handle_quiz_planets(msg())
     gui.show_page.assert_not_called()
 
