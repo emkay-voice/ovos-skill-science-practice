@@ -107,6 +107,10 @@ the end. Without a screen it is the same quiz by voice.
 |---|---|---|
 | `show_pictures` | on | Show the pictures on the screen |
 
+**Time to think** (`answer_seconds`, 30 seconds): an answer is heard without the wake word,
+however long you think – the listener's hybrid mode, through [ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening). After a quiet while it says "take your time", then "are you
+still there?".
+
 ## Languages
 
 English, Danish, German, Spanish, French, Italian, Dutch, Portuguese (Brazil
