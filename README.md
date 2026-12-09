@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#27AE60' width='50' height='50' style='vertical-align:bottom'/> Science Practice
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png' card_color='#27AE60' width='50' height='50' style='vertical-align:bottom'/> Science Practice
 
 Practice science by voice: the periodic table, the eight planets and the
 best known physical constants - and atoms, electricity and magnetism,
@@ -12,7 +12,7 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 [![Build](https://github.com/emkay-voice/ovos-skill-science-practice/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-science-practice/actions/workflows/publish.yml)
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-science-practice.svg)](https://pypi.org/project/ovos-skill-science-practice/)
 
-<p align="center"><img src="docs/screens.svg" width="900" alt="Six screens: the periodic table with iron's card and its atomic number hidden; Earth and Saturn next to the Sun; the speed of light as A, B, C; Ohm's law with R and I given and U asked; a carbon atom with its protons asked; lithium floating in a tank of water."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/docs/screens.svg" width="900" alt="Six screens: the periodic table with iron's card and its atomic number hidden; Earth and Saturn next to the Sun; the speed of light as A, B, C; Ohm's law with R and I given and U asked; a carbon atom with its protons asked; lithium floating in a tank of water."></p>
 
 ## Examples
 
@@ -133,7 +133,7 @@ Nothing is fetched while the skill runs - it all ships with the skill.
   `topic_*.dialog` in each language, the A/B/C facts `data/facts.json`, the
   float-or-sink materials `data/materials.json`, the sums `topics.py`.
 
-See [DEVELOPMENT.md](DEVELOPMENT.md) for how it is built.
+See [DEVELOPMENT.md](https://github.com/emkay-voice/ovos-skill-science-practice/blob/main/DEVELOPMENT.md) for how it is built.
 
 ## Install
 
